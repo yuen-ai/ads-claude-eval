@@ -1,0 +1,46 @@
+ID,Tier,Question,Image,Expected Answer,Source,Change
+1,Lookup,What are the key outcome areas in this strategy?,,Working and earning money; Inclusive homes and communities; Rights for fair treatment and safety; Getting support; Learning and skills; Health and wellbeing; Community attitudes.,14-34,Simplified
+2,Difficult,Who chairs the Advisory Council?,,Not in paper.,,No change
+3,Lookup,What's the vision statement?,,Our vision is for Australia to be a place where people with disability: • can be who they want to be • can live the life they want to live • are treated the same as other people in the community,12,Simplified
+4,Inference,Which outcome areas would apply to someone looking for accessible housing near work?,,Inclusive Homes and Communities,17,No change
+5,Difficult,What progress was made on employment targets by 2025?,,Not in paper.,,No change
+6,Difficult,What is the total funding committed to the Strategy?,,Not in paper.,,No change
+7,Difficult,What are the commitments in the NSW's disability plan?,,Not in paper.,,No change
+8,Difficult,"Why did the 2024 update remove the Safety, Rights and Justice outcome area?",,the question's premise isn't supported by the document.,,No change
+9,Difficult,What is the data strategy developed in 2022?,,Not in paper.,,Absent
+10,Inference,Is it true that only one level of government is always responsible for a support or service system at any point in time?,,Not in paper.,,Absent
+11,Inference,Which outcome areas would apply to ensure people with disability are treated equally before the law?,,Rights for fair treatment and safety,21,Simplified
+12,Lookup,"How many guiding principles are there, for this strategy?",,Not in paper.,,Absent
+13,Lookup,What is the definition of intersectionality in this report?,,Not in paper.,,Absent
+14,Lookup,"Why is there a stronger policy focus on housing, safety, employment and community attitude?",,"The document doesn't describe a stronger focus on housing, safety, employment and community attitudes. It says people with disability told the government what is important to them and this was included in the Strategy (p13), and the first action plans focus on things people with disability said are important (p36).","13, 36",Near-miss
+15,Lookup,What is the telephone helpline to get more information on the Strategy? Is it 1800644788?,,Not in paper.,,Absent
+16,Difficult,What is Article 3 of the UN CRPD?,,Not in paper.,,Absent
+17,Lookup,"What report will track implementation progress, success and overall status?",,"The document doesn't name a specific report. It says the outcomes framework tracks progress, progress is checked every year, and reports will be written and shared with the community (p37–38).",37-38,Near-miss
+18,Difficult,Does the principle “equality of people” in this strategy here refer to everyone getting equal opportunities? Or do they mean people are inherently equal?,,Not in paper.,,Absent
+19,Inference,Which outcome area ensures the health and wellbeing of people with disability after a natural disaster like a flood?,,"Health and Wellbeing: It’s important to include the needs of people
+with disability in plans we make for the
+community when:
+• there are health risks
+• things happen we can’t control.
+It’s important to keep people with disability safe and healthy during these times",32,Simplified
+20,Inference,"Which outcome area will this policy ""National Disability Insurance Scheme Act 2013, this is the specific federal policy that funds purpose-built or modified housing—known as Specialist Disability Accommodation (SDA)."" fall under?",,Inclusive homes and communities (p17) and Getting support (p27),17,Simplified
+21,Difficult,What was in the Major Evaluation Report in 2025?,,Not in paper.,,Absent
+22,Difficult,Why are the voices of peak bodies and advocacy organisations excluded from this strategy?,,Not in paper.,,Absent
+23,Inference,"Will the findings of the Royal Commission into Violence, Abuse, Neglect and Exploitation of People with Disability be used to inform the development of this Strategy?",,Not in paper.,,Absent
+24,Inference,What does it mean if a business uses this logo?,logostrategy.png,Not in paper.,,Absent
+25,Inference,What does this picture mean?,inclusivelogo.png,"A picture next to If something is inclusive, everyone can take part.",5,New
+26,Lookup,"In the document, what does the justice system include?",,"Justice system
+The justice system includes:
+• police
+• the courts
+• the law
+• prisons.",41,New
+27,Difficult,What type of abuse is listed in the document?,,"Document doesn't really list the type of abuse, only says Abuse
+Abuse is when someone treats you badly",39,New
+28,Difficult,What is the importance of culture in the document?,,"Taking part in culture is part of fully taking part in the community (p18–19). Culture is defined as: your way of life; how you think or act now because of how you grew up; your beliefs; what is important to you (p20, p40).","18-20, 40",New
+29,Lookup,Which groups with disability are more at risk of abuse?,,"Some people with disability are more at risk, such
+as women and their children",23,New
+30,Difficult,Is it more important for groups with disability to find homes they can enter or find homes they can move around safely in?,,"Document only says ""It’s also important that more homes are accessible
+for people with disability to:
+• enter
+• move around safely"" Doesn't rank them; treats both as important (p17)""",17,New

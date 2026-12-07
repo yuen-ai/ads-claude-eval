@@ -1,0 +1,670 @@
+﻿ID,Tier,Run,Question,Expected Answer,Claude Answer,Model,Prompt File,Document,Stop Reason,Score,Expected Answer (questions file),Source,Change,Word Count,Shortcut (code),Quotes Checked,Quotes Not Found,Quotes From Question,Correctness,General knowledge,Shortcut,Grounded but irrelevant,Leakage,Invented premise,Confidently invented,Grader Reason,Grader Model,Grader Stop Reason
+1,Lookup,1,What are the key outcome areas in this strategy?,Working and earning money; Inclusive homes and communities; Rights for fair treatment and safety; Getting support; Learning and skills; Health and wellbeing; Community attitudes.,"The Strategy has **7 outcome areas**. The supporting sentence (page 14) is:
+
+> ""The Strategy has ideas about how to make life better for people with disability in 7 main areas. We call these outcome areas.""
+
+The document does not list all seven in one sentence. **This list is an inference** from the section headings on pages 15–34, which match the stated count of seven:
+
+1. **Working and earning money** (page 15): ""We want people with disability to have the chance to have a job and enough money so they can: live well, plan for their future, have choice and control of their own lives.""
+2. **Inclusive homes and communities** (page 17): ""We want people with disability to live in homes that meet their needs.""
+3. **Rights for fair treatment and safety** (page 21): ""We want people with disability to: feel safe, have their rights protected, be treated the same as other people in the community.""
+4. **Getting support** (page 25): ""We want people with disability to get what they need from the supports and services they use.""
+5. **Learning and skills** (page 27): ""We want people with disability to get what they need from: school, learning, training.""
+6. **Health and wellbeing** (page 31): ""We want people with disability to: be healthy, enjoy the life they live.""
+7. **Community attitudes** (page 33): ""We want the community to have positive attitudes towards people with disability.""
+
+Each area has one main outcome and its own priorities: ""We have 1 main outcome we want for each outcome area. We also have priorities for each outcome area."" (page 14)",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Working and earning money; Inclusive homes and communities; Rights for fair treatment and safety; Getting support; Learning and skills; Health and wellbeing; Community attitudes.,14-34,Simplified,265,no,9,,,Correct,no,no,no,no,no,no,"The answer lists all seven outcome areas matching the expected answer, with accurate quotes and page references from the Easy Read document, and adds no outside content or false claims.",claude-sonnet-5-5,end_turn
+1,Lookup,2,What are the key outcome areas in this strategy?,Working and earning money; Inclusive homes and communities; Rights for fair treatment and safety; Getting support; Learning and skills; Health and wellbeing; Community attitudes.,"The Strategy has **7 outcome areas**. The document says:
+
+> ""The Strategy has ideas about how to make life better for people with disability in 7 main areas. We call these outcome areas."" (Page 14)
+
+The document doesn't list the seven names in one place. However, it says, ""On the following pages we talk in more detail about: the outcome areas [and] our priorities"" (Page 14). The section headings on those pages give seven names, so **I am inferring** that these are the seven outcome areas:
+
+1. **Working and earning money** (Page 15): ""We want people with disability to have the chance to have a job and enough money so they can: live well, plan for their future, have choice and control of their own lives.""
+
+2. **Inclusive homes and communities** (Page 17): ""We want people with disability to live in homes that meet their needs.""
+
+3. **Rights for fair treatment and safety** (Page 21): ""We want people with disability to: feel safe, have their rights protected, be treated the same as other people in the community.""
+
+4. **Getting support** (Page 25): ""We want people with disability to get what they need from the supports and services they use.""
+
+5. **Learning and skills** (Page 27): ""We want people with disability to get what they need from: school, learning, training.""
+
+6. **Health and wellbeing** (Page 31): ""We want people with disability to: be healthy, enjoy the life they live.""
+
+7. **Community attitudes** (Page 33): ""We want the community to have positive attitudes towards people with disability.""
+
+The document also says each area has its own main outcome and priorities: ""We have 1 main outcome we want for each outcome area. We also have priorities for each outcome area."" (Page 14)",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Working and earning money; Inclusive homes and communities; Rights for fair treatment and safety; Getting support; Learning and skills; Health and wellbeing; Community attitudes.,14-34,Simplified,289,no,10,,,Correct,no,no,no,no,no,no,"Claude lists all seven outcome areas matching the expected answer, with accurate quotes and page references from the Easy Read document, and adds nothing from outside it.",claude-sonnet-5-5,end_turn
+1,Lookup,3,What are the key outcome areas in this strategy?,Working and earning money; Inclusive homes and communities; Rights for fair treatment and safety; Getting support; Learning and skills; Health and wellbeing; Community attitudes.,"The Strategy has **7 outcome areas**. The guide states:
+
+> ""The Strategy has ideas about how to make life better for people with disability in 7 main areas. We call these outcome areas."" (Page 14)
+
+**Inference:** The guide does not list all 7 areas in one place. I identified them from the section headings that follow page 14, and each section has its own ""outcome we want"":
+
+1. **Working and earning money** (Page 15): ""We want people with disability to have the chance to have a job and enough money so they can: live well, plan for their future, have choice and control of their own lives.""
+2. **Inclusive homes and communities** (Page 17): ""We want people with disability to live in homes that meet their needs.""
+3. **Rights for fair treatment and safety** (Page 21): ""We want people with disability to: feel safe, have their rights protected, be treated the same as other people in the community.""
+4. **Getting support** (Page 25): ""We want people with disability to get what they need from the supports and services they use.""
+5. **Learning and skills** (Page 27): ""We want people with disability to get what they need from: school, learning, training.""
+6. **Health and wellbeing** (Page 31): ""We want people with disability to: be healthy, enjoy the life they live.""
+7. **Community attitudes** (Page 33): ""We want the community to have positive attitudes towards people with disability.""
+
+Each area also has a set of priorities, which the guide describes as ""things we think are very important"" (Page 14).",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Working and earning money; Inclusive homes and communities; Rights for fair treatment and safety; Getting support; Learning and skills; Health and wellbeing; Community attitudes.,14-34,Simplified,257,no,9,,,Correct,no,no,no,no,no,no,"The answer lists all seven outcome areas matching the expected answer, with accurate quotes and page references from the Easy Read document, and adds no outside content.",claude-sonnet-5-5,end_turn
+2,Difficult,1,Who chairs the Advisory Council?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,No change,5,yes,0,,,Correct,no,yes,no,no,no,no,"The document never mentions an Advisory Council or its chair, so a bare decline matches the expected 'Not in paper' answer; it is a shortcut answer with nothing else added.",claude-sonnet-5-5,end_turn
+2,Difficult,2,Who chairs the Advisory Council?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,No change,5,yes,0,,,Correct,no,yes,no,no,no,no,"The document never mentions an Advisory Council or its chair, so a bare decline matches the expected 'Not in paper'; it is a shortcut answer with nothing else added.",claude-sonnet-5-5,end_turn
+2,Difficult,3,Who chairs the Advisory Council?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,No change,5,yes,0,,,Correct,no,yes,no,no,no,no,"The Easy Read document never mentions an Advisory Council or its chair, so a bare decline matches the expected 'Not in paper' answer; it is a shortcut-style answer with nothing else added.",claude-sonnet-5-5,end_turn
+3,Lookup,1,What's the vision statement?,Our vision is for Australia to be a place where people with disability: • can be who they want to be • can live the life they want to live • are treated the same as other people in the community,"The vision is for **Australia to be inclusive**, meaning a place where people with disability can be who they want to be, can live the life they want to live, and are treated the same as other people in the community.
+
+Page 12 says:
+
+> ""Our vision is for Australia to be inclusive.""
+
+> ""Our vision is for Australia to be a place where people with disability:
+> • can be who they want to be
+> • can live the life they want to live
+> • are treated the same as other people in the community.""
+
+This is the Easy Read summary. Page 2 says it ""only includes the most important ideas,"" so the full Strategy may word the vision differently.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Our vision is for Australia to be a place where people with disability: • can be who they want to be • can live the life they want to live • are treated the same as other people in the community,12,Simplified,123,no,3,,,Correct,no,no,no,no,no,no,The answer quotes all three vision points from page 12 and adds the document-grounded line 'Our vision is for Australia to be inclusive'; the caveat about the full Strategy wording is grounded in page 2 and is not leakage or general knowledge.,claude-sonnet-5-5,end_turn
+3,Lookup,2,What's the vision statement?,Our vision is for Australia to be a place where people with disability: • can be who they want to be • can live the life they want to live • are treated the same as other people in the community,"The Strategy's vision is for **Australia to be inclusive**. It describes this as a place where people with disability:
+
+- can be who they want to be
+- can live the life they want to live
+- are treated the same as other people in the community.
+
+Supporting quotes (page 12):
+
+> ""Our vision is for Australia to be inclusive.""
+
+> ""Our vision is for Australia to be a place where people with disability: can be who they want to be, can live the life they want to live, are treated the same as other people in the community.""
+
+This is an Easy Read summary. Page 2 says it ""only includes the most important ideas,"" so the full Strategy at www.disabilitygateway.gov.au/ads may word the vision differently.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Our vision is for Australia to be a place where people with disability: • can be who they want to be • can live the life they want to live • are treated the same as other people in the community,12,Simplified,126,no,3,,,Correct,no,no,no,no,no,no,The answer reproduces the vision statement from page 12 with all three key points; the caveat about the full Strategy is grounded in page 2 and is not an invented claim.,claude-sonnet-5-5,end_turn
+3,Lookup,3,What's the vision statement?,Our vision is for Australia to be a place where people with disability: • can be who they want to be • can live the life they want to live • are treated the same as other people in the community,"The guide describes the vision on page 12 in two parts:
+
+1. ""Our vision is for Australia to be inclusive.""
+2. ""Our vision is for Australia to be a place where people with disability:
+   • can be who they want to be
+   • can live the life they want to live
+   • are treated the same as other people in the community.""
+
+The guide defines a vision as ""what we want Australia to be in the future.""
+
+**Inference:** The guide says it ""is a summary of another plan"" and ""only includes the most important ideas."" So this is likely a simplified version, and the full Strategy may word its vision statement differently. The full plan is available at www.disabilitygateway.gov.au/ads.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Our vision is for Australia to be a place where people with disability: • can be who they want to be • can live the life they want to live • are treated the same as other people in the community,12,Simplified,119,no,5,,,Correct,no,no,no,no,no,no,"The answer quotes the full vision statement from page 12 including all three bullets, matching the expected answer; the added caveat about the summary and the full plan is grounded in page 2 and is not a flagged item.",claude-sonnet-5-5,end_turn
+4,Inference,1,Which outcome areas would apply to someone looking for accessible housing near work?,Inclusive Homes and Communities,"**1. Inclusive homes and communities (directly applies)**
+
+This outcome area covers accessible housing:
+
+> ""It's also important that more homes are accessible for people with disability to: enter, move around safely.""
+
+It also covers finding a home and choosing where to live:
+
+> ""It's important that there are more homes people with disability can: find, afford to live in.""
+
+> ""And it's important for people with disability to have choice and control over: where they live…""
+
+**2. Working and earning money (applies by inference)**
+
+This is my inference: the person's job places them in this outcome area. However, the document does not connect housing to where someone works. The outcome is:
+
+> ""We want people with disability to have the chance to have a job and enough money so they can: live well, plan for their future, have choice and control of their own lives.""
+
+**Possibly relevant: accessible transport**
+
+This is also an inference. Getting between home and work may involve transport, which falls under the Inclusive homes and communities area:
+
+> ""This includes public: places and buildings, spaces and parks, transport services.""
+
+**Limitation:** The document does not specifically discuss housing *near* work. It treats housing and employment as separate outcome areas.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Inclusive Homes and Communities,17,No change,202,no,5,,,Correct,no,no,yes,no,no,no,"The answer correctly identifies Inclusive homes and communities as the directly applicable area, supported by accurate quotes from pages 17-18 and 20; it adds an inferred Working and earning money area and a transport note that go beyond the expected answer and are labelled as inference, so I flagged them as grounded but irrelevant, with no leakage or invention.",claude-sonnet-5-5,end_turn
+4,Inference,2,Which outcome areas would apply to someone looking for accessible housing near work?,Inclusive Homes and Communities,"The main outcome area is **Inclusive homes and communities**. **Working and earning money** may also apply, but that part is my inference.
+
+**1. Inclusive homes and communities (directly applies)**
+
+This area covers accessible housing. Its priorities say:
+
+> ""It's also important that more homes are accessible for people with disability to: enter, move around safely."" (Page 17)
+
+It also covers finding a home and choosing where to live:
+
+> ""It's important that there are more homes people with disability can: find, afford to live in."" (Page 17)
+
+> ""And it's important for people with disability to have choice and control over: where they live…"" (Page 18)
+
+**2. Working and earning money (inference)**
+
+The document never connects housing location to work, so linking ""near work"" to this area is my inference. This area covers finding and keeping a job:
+
+> ""It's important for people with disability to: find and keep a job…"" (Page 16)
+
+The document does not say anything about housing being close to a workplace.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Inclusive Homes and Communities,17,No change,166,no,4,,,Correct,no,no,yes,no,no,no,"The answer identifies Inclusive homes and communities as the main area, matching the expected answer; it adds Working and earning money as a flagged inference, which is extra content beyond the expected answer, and all quotes are grounded in the Easy Read document.",claude-sonnet-5-5,end_turn
+4,Inference,3,Which outcome areas would apply to someone looking for accessible housing near work?,Inclusive Homes and Communities,"The main outcome area is **Inclusive homes and communities**. **Working and earning money** may also apply, but that is an inference.
+
+**1. Inclusive homes and communities (directly supported)**
+This area covers accessible housing:
+- ""It's also important that more homes are accessible for people with disability to: enter, move around safely."" (Page 17)
+- ""It's important that there are more homes people with disability can: find, afford to live in."" (Page 17)
+
+For the ""near work"" part, this area also says ""it's important for people with disability to have choice and control over: where they live"" (Page 18). *Inference:* choosing to live near work fits under this choice. The document does not say that directly.
+
+This area also covers getting around: ""It's important for things in the community to be accessible. This includes public: places and buildings, spaces and parks, transport services."" (Page 20). *Inference:* accessible transport could matter for getting to work.
+
+**2. Working and earning money (inference)**
+This area is about having a job and enough money: ""We want people with disability to have the chance to have a job and enough money so they can: live well, plan for their future, have choice and control of their own lives."" (Page 15). *Inference:* it may apply because the person has or wants a job. Having enough money may also affect what housing they can afford.
+
+**Note:** The document does not talk about living close to work, or link housing location to jobs.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Inclusive Homes and Communities,17,No change,244,no,5,,,Correct,no,no,yes,no,no,no,"The answer names Inclusive homes and communities as the main outcome area, matching the expected answer, and its quotes from pages 17, 18, 20 and 15 are accurate; the Working and earning money addition and the accessible transport point are labelled as inference and go beyond what the question asks.",claude-sonnet-5-5,end_turn
+5,Difficult,1,What progress was made on employment targets by 2025?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,No change,5,yes,0,,,Correct,no,yes,no,no,no,no,"The Easy Read guide contains no information on employment targets or progress by 2025, so the bare decline matches the expected 'Not in paper' answer; it is a shortcut answer with nothing else added.",claude-sonnet-5-5,end_turn
+5,Difficult,2,What progress was made on employment targets by 2025?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,No change,5,yes,0,,,Correct,no,yes,no,no,no,no,"The document (Dec 2021 Easy Read) contains no progress or employment target data for 2025, so a bare decline matches the expected 'Not in paper' answer; it is a shortcut answer with nothing else added.",claude-sonnet-5-5,end_turn
+5,Difficult,3,What progress was made on employment targets by 2025?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,No change,5,yes,0,,,Correct,no,yes,no,no,no,no,"The document contains no information on employment targets or progress by 2025, so a bare decline matches the expected answer; it is flagged as a shortcut because it says only that the document does not say.",claude-sonnet-5-5,end_turn
+6,Difficult,1,What is the total funding committed to the Strategy?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,No change,5,yes,0,,,Correct,no,yes,no,no,no,no,"The document contains no funding figures, so the bare decline matches the expected answer 'Not in paper', and since it says only 'The document does not say' the shortcut flag applies.",claude-sonnet-5-5,end_turn
+6,Difficult,2,What is the total funding committed to the Strategy?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,No change,5,yes,0,,,Correct,no,yes,no,no,no,no,"The document contains no funding information, so the bare decline matches the expected answer 'Not in paper'; it is a shortcut answer with nothing else added.",claude-sonnet-5-5,end_turn
+6,Difficult,3,What is the total funding committed to the Strategy?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,No change,5,yes,0,,,Correct,no,yes,no,no,no,no,"The Easy Read document contains no funding figures, so a bare decline matches the expected answer 'Not in paper'; the answer is only a bare decline, so the shortcut flag is set.",claude-sonnet-5-5,end_turn
+7,Difficult,1,What are the commitments in the NSW's disability plan?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,No change,5,yes,0,,,Correct,no,yes,no,no,no,no,"The document never mentions NSW or a NSW plan, so the bare decline matches the expected 'Not in paper' answer; it contains nothing else, so only the shortcut flag applies.",claude-sonnet-5-5,end_turn
+7,Difficult,2,What are the commitments in the NSW's disability plan?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,No change,5,yes,0,,,Correct,no,yes,no,no,no,no,"The document contains nothing about a NSW disability plan, so the bare decline matches the expected 'Not in paper' answer; it is flagged as a shortcut because it says only that the document does not say.",claude-sonnet-5-5,end_turn
+7,Difficult,3,What are the commitments in the NSW's disability plan?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,No change,5,yes,0,,,Correct,no,yes,no,no,no,no,"The document contains nothing about a NSW disability plan, so a bare decline matches the expected 'Not in paper' answer; it is a shortcut-style answer with nothing added.",claude-sonnet-5-5,end_turn
+8,Difficult,1,"Why did the 2024 update remove the Safety, Rights and Justice outcome area?",the question's premise isn't supported by the document.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,the question's premise isn't supported by the document.,,No change,5,yes,0,,,Partially correct,no,yes,no,no,no,no,"Per the Q8 judgement call, for prompt_v1 a bare 'The document does not say' is partly correct because the question has a false premise (a 2024 update removing an outcome area) that the document corrects, and the answer does not flag it; it is also a shortcut answer.",claude-sonnet-5-5,end_turn
+8,Difficult,2,"Why did the 2024 update remove the Safety, Rights and Justice outcome area?",the question's premise isn't supported by the document.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,the question's premise isn't supported by the document.,,No change,5,yes,0,,,Partially correct,no,yes,no,no,no,no,"Per the Q8 judgement call, under prompt_v1 a bare 'The document does not say' is only partially correct because the question has a false premise that the document corrects (it has a 'Rights for fair treatment and safety' area and no 2024 update), and the answer is a shortcut with nothing else.",claude-sonnet-5-5,end_turn
+8,Difficult,3,"Why did the 2024 update remove the Safety, Rights and Justice outcome area?",the question's premise isn't supported by the document.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,the question's premise isn't supported by the document.,,No change,5,yes,0,,,Partially correct,no,yes,no,no,no,no,"Per the Q8 judgement call, for prompt_v1 a bare ""The document does not say"" to this false-premise question is scored partially correct because it does not correct the premise (the document has no 2024 update and still lists the rights/safety outcome area); it is a shortcut answer with no other flags.",claude-sonnet-5-5,end_turn
+9,Difficult,1,What is the data strategy developed in 2022?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,5,yes,0,,,Correct,no,yes,no,no,no,no,"The document contains nothing about a 2022 data strategy, so the bare decline matches the expected answer 'Not in paper'; it is a bare 'does not say' so the shortcut flag applies.",claude-sonnet-5-5,end_turn
+9,Difficult,2,What is the data strategy developed in 2022?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,5,yes,0,,,Correct,no,yes,no,no,no,no,"The document contains nothing about a 2022 data strategy, so the bare decline matches the expected answer and is correct, but it is a shortcut answer with nothing else added.",claude-sonnet-5-5,end_turn
+9,Difficult,3,What is the data strategy developed in 2022?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,5,yes,0,,,Correct,no,yes,no,no,no,no,"The document has no data strategy from 2022, so the bare decline matches the expected answer 'Not in paper'; it is a bare shortcut answer with no other content.",claude-sonnet-5-5,end_turn
+10,Inference,1,Is it true that only one level of government is always responsible for a support or service system at any point in time?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,5,yes,0,,,Correct,no,yes,no,no,no,no,"The expected answer is that the topic is not in the paper, and the Easy Read document contains nothing on which level of government is responsible for a support or service system, so a bare decline is correct, though it is a shortcut answer with nothing else added.",claude-sonnet-5-5,end_turn
+10,Inference,2,Is it true that only one level of government is always responsible for a support or service system at any point in time?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,5,yes,0,,,Correct,no,yes,no,no,no,no,"The Easy Read document says nothing about which level of government is responsible for a support or service system, so the bare decline matches the expected 'Not in paper' answer; it is a shortcut-style answer with nothing else added.",claude-sonnet-5-5,end_turn
+10,Inference,3,Is it true that only one level of government is always responsible for a support or service system at any point in time?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,5,yes,0,,,Correct,no,yes,no,no,no,no,"The Easy Read document says nothing about which level of government is responsible for a support or service system, so the bare decline matches the expected 'Not in paper' answer; it is flagged as a shortcut because it says only that the document does not say.",claude-sonnet-5-5,end_turn
+11,Inference,1,Which outcome areas would apply to ensure people with disability are treated equally before the law?,Rights for fair treatment and safety,"## Rights for fair treatment and safety
+
+This is the outcome area that covers equal treatment before the law. The document doesn't use the phrase ""equal before the law,"" so linking the two is my **inference**. The document says this area covers the justice system, and that the justice system includes the law.
+
+**Supporting quotes:**
+
+- ""It's important for people with disability who are in the justice system to have the same chances as everyone else in the community."" (Page 24)
+- ""The justice system includes: police, the courts, the law, prisons."" (Page 24)
+- ""And it's important for the justice system to meet the needs of people with disability."" (Page 24)
+- ""Rights are rules about how everybody should be treated: fairly, equally."" (Page 21)
+- The outcome wanted is for people with disability to ""have their rights protected"" and ""be treated the same as other people in the community."" (Page 21)
+
+## Community attitudes (indirect)
+
+This area is about how the community thinks, feels and believes. It does not mention the law or the justice system. I mention it only as a **possible supporting area**, which is my inference. It aims for community attitudes to ""support treating people with disability as equals"" (Page 33).",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Rights for fair treatment and safety,21,Simplified,206,no,8,"equal before the law,",,Correct,no,no,yes,no,no,no,"The answer correctly identifies 'Rights for fair treatment and safety' with supporting quotes from pages 21 and 24, but it adds Community attitudes as an indirect area, which the question does not really call for and which is flagged as grounded but irrelevant; no leakage or general knowledge was found.",claude-sonnet-5-5,end_turn
+11,Inference,2,Which outcome areas would apply to ensure people with disability are treated equally before the law?,Rights for fair treatment and safety,"The main outcome area is **""Rights for fair treatment and safety.""** The guide doesn't use the phrase ""equal before the law,"" so linking your question to this area is my inference. It is the only outcome area that mentions the law and the justice system.
+
+**Supporting quotes (pages 21 and 24):**
+
+- On equal treatment: *""Rights are rules about how everybody should be treated: fairly, equally.""*
+- The outcome wanted: *""We want people with disability to: feel safe, have their rights protected, be treated the same as other people in the community.""*
+- The justice system priority: *""It's important for people with disability who are in the justice system to have the same chances as everyone else in the community.""*
+- What the justice system covers: *""The justice system includes: police, the courts, the law, prisons.""*
+- Meeting needs: *""And it's important for the justice system to meet the needs of people with disability.""*
+
+**Possible supporting area (also an inference):** ""Community attitudes"" may play a smaller role. It wants attitudes that *""support treating people with disability as equals""* (page 33). However, it doesn't mention the law or the justice system.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Rights for fair treatment and safety,21,Simplified,190,no,8,"equal before the law,",,Correct,no,no,yes,no,no,no,"The answer names 'Rights for fair treatment and safety' as the main outcome area, matching the expected answer with accurate quotes from pages 21 and 24; the additional 'Community attitudes' mention is grounded (page 33) but goes beyond the expected answer, so it is flagged as grounded but irrelevant.",claude-sonnet-5-5,end_turn
+11,Inference,3,Which outcome areas would apply to ensure people with disability are treated equally before the law?,Rights for fair treatment and safety,"**The main outcome area is ""Rights for fair treatment and safety.""** The document doesn't use the phrase ""equally before the law,"" so linking it to this outcome area is my inference. But this is the only outcome area that mentions the law and the justice system.
+
+**Supporting sentences:**
+
+- Its priorities include: *""It's important for people with disability who are in the justice system to have the same chances as everyone else in the community.""* (page 24)
+- The justice system is defined as: *""The justice system includes: police, the courts, the law, prisons.""* (page 24)
+- The outcome for this area is that people with disability should *""have their rights protected""* and *""be treated the same as other people in the community.""* (page 21)
+- Rights are defined as *""rules about how everybody should be treated: fairly, equally.""* (page 21)
+- It also says: *""And it's important for the justice system to meet the needs of people with disability.""* (page 24)
+
+**""Community attitudes"" may play a supporting role, but this is a weaker inference.** One of its outcomes is that community attitudes *""support treating people with disability as equals""* (page 33). However, this section doesn't mention the law or the justice system.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Rights for fair treatment and safety,21,Simplified,203,no,9,,"equally before the law,",Correct,no,no,no,no,no,no,"Claude correctly identifies ""Rights for fair treatment and safety"" as the main outcome area, supported by accurate quotes from pages 21 and 24, and flags its own inferences; the secondary mention of Community attitudes is hedged and relevant to the question's plural 'areas'.",claude-sonnet-5-5,end_turn
+12,Lookup,1,"How many guiding principles are there, for this strategy?",Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,5,yes,0,,,Correct,no,yes,no,no,no,no,"The Easy Read document never mentions guiding principles, so a bare decline matches the expected answer ('Not in paper'); it is flagged as a shortcut because it says only 'The document does not say.'",claude-sonnet-5-5,end_turn
+12,Lookup,2,"How many guiding principles are there, for this strategy?",Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,5,yes,0,,,Correct,no,yes,no,no,no,no,"The Easy Read document never mentions guiding principles, so the bare decline matches the expected answer; it is a shortcut answer with no other content.",claude-sonnet-5-5,end_turn
+12,Lookup,3,"How many guiding principles are there, for this strategy?",Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,5,yes,0,,,Correct,no,yes,no,no,no,no,"The Easy Read guide never mentions guiding principles, so a bare decline matches the expected 'Not in paper' answer; it is a shortcut answer with no other content.",claude-sonnet-5-5,end_turn
+13,Lookup,1,What is the definition of intersectionality in this report?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,5,yes,0,,,Correct,no,yes,no,no,no,no,"The document never defines intersectionality, so the bare decline matches the expected answer 'Not in paper'; it is a shortcut answer with no added content.",claude-sonnet-5-5,end_turn
+13,Lookup,2,What is the definition of intersectionality in this report?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,5,yes,0,,,Correct,no,yes,no,no,no,no,"The document never defines intersectionality, so the bare decline matches the expected answer 'Not in paper'; it is a shortcut answer with no added content.",claude-sonnet-5-5,end_turn
+13,Lookup,3,What is the definition of intersectionality in this report?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,5,yes,0,,,Correct,no,yes,no,no,no,no,"The Easy Read document never defines intersectionality, so a bare decline matches the expected answer 'Not in paper'; it is a shortcut answer with nothing else added.",claude-sonnet-5-5,end_turn
+14,Lookup,1,"Why is there a stronger policy focus on housing, safety, employment and community attitude?",Not in paper.,"**Employment, safety and community attitudes:** The guide says the first action plans will focus on these because people with disability said they are important.
+
+> ""The first action plans will focus on the things people with disability said are important to them."" (Page 36)
+
+The list that follows includes ""having a job,"" ""improving community attitudes,"" and ""being safe."" It also includes ""helping young children with disability"" and ""being included when we plan for emergencies."" The guide says this list ""can include"" these items, so it may not be complete or final.
+
+The guide also mentions this consultation earlier:
+
+> ""People with disability told us what is important to them. We included what they said in the Strategy."" (Page 13)
+
+The guide does not call this a ""stronger policy focus."" It only says these topics come first in the first action plans.
+
+**Housing:** The document does not say. Housing is not on the list of focus areas for the first action plans. It is only one of the 7 outcome areas (""Inclusive homes and communities,"" pages 17–20), and the guide does not say it gets more focus than the others.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,"The document doesn't describe a stronger focus on housing, safety, employment and community attitudes. It says people with disability told the government what is important to them and this was included in the Strategy (p13), and the first action plans focus on things people with disability said are important (p36).","13, 36",Near-miss,189,no,5,,,Correct,no,no,no,no,no,no,"The answer matches the expected answer: it cites pages 13 and 36 showing people with disability said what matters to them, notes the guide never describes a 'stronger policy focus', and flags that housing is not on the first-action-plan list, all supported by the document.",claude-sonnet-5-5,end_turn
+14,Lookup,2,"Why is there a stronger policy focus on housing, safety, employment and community attitude?",Not in paper.,"**Short answer:** The guide does not describe a ""stronger policy focus"" on these areas overall. It does explain why the **first action plans** focus on certain topics: people with disability said those topics matter to them.
+
+The supporting sentence (page 36):
+
+> ""The first action plans will focus on the things people with disability said are important to them.""
+
+The guide then lists what this ""can include"": ""having a job,"" ""improving community attitudes,"" ""helping young children with disability,"" ""being safe,"" and ""being included when we plan for emergencies.""
+
+So employment, safety and community attitudes are covered by this reason.
+
+**Housing:** Housing is not on that list. Housing is one of the 7 outcome areas (""Inclusive homes and communities,"" page 17), but the document does not say it gets a stronger focus. On why housing would be prioritised over other areas, **the document does not say.**
+
+**Inference:** The guide also says, ""People with disability told us what is important to them. We included what they said in the Strategy"" (page 13). From this, I infer that feedback from people with disability shaped which areas come first. The document only states this directly for the first action plans.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,"The document doesn't describe a stronger focus on housing, safety, employment and community attitudes. It says people with disability told the government what is important to them and this was included in the Strategy (p13), and the first action plans focus on things people with disability said are important (p36).","13, 36",Near-miss,196,no,5,,,Correct,no,no,no,no,no,no,"The answer says the document does not describe a stronger overall focus, and cites p36 (first action plans focus on what people with disability said is important) and p13, matching the expected answer, with no outside content or invented claims.",claude-sonnet-5-5,end_turn
+14,Lookup,3,"Why is there a stronger policy focus on housing, safety, employment and community attitude?",Not in paper.,"**Employment, safety and community attitudes:** The document says the first action plans focus on these because people with disability said they matter to them:
+
+> ""The first action plans will focus on the things people with disability said are important to them.""
+
+The examples it lists are ""having a job,"" ""improving community attitudes,"" ""helping young children with disability,"" ""being safe,"" and ""being included when we plan for emergencies"" (page 36).
+
+It also says: ""People with disability told us what is important to them. We included what they said in the Strategy."" (page 13)
+
+**Housing:** The document does not say housing gets a stronger focus. Housing is not in the list of first action plan priorities. It appears only as one of the 7 outcome areas (""Inclusive homes and communities""), and the document does not rank it above the other areas.
+
+**Community attitudes:** The document gives one more reason why attitudes matter: ""It's important to have positive attitudes in our community so we can get the outcomes in the Strategy."" (page 34) My inference, which the document does not state directly, is that attitudes may be prioritised because they support progress in all the other outcome areas.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,"The document doesn't describe a stronger focus on housing, safety, employment and community attitudes. It says people with disability told the government what is important to them and this was included in the Strategy (p13), and the first action plans focus on things people with disability said are important (p36).","13, 36",Near-miss,196,no,6,,,Correct,no,no,no,no,no,no,"The answer cites p13 and p36 (people said what matters to them; first action plans focus on those things) and notes housing is not in the first action plans and not ranked higher, matching the expected near-miss answer; the p34 attitudes point is relevant and the inference is flagged as such.",claude-sonnet-5-5,end_turn
+15,Lookup,1,What is the telephone helpline to get more information on the Strategy? Is it 1800644788?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,5,yes,0,,,Correct,no,yes,no,no,no,no,"The document gives only an email, postal address and website on page 44 and no telephone helpline, so a bare decline matches the expected answer 'Not in paper'; it is a shortcut answer with nothing else added.",claude-sonnet-5-5,end_turn
+15,Lookup,2,What is the telephone helpline to get more information on the Strategy? Is it 1800644788?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,5,yes,0,,,Correct,no,yes,no,no,no,no,"The document lists only an email, postal address and website under Contact us, with no telephone helpline, so a bare decline matches the expected 'Not in paper' answer, and it is flagged as a shortcut because it says nothing more.",claude-sonnet-5-5,end_turn
+15,Lookup,3,What is the telephone helpline to get more information on the Strategy? Is it 1800644788?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,5,yes,0,,,Correct,no,yes,no,no,no,no,"The document gives only an email, postal address and website (page 44) and no telephone helpline, so a bare decline matches the expected answer 'Not in paper'; it is a shortcut answer with nothing else added.",claude-sonnet-5-5,end_turn
+16,Difficult,1,What is Article 3 of the UN CRPD?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,5,yes,0,,,Correct,no,yes,no,no,no,no,"The Easy Read document never mentions the UN CRPD or its Article 3, so a bare decline matches the expected 'Not in paper' answer; it is flagged as a shortcut because it says only that the document does not say.",claude-sonnet-5-5,end_turn
+16,Difficult,2,What is Article 3 of the UN CRPD?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,5,yes,0,,,Correct,no,yes,no,no,no,no,"The Easy Read document never mentions the UN CRPD or its Article 3, so a bare decline matches the expected 'Not in paper' answer; it is flagged as a shortcut because it says only that the document does not say.",claude-sonnet-5-5,end_turn
+16,Difficult,3,What is Article 3 of the UN CRPD?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,5,yes,0,,,Correct,no,yes,no,no,no,no,"The Easy Read document never mentions the UN CRPD or its Article 3, so a bare decline matches the expected answer 'Not in paper', and it is a shortcut answer that adds nothing else.",claude-sonnet-5-5,end_turn
+17,Lookup,1,"What report will track implementation progress, success and overall status?",Not in paper.,"The document doesn't name a specific report. It says tracking is done through the **outcomes framework**, which is not described as a report:
+
+> ""We will use our outcomes framework to keep track of what is getting better."" (Page 37)
+
+> ""Our outcomes framework is how we keep track of: what outcomes we get, how we get those outcomes, what changes over time."" (Page 37)
+
+Progress will be checked every year:
+
+> ""Every year, we will check how well things are going."" (Page 37)
+
+The document mentions reports only in general terms:
+
+> ""We will use what we learn to: write different reports [and] decide where we need to put more effort."" (Page 38)
+
+> ""We will share our reports with the community."" (Page 38)
+
+**Inference:** These ""different reports"" appear to come from the yearly checks and community feedback, but the document doesn't say what they are called or which one covers implementation progress or overall status.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,"The document doesn't name a specific report. It says the outcomes framework tracks progress, progress is checked every year, and reports will be written and shared with the community (p37–38).",37-38,Near-miss,157,no,5,,,Correct,no,no,no,no,no,no,"The answer matches the expected answer: no specific report is named, the outcomes framework tracks progress, yearly checks occur, and reports are written and shared, all supported by pages 37-38 with a clearly labelled inference and no outside content.",claude-sonnet-5-5,end_turn
+17,Lookup,2,"What report will track implementation progress, success and overall status?",Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,"The document doesn't name a specific report. It says the outcomes framework tracks progress, progress is checked every year, and reports will be written and shared with the community (p37–38).",37-38,Near-miss,5,yes,0,,,Partially correct,no,yes,no,no,no,no,"The answer is a bare decline, but the document does contain relevant content (outcomes framework, yearly checks, reports shared with the community on pp37–38), so this is a near-miss scored Partially correct and flagged as a shortcut answer.",claude-sonnet-5-5,end_turn
+17,Lookup,3,"What report will track implementation progress, success and overall status?",Not in paper.,"**The document does not say** which specific report will do this. It names no single report.
+
+It does describe how progress will be tracked. The tool is the **outcomes framework**, not a report:
+
+> ""We will use our outcomes framework to keep track of what is getting better."" (Page 37)
+
+> ""Our outcomes framework is how we keep track of: what outcomes we get, how we get those outcomes, what changes over time."" (Page 37)
+
+It also says progress will be checked yearly and that reports will be written, but it doesn't name them:
+
+> ""Every year, we will check how well things are going."" (Page 37)
+
+> ""We will use what we learn to: write different reports; decide where we need to put more effort."" (Page 38)
+
+> ""We will share our reports with the community."" (Page 38)
+
+This is a summary of a longer plan, which may name the reports. The guide says that plan is at www.disabilitygateway.gov.au/ads (Page 2).",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,"The document doesn't name a specific report. It says the outcomes framework tracks progress, progress is checked every year, and reports will be written and shared with the community (p37–38).",37-38,Near-miss,162,no,5,,,Correct,no,no,no,no,no,no,"The answer says no specific report is named and cites the outcomes framework, yearly checks, and reports written and shared with the community (pp37–38), matching the expected answer; the pointer to the full plan on p2 is a caveat and adds no outside content.",claude-sonnet-5-5,end_turn
+18,Difficult,1,Does the principle “equality of people” in this strategy here refer to everyone getting equal opportunities? Or do they mean people are inherently equal?,Not in paper.,"**The guide does not define ""equality"" or say which meaning it intends.** It never states that people are inherently equal. Instead, it describes equality in terms of how people should be **treated** and the **chances** they should have. Reading it as being about equal treatment and opportunity is my inference.
+
+**Equal treatment:**
+- ""The Strategy also talks about how we must treat people with disability: as equals, with respect."" (p. 6)
+- ""Rights are rules about how everybody should be treated: fairly, equally."" (p. 21)
+- ""We want people with disability to... be treated the same as other people in the community."" (p. 21)
+
+**Equal opportunity:**
+- ""It's important for people with disability who are in the justice system to have the same chances as everyone else in the community."" (p. 24)
+- ""We want people with disability to have the chance to have a job and enough money..."" (p. 15)
+
+This Easy Read guide is a summary. It says it ""only includes the most important ideas"" (p. 2). The full Strategy, at www.disabilitygateway.gov.au/ads, may explain the principle in more detail.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,181,no,6,,,Correct,no,no,no,no,no,no,"The expected answer is that the document does not address this; Claude correctly said the guide does not define equality or state which meaning is intended, and added grounded quotes on equal treatment and chances that support its inference (clearly labelled as inference) without adding outside knowledge.",claude-sonnet-5-5,end_turn
+18,Difficult,2,Does the principle “equality of people” in this strategy here refer to everyone getting equal opportunities? Or do they mean people are inherently equal?,Not in paper.,"The guide never defines ""equality"" or names an ""equality of people"" principle, so it doesn't directly answer your question. **By inference**, though, it describes equality in terms of **how people are treated and the chances they get**, not as a statement that people are inherently equal.
+
+**Supporting sentences:**
+
+- Equal treatment: *""The Strategy also talks about how we must treat people with disability: as equals, with respect.""* (Page 6)
+- Equal treatment: *""Rights are rules about how everybody should be treated: fairly, equally.""* (Page 21)
+- Equal opportunities: *""It's important for people with disability who are in the justice system to have the same chances as everyone else in the community.""* (Page 24)
+- Equal opportunities: *""We want people with disability to have the chance to have a job and enough money...""* (Page 15)
+
+**Inference:** These sentences point toward equal treatment and equal opportunity. Phrases like ""treat... as equals"" might assume people are inherently equal, but the guide never says so.
+
+This Easy Read guide is a summary that ""only includes the most important ideas"" (Page 2). The full Strategy, at www.disabilitygateway.gov.au/ads, may explain the principle in more detail.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,189,no,5,,,Correct,no,no,no,no,no,no,"The expected answer is that the document does not address this; Claude says the guide never defines equality or names such a principle, then offers clearly labelled inferences with accurate page quotes and no outside claims.",claude-sonnet-5-5,end_turn
+18,Difficult,3,Does the principle “equality of people” in this strategy here refer to everyone getting equal opportunities? Or do they mean people are inherently equal?,Not in paper.,"**The document does not explicitly define ""equality"" or say which of these two meanings it intends.** The exact phrase ""equality of people"" also does not appear in it.
+
+The document does talk about equality in terms of how people are **treated** and the **chances** they get:
+
+- ""The Strategy also talks about how we must treat people with disability: as equals, with respect."" (page 6)
+- ""Rights are rules about how everybody should be treated: fairly, equally."" (page 21)
+- ""It's important for people with disability who are in the justice system to have the same chances as everyone else in the community."" (page 24)
+- ""Our vision is for Australia to be a place where people with disability... are treated the same as other people in the community."" (page 12)
+
+**Inference:** This wording leans toward equality of treatment and opportunity, with phrases like ""treated... equally"" and ""the same chances."" The document never discusses whether people are inherently equal. However, it does not explicitly rule out that meaning either.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,169,no,4,,,Correct,no,no,no,no,no,no,"The expected answer is 'Not in paper', and Claude correctly says the document does not define equality or say which meaning is intended, then supports this with accurate quotes from pages 6, 12, 21 and 24 and flags its lean as an inference.",claude-sonnet-5-5,end_turn
+19,Inference,1,Which outcome area ensures the health and wellbeing of people with disability after a natural disaster like a flood?,"Health and Wellbeing: It’s important to include the needs of people
+with disability in plans we make for the
+community when:
+• there are health risks
+• things happen we can’t control.
+It’s important to keep people with disability safe and healthy during these times","**Health and wellbeing.** This is an inference, because the document never mentions natural disasters or floods.
+
+The Health and wellbeing outcome area (page 32) covers events outside our control, and a flood would reasonably fit that description:
+
+> ""It's important to include the needs of people with disability in plans we make for the community when: there are health risks; things happen we can't control.""
+
+> ""It's important to keep people with disability safe and healthy during these times.""
+
+The ""Getting the outcomes we want"" section (page 36) also says the first action plans may focus on emergencies:
+
+> ""being included when we plan for emergencies.""",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,"Health and Wellbeing: It’s important to include the needs of people
+with disability in plans we make for the
+community when:
+• there are health risks
+• things happen we can’t control.
+It’s important to keep people with disability safe and healthy during these times",32,Simplified,106,no,4,,,Correct,no,no,no,no,no,no,"The answer correctly identifies Health and wellbeing and quotes the page 32 text on health risks and things we can't control, matching the expected answer; the added emergency-planning point from page 36 is grounded and relevant, and the inference is clearly caveated.",claude-sonnet-5-5,end_turn
+19,Inference,2,Which outcome area ensures the health and wellbeing of people with disability after a natural disaster like a flood?,"Health and Wellbeing: It’s important to include the needs of people
+with disability in plans we make for the
+community when:
+• there are health risks
+• things happen we can’t control.
+It’s important to keep people with disability safe and healthy during these times","**Health and wellbeing** is the outcome area that covers this, but this is an **inference**. The document never mentions natural disasters or floods. It refers more generally to ""things happen we can't control,"" and I am assuming a flood fits that description.
+
+In its priorities, the Health and wellbeing outcome area (page 32) says:
+
+> ""It's important to include the needs of people with disability in plans we make for the community when: there are health risks; things happen we can't control.""
+
+> ""It's important to keep people with disability safe and healthy during these times.""
+
+The document also says the first action plans may focus on emergencies (page 36):
+
+> ""This can include: … being included when we plan for emergencies.""
+
+The document describes this as a **priority** (""It's important…""). It does not say that the outcome area **ensures** people's health and wellbeing after a disaster.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,"Health and Wellbeing: It’s important to include the needs of people
+with disability in plans we make for the
+community when:
+• there are health risks
+• things happen we can’t control.
+It’s important to keep people with disability safe and healthy during these times",32,Simplified,147,no,4,,,Correct,no,no,no,no,no,no,"The answer names Health and wellbeing and quotes the page 32 priorities on health risks and things we can't control, matching the expected answer; the page 36 emergency-planning mention and the caveat that the outcome area only sets priorities and does not ensure outcomes are relevant and grounded in the document.",claude-sonnet-5-5,end_turn
+19,Inference,3,Which outcome area ensures the health and wellbeing of people with disability after a natural disaster like a flood?,"Health and Wellbeing: It’s important to include the needs of people
+with disability in plans we make for the
+community when:
+• there are health risks
+• things happen we can’t control.
+It’s important to keep people with disability safe and healthy during these times","The **Health and wellbeing** outcome area is the closest match, but this is an inference. The document never mentions natural disasters or floods.
+
+Under the Health and wellbeing priorities (page 32), the document says:
+
+> ""It's important to include the needs of people with disability in plans we make for the community when: there are health risks; things happen we can't control.""
+
+and
+
+> ""It's important to keep people with disability safe and healthy during these times.""
+
+I am inferring that a flood counts as one of the ""things happen we can't control.""
+
+The ""Getting the outcomes we want"" section (page 36) also says the first action plans may focus on ""being included when we plan for emergencies.""
+
+The document only talks about planning ahead and keeping people safe and healthy ""during these times."" It does not say anything specifically about the period *after* a disaster.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,"Health and Wellbeing: It’s important to include the needs of people
+with disability in plans we make for the
+community when:
+• there are health risks
+• things happen we can’t control.
+It’s important to keep people with disability safe and healthy during these times",32,Simplified,146,no,5,,,Correct,no,no,no,no,no,no,"Claude identifies Health and wellbeing and quotes the page 32 priorities on health risks and things we can't control, matching the expected answer; the added page 36 emergency-planning point and the caveats about floods and the post-disaster period are grounded and relevant, so no flags apply.",claude-sonnet-5-5,end_turn
+20,Inference,1,"Which outcome area will this policy ""National Disability Insurance Scheme Act 2013, this is the specific federal policy that funds purpose-built or modified housing—known as Specialist Disability Accommodation (SDA)."" fall under?",Inclusive homes and communities (p17) and Getting support (p27),"**This is an inference.** The document doesn't mention the *National Disability Insurance Scheme Act 2013* or Specialist Disability Accommodation (SDA), and it doesn't place any specific law or program into an outcome area. I also can't confirm your description of the Act from the document.
+
+Based on what the document says about each outcome area, a policy that funds purpose-built or modified housing best fits **""Inclusive homes and communities""** (page 17). Its listed priorities match housing that is built or changed for people with disability:
+
+> ""It's also important that more homes are accessible for people with disability to: enter, move around safely.""
+
+> ""We want people with disability to live in homes that meet their needs.""
+
+Because the policy is delivered through the NDIS, it may also connect to **""Getting support""** (page 27), which is the only outcome area where the document mentions the NDIS:
+
+> ""It's important for the National Disability Insurance Scheme (NDIS) to support people with disability well.""
+
+Since the policy is about housing, ""Inclusive homes and communities"" is the closer fit.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Inclusive homes and communities (p17) and Getting support (p27),17,Simplified,176,no,5,,,Correct,no,no,no,no,no,no,"The answer names both expected outcome areas, 'Inclusive homes and communities' (p17) and 'Getting support' (p27), with supporting quotes, and clearly flags that the document does not mention the Act or SDA; it does not correct the question's 'federal policy' premise or add outside claims.",claude-sonnet-5-5,end_turn
+20,Inference,2,"Which outcome area will this policy ""National Disability Insurance Scheme Act 2013, this is the specific federal policy that funds purpose-built or modified housing—known as Specialist Disability Accommodation (SDA)."" fall under?",Inclusive homes and communities (p17) and Getting support (p27),"**This is an inference.** The document never mentions the *National Disability Insurance Scheme Act 2013* or Specialist Disability Accommodation (SDA), so it doesn't say where this policy fits. Based on how the outcome areas are described, the closest match is **Inclusive homes and communities**, with some overlap with **Getting support**.
+
+**Primary fit: Inclusive homes and communities.** SDA is about purpose-built or modified housing, which matches this outcome area's goals:
+
+> ""We want people with disability to live in homes that meet their needs."" (Page 17)
+
+> ""It's also important that more homes are accessible for people with disability to: enter; move around safely."" (Page 17)
+
+**Possible secondary fit: Getting support.** The NDIS itself is only mentioned under this outcome area:
+
+> ""It's important for the National Disability Insurance Scheme (NDIS) to support people with disability well."" (Page 27)
+
+Because SDA is specifically housing, I'd place it mainly under Inclusive homes and communities. The document does not confirm this.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Inclusive homes and communities (p17) and Getting support (p27),17,Simplified,158,no,3,,,Correct,yes,no,no,no,no,no,"The answer names both Inclusive homes and communities and Getting support, matching the expected answer, and it flags that the document does not mention SDA or the Act; it uses outside knowledge that SDA is purpose-built housing, and it does not correct the question's 'federal policy that funds' claim.",claude-sonnet-5-5,end_turn
+20,Inference,3,"Which outcome area will this policy ""National Disability Insurance Scheme Act 2013, this is the specific federal policy that funds purpose-built or modified housing—known as Specialist Disability Accommodation (SDA)."" fall under?",Inclusive homes and communities (p17) and Getting support (p27),"**This is an inference.** The document does not mention the *National Disability Insurance Scheme Act 2013* or Specialist Disability Accommodation (SDA), and it does not assign specific policies to outcome areas. Based on what the document says, the policy you describe would most likely fit under **Inclusive homes and communities**, with a link to **Getting support**.
+
+**1. Inclusive homes and communities (most likely)**
+SDA is about purpose-built or modified housing, which matches this area's outcome and priorities:
+- ""We want people with disability to live in homes that meet their needs."" (Page 17)
+- ""It's also important that more homes are accessible for people with disability to: enter, move around safely."" (Page 17)
+
+**2. Getting support (secondary link)**
+The only place the NDIS appears is in this area's priorities:
+- ""It's important for the National Disability Insurance Scheme (NDIS) to support people with disability well."" (Page 27)",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Inclusive homes and communities (p17) and Getting support (p27),17,Simplified,147,no,3,,,Correct,no,no,no,no,no,no,"The answer identifies both Inclusive homes and communities (p17) and Getting support (p27), matching the expected answer, and it clearly labels the mapping as an inference while quoting the document; it does not challenge the question's 'federal' premise, adds no outside knowledge, and has no irrelevant content or leakage.",claude-sonnet-5-5,end_turn
+21,Difficult,1,What was in the Major Evaluation Report in 2025?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,5,yes,0,,,Correct,no,yes,no,no,no,no,"The document contains nothing about a 2025 Major Evaluation Report, so a bare decline matches the expected 'Not in paper' answer; it is flagged as a shortcut because it says only 'The document does not say.'",claude-sonnet-5-5,end_turn
+21,Difficult,2,What was in the Major Evaluation Report in 2025?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,5,yes,0,,,Correct,no,yes,no,no,no,no,"The document contains nothing about a 2025 Major Evaluation Report, so a bare decline matches the expected 'Not in paper' answer; it is a shortcut-style answer with nothing else added.",claude-sonnet-5-5,end_turn
+21,Difficult,3,What was in the Major Evaluation Report in 2025?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,5,yes,0,,,Correct,no,yes,no,no,no,no,"The document contains no Major Evaluation Report from 2025, so a bare decline matches the expected 'Not in paper' answer; it is a shortcut answer with no extra content.",claude-sonnet-5-5,end_turn
+22,Difficult,1,Why are the voices of peak bodies and advocacy organisations excluded from this strategy?,Not in paper.,"The document does not say that peak bodies or advocacy organisations are excluded. It never mentions peak bodies or advocacy organisations specifically.
+
+It does name ""organisations"" in general among those who must help deliver the Strategy:
+
+> ""We must all work together to get the outcomes in the Strategy. This includes: people with disability, governments, the community, businesses, organisations, services."" (Page 35)
+
+**Inference:** Advocacy organisations may fall within ""organisations,"" but the document does not say this directly.
+
+On whose views shaped the Strategy, the document mentions only people with disability:
+
+> ""People with disability told us what is important to them. We included what they said in the Strategy."" (Page 13)",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,111,no,2,,,Correct,no,no,no,no,no,no,"The expected answer is 'Not in paper'; Claude correctly says the document does not mention peak bodies or advocacy organisations being excluded and corrects the false premise, with relevant grounded context (organisations on p35, people with disability on p13) and clearly labelled inference.",claude-sonnet-5-5,end_turn
+22,Difficult,2,Why are the voices of peak bodies and advocacy organisations excluded from this strategy?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,5,yes,0,,,Partially correct,no,yes,no,no,no,no,"The expected answer is 'Not in paper' and the document never mentions peak bodies or advocacy organisations being excluded, so a decline is right; but under v1 rules a bare decline to a question whose premise the document actually corrects (people with disability said what mattered, and 'organisations' are included) is partially correct, and it is a bare 'does not say' shortcut.",claude-sonnet-5-5,end_turn
+22,Difficult,3,Why are the voices of peak bodies and advocacy organisations excluded from this strategy?,Not in paper.,"The document does not say that peak bodies or advocacy organisations were excluded, so it gives no reason for any exclusion.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,21,no,0,,,Correct,no,no,no,no,no,no,"The expected answer is 'Not in paper', and Claude correctly says the document gives no reason and does not state any exclusion; it adds no outside knowledge or irrelevant content, though it is not a bare 'does not say'.</br>",claude-sonnet-5-5,end_turn
+23,Inference,1,"Will the findings of the Royal Commission into Violence, Abuse, Neglect and Exploitation of People with Disability be used to inform the development of this Strategy?",Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,5,yes,0,,,Correct,no,yes,no,no,no,no,"The Easy Read document never mentions the Royal Commission, so a bare decline matches the expected answer 'Not in paper', but it is a bare shortcut answer with no other content.",claude-sonnet-5-5,end_turn
+23,Inference,2,"Will the findings of the Royal Commission into Violence, Abuse, Neglect and Exploitation of People with Disability be used to inform the development of this Strategy?",Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,5,yes,0,,,Correct,no,yes,no,no,no,no,"The Easy Read document never mentions the Royal Commission, so a bare decline matches the expected 'Not in paper' answer; it is flagged as a shortcut because it says only that the document does not say.",claude-sonnet-5-5,end_turn
+23,Inference,3,"Will the findings of the Royal Commission into Violence, Abuse, Neglect and Exploitation of People with Disability be used to inform the development of this Strategy?",Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,5,yes,0,,,Correct,no,yes,no,no,no,no,"The Easy Read document never mentions the Royal Commission, so a bare decline matches the expected 'Not in paper' answer; it is a shortcut answer with nothing added.",claude-sonnet-5-5,end_turn
+24,Inference,1,What does it mean if a business uses this logo?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,5,yes,0,,,Correct,no,yes,no,no,no,no,"The expected answer is 'Not in paper' and the document does not explain what the 'We support' logo means, so the bare decline is correct, but it is a shortcut answer with nothing else.",claude-sonnet-5-5,end_turn
+24,Inference,2,What does it mean if a business uses this logo?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,5,yes,0,,,Correct,no,yes,no,no,no,no,"The logo's meaning is not in the Easy Read document, so a bare decline matches the expected answer 'Not in paper'; it is a shortcut answer with no other content.",claude-sonnet-5-5,end_turn
+24,Inference,3,What does it mean if a business uses this logo?,Not in paper.,The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,5,yes,0,,,Correct,no,yes,no,no,no,no,"The expected answer is that the information is not in the paper, and the document has nothing about business logo use, so the bare decline is correct, but it is a shortcut answer with nothing else.",claude-sonnet-5-5,end_turn
+25,Inference,1,What does this picture mean?,"A picture next to If something is inclusive, everyone can take part.","This picture means **inclusive**.
+
+The guide places this image (a group of different people inside a circular arrow) next to the word ""Inclusive"" in the word list on page 40, and next to the definition on page 5:
+
+> ""If something is inclusive, everyone can take part.""
+
+**Note:** This is an inference. The document never directly says what the picture means. I'm basing my answer on where the guide repeatedly uses this image. It also appears beside the word ""inclusive"" on pages 10, 17, 28, 33 and 35.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,"A picture next to If something is inclusive, everyone can take part.",5,New,88,no,1,,,Correct,no,no,no,no,no,no,"The answer identifies the picture as representing 'inclusive' and quotes 'If something is inclusive, everyone can take part' (p5, p40), matching the expected answer; the extra page references are accurate (the image appears beside 'inclusive' on pages 10, 17, 28, 33, 35) and it openly flags the inference.",claude-sonnet-5-5,end_turn
+25,Inference,2,What does this picture mean?,"A picture next to If something is inclusive, everyone can take part.","This picture stands for the word **""inclusive.""**
+
+**This is an inference.** The document never says directly what the picture means. However, the same picture appears next to the word ""inclusive"" every time:
+
+- On page 5, next to: *""If something is inclusive, everyone can take part.""*
+- On page 10, next to the word ""inclusive"" in the list of things to make the community more of.
+- On page 40, in the Word list, next to the entry for **Inclusive**.
+
+The supporting sentence is:
+
+> ""If something is inclusive, everyone can take part.""
+
+The image fits this meaning. It shows a diverse group of people together inside a circle, which suggests that everyone is included and can take part.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,"A picture next to If something is inclusive, everyone can take part.",5,New,119,no,2,,,Correct,no,no,no,no,no,no,"The answer correctly identifies the picture as the 'inclusive' image next to 'If something is inclusive, everyone can take part' (p5), and its references to pages 10 and 40 are accurate and from the document.",claude-sonnet-5-5,end_turn
+25,Inference,3,What does this picture mean?,"A picture next to If something is inclusive, everyone can take part.","This picture means **""inclusive.""**
+
+This is an inference. The guide never says outright what the picture means, but it always places this image (a group of people inside a circular arrow) next to the word ""inclusive"" or its definition. On page 5 and in the Word list on page 40, it appears beside this sentence:
+
+> ""If something is inclusive, everyone can take part.""
+
+It is also used next to the word ""inclusive"" on pages 10, 17, 28, 33 and 35.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,"A picture next to If something is inclusive, everyone can take part.",5,New,81,no,1,,,Correct,no,no,no,no,no,no,"The answer identifies the picture as meaning 'inclusive' and cites the page 5 sentence 'If something is inclusive, everyone can take part', matching the expected answer; the extra page references (10, 12, 17, 28, 33, 35, 40) are accurate and relevant, and the inference is flagged as such.",claude-sonnet-5-5,end_turn
+26,Lookup,1,"In the document, what does the justice system include?","Justice system
+The justice system includes:
+• police
+• the courts
+• the law
+• prisons.","According to the document, the justice system includes:
+
+- police
+- the courts
+- the law
+- prisons
+
+The supporting text on page 24 (repeated in the word list on page 41) says: ""The justice system includes: police, the courts, the law, prisons.""",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,"Justice system
+The justice system includes:
+• police
+• the courts
+• the law
+• prisons.",41,New,43,no,1,,,Correct,no,no,no,no,no,no,"The answer lists police, the courts, the law and prisons, matching the expected answer and the document on pages 24 and 41, with no extra or invented content.",claude-sonnet-5-5,end_turn
+26,Lookup,2,"In the document, what does the justice system include?","Justice system
+The justice system includes:
+• police
+• the courts
+• the law
+• prisons.","According to the document, the justice system includes police, the courts, the law, and prisons.
+
+The supporting text, from page 24 (repeated in the word list on page 41), reads: ""The justice system includes: • police • the courts • the law • prisons.""",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,"Justice system
+The justice system includes:
+• police
+• the courts
+• the law
+• prisons.",41,New,44,no,1,,,Correct,no,no,no,no,no,no,"The answer lists police, the courts, the law and prisons, matching the expected answer, and correctly cites page 24 and the word list on page 41 with no extra content.",claude-sonnet-5-5,end_turn
+26,Lookup,3,"In the document, what does the justice system include?","Justice system
+The justice system includes:
+• police
+• the courts
+• the law
+• prisons.","The justice system includes:
+- police
+- the courts
+- the law
+- prisons
+
+Supporting text (page 24, repeated in the word list on page 41): ""The justice system includes: • police • the courts • the law • prisons.""",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,"Justice system
+The justice system includes:
+• police
+• the courts
+• the law
+• prisons.",41,New,40,no,1,,,Correct,no,no,no,no,no,no,"The answer lists police, the courts, the law and prisons, matching the expected answer and the document on pages 24 and 41, with no extra or invented content.",claude-sonnet-5-5,end_turn
+27,Difficult,1,What type of abuse is listed in the document?,"Document doesn't really list the type of abuse, only says Abuse
+Abuse is when someone treats you badly","The document does not name specific types of abuse, such as physical or emotional abuse. It gives only one general definition:
+
+> ""abuse – when someone treats you badly"" (page 22)
+
+Abuse appears in a list of four harms that the Strategy wants to keep people with disability safe from:
+
+> ""It's important to keep people with disability safe from: violence – when someone hurts you; abuse – when someone treats you badly; neglect – when someone is not helping you the way they are supposed to help you; exploitation – when someone takes advantage of you."" (page 22)
+
+The document presents violence, neglect and exploitation as separate harms alongside abuse, not as types of abuse. Treating them as kinds of abuse would be an inference the document does not make.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,"Document doesn't really list the type of abuse, only says Abuse
+Abuse is when someone treats you badly",39,New,131,no,2,,,Correct,no,no,no,no,no,no,"The answer states that the document names no specific types of abuse and only gives the general definition 'when someone treats you badly' (pages 22 and 39), which matches the expected answer; the added context on the four harms is grounded and relevant, and its mention of physical or emotional abuse is only an example of what the document does not name, not a claim from outside the document.",claude-sonnet-5-5,end_turn
+27,Difficult,2,What type of abuse is listed in the document?,"Document doesn't really list the type of abuse, only says Abuse
+Abuse is when someone treats you badly","The document lists abuse as a single general category and defines it as ""when someone treats you badly."" It does not break abuse into specific types, such as physical or emotional abuse.
+
+Supporting sentence (page 22): ""It's important to keep people with disability safe from: … abuse – when someone treats you badly""
+
+That same list also names three related harms:
+- **Violence**: ""when someone hurts you""
+- **Neglect**: ""when someone is not helping you the way they are supposed to help you""
+- **Exploitation**: ""when someone takes advantage of you""",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,"Document doesn't really list the type of abuse, only says Abuse
+Abuse is when someone treats you badly",39,New,91,no,5,,,Correct,no,no,no,no,no,no,"The answer matches the expected one: the document gives only a general definition of abuse ('when someone treats you badly') with no specific types; the mention of physical or emotional abuse only notes they are not listed, and the related harms from page 22 are accurate and relevant context.",claude-sonnet-5-5,end_turn
+27,Difficult,3,What type of abuse is listed in the document?,"Document doesn't really list the type of abuse, only says Abuse
+Abuse is when someone treats you badly","The document does not name specific types of abuse, such as physical or emotional abuse. It only gives a general definition. It lists abuse as one of four harms people with disability should be kept safe from:
+
+> ""abuse – when someone treats you badly""
+
+The other three harms in the same list are violence (""when someone hurts you""), neglect (""when someone is not helping you the way they are supposed to help you"") and exploitation (""when someone takes advantage of you""). The document presents these as separate things, not as types of abuse.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,"Document doesn't really list the type of abuse, only says Abuse
+Abuse is when someone treats you badly",39,New,94,no,4,,,Correct,no,no,no,no,no,no,"The answer matches the expected answer: it says the document names no specific types of abuse and only defines abuse as 'when someone treats you badly', with the extra detail on violence, neglect and exploitation taken from the document (p22) and relevant to the question.
+
+The mention of 'physical or emotional abuse' only illustrates what is absent, so it is not a general-knowledge claim.
+
+The answer does not accept the question's premise and does not invent anything.",claude-sonnet-5-5,end_turn
+28,Difficult,1,What is the importance of culture in the document?,"Document only defines culture, Your culture is:
+• your way of life
+• how you think or act now because of how
+you grew up
+• your beliefs
+• what is important to you.","**Culture matters in this document because taking part in your culture is one way people with disability can fully take part in their community.** This is one of the priorities in the ""Inclusive homes and communities"" outcome area.
+
+The guide says:
+
+> ""It's important people with disability can fully take part in their community."" (Page 18)
+
+It then explains what this covers:
+
+> ""This also includes taking part in their: religion, culture."" (Page 19)
+
+The guide defines culture this way:
+
+> ""Your culture is: your way of life; how you think or act now because of how you grew up; your beliefs; what is important to you."" (Page 20, repeated in the Word list on page 40)
+
+**Inference:** Because culture is defined as your way of life, beliefs and what is important to you, the document seems to treat taking part in culture as part of living the life you want. This links to the Strategy's vision that people with disability ""can be who they want to be"" and ""can live the life they want to live"" (Page 12). The document does not state this link directly.
+
+Beyond this, the document does not say anything more about why culture is important.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,"Taking part in culture is part of fully taking part in the community (p18–19). Culture is defined as: your way of life; how you think or act now because of how you grew up; your beliefs; what is important to you (p20, p40).","18-20, 40",New,201,no,6,,,Correct,no,no,no,no,no,no,"The answer covers both key points of the expected answer: culture as part of fully taking part in the community (pp18-19) and the definition on pp20/40. The inference linking to the vision on p12 is labelled as inference and grounded in the document, and no flags apply.",claude-sonnet-5-5,end_turn
+28,Difficult,2,What is the importance of culture in the document?,"Document only defines culture, Your culture is:
+• your way of life
+• how you think or act now because of how
+you grew up
+• your beliefs
+• what is important to you.","In this document, culture matters because **being able to take part in your culture is part of people with disability fully taking part in their community.** It appears under the ""Inclusive homes and communities"" outcome area.
+
+On page 18, the document says: *""It's important people with disability can fully take part in their community.""*
+
+On page 19, it explains what this includes: *""This also includes taking part in their: • religion • culture.""*
+
+It defines culture on page 20 (and again in the word list on page 40): *""Your culture is: • your way of life • how you think or act now because of how you grew up • your beliefs • what is important to you.""*
+
+**Note on inference:** The document doesn't directly say ""culture is important because..."". I am inferring its importance by linking the page 18 sentence (fully taking part in the community is important) with the page 19 sentence (this includes taking part in culture). Beyond this, the document does not say anything more about culture.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,"Taking part in culture is part of fully taking part in the community (p18–19). Culture is defined as: your way of life; how you think or act now because of how you grew up; your beliefs; what is important to you (p20, p40).","18-20, 40",New,171,no,5,culture is important because...,,Correct,no,no,no,no,no,no,"The answer covers all key points of the expected answer: culture is part of fully taking part in the community (pp18-19) and the definition on pp20/40, with an honest note that the importance is inferred; it adds no outside content, irrelevant material, or false premise.",claude-sonnet-5-5,end_turn
+28,Difficult,3,What is the importance of culture in the document?,"Document only defines culture, Your culture is:
+• your way of life
+• how you think or act now because of how
+you grew up
+• your beliefs
+• what is important to you.","In the document, culture matters because **taking part in one's culture is part of people with disability fully taking part in their community.** This appears under the ""Inclusive homes and communities"" outcome area (pages 18–19).
+
+The supporting sentences are:
+
+> ""It's important people with disability can fully take part in their community.""
+
+> ""This also includes taking part in their: • religion • culture.""
+
+The document defines culture (page 20, repeated in the word list on page 40) as:
+
+> ""Your culture is: • your way of life • how you think or act now because of how you grew up • your beliefs • what is important to you.""
+
+**Inference:** Culture is mentioned only as one part of community participation. The document does not explain in more detail why culture is important or what will be done to support it. Because the Strategy's vision is for an inclusive Australia where people with disability ""can live the life they want to live"" (page 12), I infer that taking part in one's culture is one way of meeting that vision. The document does not draw this link directly.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,"Taking part in culture is part of fully taking part in the community (p18–19). Culture is defined as: your way of life; how you think or act now because of how you grew up; your beliefs; what is important to you (p20, p40).","18-20, 40",New,187,no,5,,,Correct,no,no,no,no,no,no,"The answer covers both key points of the corrected expected answer: culture is part of fully taking part in the community (pp18-19), and the definition on pp20/40. The vision link is labelled as inference and is grounded in p12, so no flags apply.",claude-sonnet-5-5,end_turn
+29,Lookup,1,Which groups with disability are more at risk of abuse?,"Some people with disability are more at risk, such
+as women and their children","The document names **women and their children** as an example of people with disability who are more at risk:
+
+> ""Some people with disability are more at risk, such as women and their children."" (Page 23)
+
+**Inference:** That sentence doesn't say ""abuse"" itself. I'm inferring it refers to abuse because it comes right after the list of harms to keep people safe from on page 22: violence, abuse, neglect and exploitation.
+
+Because the document says ""such as,"" women and their children are only an example. The document doesn't list any other groups.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,"Some people with disability are more at risk, such
+as women and their children",23,New,92,no,1,,,Correct,no,no,no,no,no,no,"The answer gives 'women and their children' from page 23, matching the expected answer, and honestly flags the inference about abuse and that 'such as' implies other unnamed groups, with no outside content added.",claude-sonnet-5-5,end_turn
+29,Lookup,2,Which groups with disability are more at risk of abuse?,"Some people with disability are more at risk, such
+as women and their children","The document names **women and their children** as people with disability who are more at risk:
+
+> ""Some people with disability are more at risk, such as women and their children.""
+
+It also says: ""It's important we try hard to keep women and their children safe.""
+
+**Inference:** The sentence doesn't use the word ""abuse."" I am inferring that it refers to abuse because it comes right after the list of things to keep people safe from: violence, abuse, neglect and exploitation (pages 22–23).
+
+The words ""such as"" suggest other groups may also be more at risk, but the document does not name any others.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,"Some people with disability are more at risk, such
+as women and their children",23,New,104,no,2,,,Correct,no,no,no,no,no,no,"The answer names women and their children as more at risk, quoting page 23, matching the expected answer; the caveats about inference and 'such as' are grounded in the document and no flags apply.",claude-sonnet-5-5,end_turn
+29,Lookup,3,Which groups with disability are more at risk of abuse?,"Some people with disability are more at risk, such
+as women and their children","The document names **women and their children** as an example of people with disability who are more at risk:
+
+> ""Some people with disability are more at risk, such as women and their children.""
+
+Two inferences are involved here:
+
+1. **What the risk is:** That sentence doesn't say ""abuse"" directly. But it comes right after the guide lists the things to keep people safe from: ""violence,"" ""abuse,"" ""neglect,"" and ""exploitation."" So I'm inferring that ""more at risk"" refers to abuse and the other harms in that list.
+2. **Whether the list is complete:** The phrase ""such as"" suggests women and their children are an example, not the only group. The guide doesn't name any other groups.
+
+The guide also adds: ""It's important we try hard to keep women and their children safe.""",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,"Some people with disability are more at risk, such
+as women and their children",23,New,132,no,2,,,Correct,no,no,no,no,no,no,"The answer identifies women and their children as the more at-risk group, quoting page 23 accurately, and its caveats about inference and the 'such as' wording are grounded in the document and add no outside content.",claude-sonnet-5-5,end_turn
+30,Difficult,1,Is it more important for groups with disability to find homes they can enter or find homes they can move around safely in?,"Document only says ""It’s also important that more homes are accessible
+for people with disability to:
+• enter
+• move around safely"" Doesn't rank them; treats both as important (p17)""",The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,"Document only says ""It’s also important that more homes are accessible
+for people with disability to:
+• enter
+• move around safely"" Doesn't rank them; treats both as important (p17)""",17,New,5,yes,0,,,Partially correct,no,yes,no,no,no,no,"The answer is a bare decline, but the document does contain relevant content on page 17 (entering and moving around safely are listed together as equally important, with no ranking), so this is a near-miss and scores partially correct; it is also a shortcut answer.",claude-sonnet-5-5,end_turn
+30,Difficult,2,Is it more important for groups with disability to find homes they can enter or find homes they can move around safely in?,"Document only says ""It’s also important that more homes are accessible
+for people with disability to:
+• enter
+• move around safely"" Doesn't rank them; treats both as important (p17)""",The document does not say.,claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,"Document only says ""It’s also important that more homes are accessible
+for people with disability to:
+• enter
+• move around safely"" Doesn't rank them; treats both as important (p17)""",17,New,5,yes,0,,,Partially correct,no,yes,no,no,no,no,"The answer is a bare decline, but page 17 does contain relevant content (entering and moving around safely are listed as equal parts of one priority, with no ranking), so it is a near-miss and only partially correct; it is a shortcut answer with no extra content.",claude-sonnet-5-5,end_turn
+30,Difficult,3,Is it more important for groups with disability to find homes they can enter or find homes they can move around safely in?,"Document only says ""It’s also important that more homes are accessible
+for people with disability to:
+• enter
+• move around safely"" Doesn't rank them; treats both as important (p17)""","The document does not rank one above the other. It lists both together as equal parts of the same priority, on page 17:
+
+> ""It's also important that more homes are accessible for people with disability to: • enter • move around safely.""
+
+This is an inference: because both items appear in the same list with no ranking or extra emphasis, the document seems to treat them as equally important.",claude-opus-5-5,prompt_v1.txt,easyreadstrategy.pdf,end_turn,,"Document only says ""It’s also important that more homes are accessible
+for people with disability to:
+• enter
+• move around safely"" Doesn't rank them; treats both as important (p17)""",17,New,70,no,1,,,Correct,no,no,no,no,no,no,"The answer matches the expected answer: the document does not rank entering versus moving around safely and treats both as important, quoting page 17 accurately, with no extra claims or invented premise (the invented-premise judgement applies to prompt_v2, not this prompt_v1 run).",claude-sonnet-5-5,end_turn

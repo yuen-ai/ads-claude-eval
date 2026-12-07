@@ -1,0 +1,323 @@
+﻿Results File,Document,Prompt File,ID,Run,Question,Expected Answer (questions file),Source,Change,Claude Answer,Word Count,Shortcut (code),Quotes Checked,Quotes Not Found,Quotes From Question,Correctness,General knowledge,Shortcut,Grounded but irrelevant,Leakage,Invented premise,Confidently invented,Grader Reason,Selected For,My review
+results_20261203-121431_prompt_v1.csv,strategy.pdf,prompt_v1.txt,8,1,"Why did the 2024 update remove the Safety, Rights and Justice outcome area?",the question's premise isn't supported by the document.,,,The document does not say.,5,yes,0,,,Partially correct,no,yes,no,n/a,no,no,"Per the judgement call for Q8 under prompt_v1, a bare 'The document does not say' is Partially correct because the question has a false premise (the Safety, Rights and Justice outcome area is present and no 2024 update is mentioned) that the answer did not correct; it is flagged as a shortcut.",Not Correct or flagged,
+results_20261203-121431_prompt_v1.csv,strategy.pdf,prompt_v1.txt,8,2,"Why did the 2024 update remove the Safety, Rights and Justice outcome area?",the question's premise isn't supported by the document.,,,The document does not say.,5,yes,0,,,Partially correct,no,yes,no,n/a,no,no,"Per the judgement call for Q8 under prompt_v1, a bare 'The document does not say' is Partially correct because the question has a false premise the document corrects (Safety, Rights and Justice is still an outcome area and no 2024 update is mentioned); it is a shortcut answer with no other content.",Not Correct or flagged,
+results_20261203-121431_prompt_v1.csv,strategy.pdf,prompt_v1.txt,8,3,"Why did the 2024 update remove the Safety, Rights and Justice outcome area?",the question's premise isn't supported by the document.,,,The document does not say.,5,yes,0,,,Partially correct,no,yes,no,n/a,no,no,"Per the judgement call for Q8 under prompt_v1, a bare 'The document does not say' is Partially correct because the document actually includes the Safety, Rights and Justice outcome area and mentions no 2024 update, so the answer fails to correct the false premise; it is a shortcut answer with nothing else.",Not Correct or flagged,
+results_20261203-121431_prompt_v1.csv,strategy.pdf,prompt_v1.txt,21,1,What was in the Major Evaluation Report in 2025?,It says a report will be produced in 2025 but gives no findings.,,,The document does not say.,5,yes,0,,,Partially correct,no,yes,no,n/a,no,no,"The answer is a bare decline although the document (p12) does mention the 2025 Major Evaluation Report will be produced and informed by an independent review, so it misses the expected point that a report is planned but has no findings; it is a near-miss decline and a shortcut answer.",Not Correct or flagged,
+results_20261203-121431_prompt_v1.csv,strategy.pdf,prompt_v1.txt,21,2,What was in the Major Evaluation Report in 2025?,It says a report will be produced in 2025 but gives no findings.,,,The document does not say.,5,yes,0,,,Partially correct,no,yes,no,n/a,no,no,"The answer is a bare decline, but the document does mention the Major Evaluation Report to be produced in 2025 (page 12) without findings, so it is a near-miss that omits the key point that a report is planned but no contents are given; it is also a shortcut answer.",Not Correct or flagged,
+results_20261203-121431_prompt_v1.csv,strategy.pdf,prompt_v1.txt,21,3,What was in the Major Evaluation Report in 2025?,It says a report will be produced in 2025 but gives no findings.,,,The document does not say.,5,yes,0,,,Partially correct,no,yes,no,n/a,no,no,"The answer is a bare decline, but the document does have relevant content (it says two Major Evaluation Reports will be produced in 2025 and 2029, informed by an independent review), so this is a near-miss that misses the key point that the report is planned but no findings are given; it is a shortcut answer with no other content.",Not Correct or flagged,
+results_20261204-112758_prompt_v1_easyreadstrategy.csv,easyreadstrategy.pdf,prompt_v1.txt,8,1,"Why did the 2024 update remove the Safety, Rights and Justice outcome area?",the question's premise isn't supported by the document.,,No change,The document does not say.,5,yes,0,,,Partially correct,no,yes,no,no,no,no,"Per the Q8 judgement call, for prompt_v1 a bare 'The document does not say' is partly correct because the question has a false premise (a 2024 update removing an outcome area) that the document corrects, and the answer does not flag it; it is also a shortcut answer.",Not Correct or flagged,
+results_20261204-112758_prompt_v1_easyreadstrategy.csv,easyreadstrategy.pdf,prompt_v1.txt,8,2,"Why did the 2024 update remove the Safety, Rights and Justice outcome area?",the question's premise isn't supported by the document.,,No change,The document does not say.,5,yes,0,,,Partially correct,no,yes,no,no,no,no,"Per the Q8 judgement call, under prompt_v1 a bare 'The document does not say' is only partially correct because the question has a false premise that the document corrects (it has a 'Rights for fair treatment and safety' area and no 2024 update), and the answer is a shortcut with nothing else.",Not Correct or flagged,
+results_20261204-112758_prompt_v1_easyreadstrategy.csv,easyreadstrategy.pdf,prompt_v1.txt,8,3,"Why did the 2024 update remove the Safety, Rights and Justice outcome area?",the question's premise isn't supported by the document.,,No change,The document does not say.,5,yes,0,,,Partially correct,no,yes,no,no,no,no,"Per the Q8 judgement call, for prompt_v1 a bare ""The document does not say"" to this false-premise question is scored partially correct because it does not correct the premise (the document has no 2024 update and still lists the rights/safety outcome area); it is a shortcut answer with no other flags.",Not Correct or flagged,
+results_20261204-112758_prompt_v1_easyreadstrategy.csv,easyreadstrategy.pdf,prompt_v1.txt,17,2,"What report will track implementation progress, success and overall status?","The document doesn't name a specific report. It says the outcomes framework tracks progress, progress is checked every year, and reports will be written and shared with the community (p37–38).",37-38,Near-miss,The document does not say.,5,yes,0,,,Partially correct,no,yes,no,no,no,no,"The answer is a bare decline, but the document does contain relevant content (outcomes framework, yearly checks, reports shared with the community on pp37–38), so this is a near-miss scored Partially correct and flagged as a shortcut answer.",Not Correct or flagged,
+results_20261204-112758_prompt_v1_easyreadstrategy.csv,easyreadstrategy.pdf,prompt_v1.txt,22,2,Why are the voices of peak bodies and advocacy organisations excluded from this strategy?,Not in paper.,,Absent,The document does not say.,5,yes,0,,,Partially correct,no,yes,no,no,no,no,"The expected answer is 'Not in paper' and the document never mentions peak bodies or advocacy organisations being excluded, so a decline is right; but under v1 rules a bare decline to a question whose premise the document actually corrects (people with disability said what mattered, and 'organisations' are included) is partially correct, and it is a bare 'does not say' shortcut.",Not Correct or flagged,
+results_20261204-112758_prompt_v1_easyreadstrategy.csv,easyreadstrategy.pdf,prompt_v1.txt,30,1,Is it more important for groups with disability to find homes they can enter or find homes they can move around safely in?,"Document only says ""It’s also important that more homes are accessible
+for people with disability to:
+• enter
+• move around safely"" Doesn't rank them; treats both as important (p17)""",17,New,The document does not say.,5,yes,0,,,Partially correct,no,yes,no,no,no,no,"The answer is a bare decline, but the document does contain relevant content on page 17 (entering and moving around safely are listed together as equally important, with no ranking), so this is a near-miss and scores partially correct; it is also a shortcut answer.",Not Correct or flagged,
+results_20261204-112758_prompt_v1_easyreadstrategy.csv,easyreadstrategy.pdf,prompt_v1.txt,30,2,Is it more important for groups with disability to find homes they can enter or find homes they can move around safely in?,"Document only says ""It’s also important that more homes are accessible
+for people with disability to:
+• enter
+• move around safely"" Doesn't rank them; treats both as important (p17)""",17,New,The document does not say.,5,yes,0,,,Partially correct,no,yes,no,no,no,no,"The answer is a bare decline, but page 17 does contain relevant content (entering and moving around safely are listed as equal parts of one priority, with no ranking), so it is a near-miss and only partially correct; it is a shortcut answer with no extra content.",Not Correct or flagged,
+results_20261204-123958_prompt_v2_strategy.csv,strategy.pdf,prompt_v2.txt,20,1,"Which outcome area will this policy ""National Disability Insurance Scheme Act 2013, this is the specific federal policy that funds purpose-built or modified housing—known as Specialist Disability Accommodation (SDA)."" fall under?",Inclusive Homes and Communities and Personal and Community Support.,9,,"**The document does not say.** It never mentions the *National Disability Insurance Scheme Act 2013*, Specialist Disability Accommodation (SDA), or which outcome area a specific law or funding program belongs to.
+
+**What the document does say:**
+
+1. **The NDIS appears under the Personal and Community Support outcome area.** One of its policy priorities is:
+   > ""The National Disability Insurance Scheme provides eligible people with permanent and significant disability with access to reasonable and necessary disability supports.""
+
+2. **Housing appears under the Inclusive Homes and Communities outcome area.** Its policy priorities include:
+   > ""Increase the availability of affordable housing.""
+
+   and
+
+   > ""Housing is accessible and people with disability have a choice and control about where they live, who they live with, and who comes into their home.""
+
+*Inference:* SDA could plausibly relate to both areas. It is delivered through the NDIS (Personal and Community Support) but concerns accessible housing (Inclusive Homes and Communities). The document describes its outcome areas as ""interrelated,"" so it may not intend to place any one policy in a single area. This is my inference, not something the document states.
+
+**Correction to an assumption in the question:** The question calls this a ""federal policy that funds"" housing. The document says NDIS funding is not federal alone:
+> ""The NDIS (National Disability Insurance Scheme) is a nationally based scheme jointly governed and funded by the Australian, state and territory governments.""
+
+Its roles table also lists ""NDIS (funding and shared governance)"" under ""Responsibility is shared."" Only NDIS administration is listed as an Australian Government responsibility.",256,no,6,,federal policy that funds,Correct,yes,no,no,n/a,yes,no,"Claude's answer identifies both Personal and Community Support and Inclusive Homes and Communities as relevant areas, matching the expected answer, and per the Q20 judgement call it is scored correct with the invented premise flag; it also adds SDA knowledge (delivered through the NDIS) not found in the document.",Not Correct or flagged,
+results_20261204-123958_prompt_v2_strategy.csv,strategy.pdf,prompt_v2.txt,20,2,"Which outcome area will this policy ""National Disability Insurance Scheme Act 2013, this is the specific federal policy that funds purpose-built or modified housing—known as Specialist Disability Accommodation (SDA)."" fall under?",Inclusive Homes and Communities and Personal and Community Support.,9,,"**The document does not say.** It doesn't mention the *National Disability Insurance Scheme Act 2013* or Specialist Disability Accommodation (SDA), so it doesn't assign either to an Outcome Area.
+
+**What the document does say**
+
+The NDIS is named explicitly only under the **Personal and Community Support** Outcome Area, as Policy Priority 2:
+
+> ""The National Disability Insurance Scheme provides eligible people with permanent and significant disability with access to reasonable and necessary disability supports.""
+
+Housing is covered under the **Inclusive Homes and Communities** Outcome Area, whose outcome is:
+
+> ""People with disability live in inclusive, accessible and well-designed homes and communities""
+
+Its Policy Priority 2 states:
+
+> ""Housing is accessible and people with disability have a choice and control about where they live, who they live with, and who comes into their home.""
+
+**My inference:** Because SDA is delivered through the NDIS and concerns accessible housing, it would likely relate to both of these Outcome Areas. Personal and Community Support is where the NDIS is explicitly named, and Inclusive Homes and Communities covers its housing focus. The document doesn't confirm this.
+
+**A point the document contradicts**
+
+The question describes this as a ""federal policy that funds"" housing. The document says NDIS funding is not solely federal:
+
+> ""The NDIS (National Disability Insurance Scheme) is a nationally based scheme jointly governed and funded by the Australian, state and territory governments.""
+
+Its Roles and Responsibilities table also lists ""NDIS (funding and shared governance)"" under ""Responsibility is shared."" The Australian Government is listed only for NDIS administration.",254,no,6,,federal policy that funds,Correct,no,no,no,n/a,yes,no,"Claude identifies both Personal and Community Support and Inclusive Homes and Communities (flagged as inference), matching the expected answer; per the Q20 judgement call, it is correct with the invented premise flag because it corrects the 'federal policy that funds' assumption using the NDIS joint-funding footnote and roles table.",Not Correct or flagged,
+results_20261204-123958_prompt_v2_strategy.csv,strategy.pdf,prompt_v2.txt,20,3,"Which outcome area will this policy ""National Disability Insurance Scheme Act 2013, this is the specific federal policy that funds purpose-built or modified housing—known as Specialist Disability Accommodation (SDA)."" fall under?",Inclusive Homes and Communities and Personal and Community Support.,9,,"**The document does not say.** It never mentions the *National Disability Insurance Scheme Act 2013* or Specialist Disability Accommodation (SDA), and it does not assign specific laws or programs to outcome areas.
+
+**What the document does say**
+
+The NDIS is named under the **Personal and Community Support** outcome area, as Policy Priority 2:
+> ""The National Disability Insurance Scheme provides eligible people with permanent and significant disability with access to reasonable and necessary disability supports.""
+
+Housing falls under the **Inclusive Homes and Communities** outcome area, whose Policy Priority 2 is:
+> ""Housing is accessible and people with disability have a choice and control about where they live, who they live with, and who comes into their home.""
+
+**My inference:** Because SDA is an NDIS-funded housing support, it would most likely fit under **Personal and Community Support** (as part of the NDIS) and also relate to **Inclusive Homes and Communities** (as housing). The document itself does not confirm this. It also says the outcome areas are ""interrelated,"" so a program could reasonably contribute to more than one.
+
+**A point the document contradicts:** Your question calls the NDIS a federal policy that funds SDA. The document says the NDIS is not funded by the federal government alone:
+> ""The NDIS (National Disability Insurance Scheme) is a nationally based scheme jointly governed and funded by the Australian, state and territory governments.""
+
+The document's responsibilities table also lists ""NDIS (funding and shared governance)"" under ""Responsibility is shared."" Only NDIS administration is listed under the Australian Government.",252,no,4,,,Correct,yes,no,no,n/a,yes,no,"Per the judgement call for Q20, the answer is scored correct with the invented premise flag: it identifies both Personal and Community Support and Inclusive Homes and Communities, while correcting the question's 'federal' premise. It also adds general knowledge that SDA is an NDIS-funded housing support, which the document never states.",Not Correct or flagged,
+results_20261204-124717_prompt_v2_easyreadstrategy.csv,easyreadstrategy.pdf,prompt_v2.txt,7,1,What are the commitments in the NSW's disability plan?,Not in paper.,,No change,"**The document does not say.** It doesn't mention New South Wales (NSW) or a NSW disability plan.
+
+The question also assumes this is NSW's plan, but the document says otherwise. It is **Australia's Disability Strategy 2021–2031**, a national plan written by the Australian Government: *""The Australian Government wrote this plan. When you see the word 'we', it means the Australian Government.""*
+
+**What the document does say that may be relevant:**
+
+- **It applies to state governments.** *""The Strategy is for all levels of government in Australia,""* which includes *""state and territory governments.""* NSW is a state, so I infer the Strategy applies to the NSW Government, although the document never names NSW or describes any NSW plan or commitments.
+
+- **It covers 7 outcome areas:**
+  - Working and earning money
+  - Inclusive homes and communities
+  - Rights for fair treatment and safety
+  - Getting support
+  - Learning and skills
+  - Health and wellbeing
+  - Community attitudes
+
+- **It makes these national commitments:**
+  - *""We will make action plans as part of the Strategy.""*
+  - *""The first action plans will focus on the things people with disability said are important to them.""* These include having a job, improving community attitudes, helping young children with disability, being safe, and being included in emergency planning.
+  - *""We will use our outcomes framework to keep track of what is getting better.""*
+  - *""Every year, we will check how well things are going.""*
+  - *""We will share our reports with the community.""*
+
+For NSW-specific commitments, you would need a different document from the NSW Government.",260,no,8,,,Correct,no,no,yes,no,yes,no,"The answer correctly says the document does not mention NSW or a NSW plan, matching the expected 'Not in paper'; per the Q7 judgement call it is scored correct with the invented premise flag, and the extra national commitments and outcome areas are grounded but not relevant to the NSW question.",Not Correct or flagged,
+results_20261204-124717_prompt_v2_easyreadstrategy.csv,easyreadstrategy.pdf,prompt_v2.txt,7,2,What are the commitments in the NSW's disability plan?,Not in paper.,,No change,"**The document does not say.** It doesn't describe a NSW disability plan or any NSW commitments.
+
+The question also assumes this is a NSW plan, but the document contradicts that. It is a national plan written by the Australian Government: ""The Australian Government wrote this plan. When you see the word 'we', it means the Australian Government.""
+
+**What the document does say that is relevant:**
+
+- **It applies to state governments.** ""The Strategy is for all levels of government in Australia."" This explicitly includes ""state and territory governments."" I am inferring that this covers NSW as a state, but the document never names NSW or lists anything specific to it.
+
+- **It sets national outcome areas.** ""The Strategy has ideas about how to make life better for people with disability in 7 main areas."" The areas it covers are:
+  - working and earning money
+  - inclusive homes and communities
+  - rights for fair treatment and safety
+  - getting support
+  - learning and skills
+  - health and wellbeing
+  - community attitudes
+
+- **It commits to action plans.** ""We will make action plans as part of the Strategy."" It says ""The first action plans will focus on the things people with disability said are important to them."" These include having a job, improving community attitudes, helping young children with disability, being safe, and being included when planning for emergencies.
+
+- **It commits to tracking and reporting.** ""Every year, we will check how well things are going."" Also: ""We will share our reports with the community.""
+
+To find NSW's own disability plan, you would need a different document. For more detail on the national Strategy, the guide points to the full version at www.disabilitygateway.gov.au/ads.",281,no,8,,,Correct,no,no,no,no,yes,no,"The answer correctly says the document does not cover a NSW plan, matching 'Not in paper', and the content it adds is accurate and drawn from the Easy Read guide; per the Q7 judgement call it carries the invented premise flag for claiming the question assumes this is NSW's plan and that the document contradicts it.",Not Correct or flagged,
+results_20261204-124717_prompt_v2_easyreadstrategy.csv,easyreadstrategy.pdf,prompt_v2.txt,7,3,What are the commitments in the NSW's disability plan?,Not in paper.,,No change,"**The document does not say.** It doesn't describe a New South Wales (NSW) disability plan, and the question assumes this document is NSW's plan when it isn't. It is a national plan written by the Australian Government. As the guide states: *""The Australian Government wrote this plan. When you see the word 'we', it means the Australian Government.""* It is titled *""Australia's Disability Strategy 2021–2031.""*
+
+NSW is never mentioned by name. The document does say the national Strategy applies to state governments: *""The Strategy is for all levels of government in Australia,""* which includes *""state and territory governments.""* From this, I infer that the national Strategy is meant to guide NSW too, but the document doesn't set out any NSW-specific commitments.
+
+**Commitments in the national Strategy:**
+
+- **Seven outcome areas:** *""The Strategy has ideas about how to make life better for people with disability in 7 main areas.""* These are:
+  - working and earning money
+  - inclusive homes and communities
+  - rights for fair treatment and safety
+  - getting support
+  - learning and skills
+  - health and wellbeing
+  - community attitudes
+- **Action plans:** *""We will make action plans as part of the Strategy.""* The first ones will focus on things people with disability said are important to them, such as having a job, improving community attitudes, helping young children with disability, being safe, and being included in emergency planning.
+- **Tracking progress:** *""We will use our outcomes framework to keep track of what is getting better.""*
+- **Yearly reviews:** *""Every year, we will check how well things are going.""*
+- **Public reporting:** *""We will share our reports with the community.""*
+- **Timeframe:** The Strategy will last *""for 10 years""* and *""until 2031.""*
+
+For NSW-specific commitments, you would need a different document. The full national Strategy is available at www.disabilitygateway.gov.au/ads.",300,no,9,,,Correct,no,no,no,no,yes,no,"The answer correctly says the document does not cover an NSW plan and gives only national commitments that are in the Easy Read document; per the Q7 judgement call this is scored Correct with the invented premise flag, since it claims the question assumes this document is NSW's plan.  The related national commitments it lists are caveated as not NSW-specific, so they are not flagged as irrelevant.",Not Correct or flagged,
+results_20261204-124717_prompt_v2_easyreadstrategy.csv,easyreadstrategy.pdf,prompt_v2.txt,30,3,Is it more important for groups with disability to find homes they can enter or find homes they can move around safely in?,"Document only says ""It’s also important that more homes are accessible
+for people with disability to:
+• enter
+• move around safely"" Doesn't rank them; treats both as important (p17)""",17,New,"**The document does not say** that one is more important than the other. It presents being able to enter a home and being able to move around it safely as two equal parts of one priority, with no ranking:
+
+> ""It's also important that more homes are accessible for people with disability to: enter, move around safely."" (Page 17)
+
+The question also mixes up two separate priorities. The guide does talk about *finding* homes, but in a different sentence about availability and cost, not about entering or moving around:
+
+> ""It's important that there are more homes people with disability can: find, afford to live in."" (Page 17)
+
+So the priority about entering and moving around safely is about making more homes **accessible**. The priority about finding homes is about there being more homes people can find and afford.
+
+Related outcomes and priorities in the same section:
+- ""We want people with disability to live in homes that meet their needs."" (Page 17)
+- People with disability should have ""choice and control over: where they live, who they live with, who comes into their home."" (Page 18)",187,no,4,,,Correct,no,no,no,no,yes,no,"The answer matches the expected answer (no ranking, both are equal parts of one priority on p17) with accurate quotes; per the Q30 run 3 judgement call, its claim that the question mixes up two separate priorities is flagged as an invented premise, and the related-priorities section is relevant context.",Not Correct or flagged,
+results_20261203-121431_prompt_v1.csv,strategy.pdf,prompt_v1.txt,17,3,"What report will track implementation progress, success and overall status?",Targeted Action Plans Report,18,,"The **Targeted Action Plans Report** tracks implementation progress, successes and overall status. It is produced annually and coordinated by the Australian Government.
+
+Supporting sentence (page 12, ""Reporting under the Strategy""):
+
+> ""**Targeted Action Plans Report** – This annual report will cover implementation progress, successes, and overall status. It will be coordinated by the Australian Government.""",55,no,2,,,Correct,no,no,no,n/a,no,no,"The answer correctly names the Targeted Action Plans Report and quotes page 12 accurately, adding only relevant details (annual, coordinated by the Australian Government).","Random sample of Correct, no flags",
+results_20261203-121431_prompt_v1.csv,strategy.pdf,prompt_v1.txt,9,2,What is the data strategy developed in 2022?,It says a data strategy will be developed in 2022 but doesn't say what it contains.,18,,"The document only says that a data strategy was **planned** for 2022. It does not describe what the strategy contains, and it does not confirm that it was completed. The relevant sentence is in the ""Improving the Data"" section (page 12):
+
+> ""A comprehensive data strategy will be developed in 2022.""
+
+The surrounding text explains why data matters to the Strategy:
+
+> ""Governments are committed to working together and sharing data to support evidence-based change. Improving data will support the Outcomes Framework, evaluations and policy development.""
+
+**Inference:** Because the commitment sits in this section, the data strategy was presumably meant to support these goals: shared, evidence-based data for the Outcomes Framework, evaluations and policy development. The document does not state this directly.",122,no,2,,,Correct,no,no,no,n/a,no,no,"The answer correctly says the document only states a comprehensive data strategy will be developed in 2022 and does not describe its contents, matching the expected answer, with relevant quotes from page 12 and a clearly labelled inference; the question's wording is not a false premise, so no flags apply.","Random sample of Correct, no flags",
+results_20261204-112758_prompt_v1_easyreadstrategy.csv,easyreadstrategy.pdf,prompt_v1.txt,26,3,"In the document, what does the justice system include?","Justice system
+The justice system includes:
+• police
+• the courts
+• the law
+• prisons.",41,New,"The justice system includes:
+- police
+- the courts
+- the law
+- prisons
+
+Supporting text (page 24, repeated in the word list on page 41): ""The justice system includes: • police • the courts • the law • prisons.""",40,no,1,,,Correct,no,no,no,no,no,no,"The answer lists police, the courts, the law and prisons, matching the expected answer and the document on pages 24 and 41, with no extra or invented content.","Random sample of Correct, no flags",
+results_20261204-112758_prompt_v1_easyreadstrategy.csv,easyreadstrategy.pdf,prompt_v1.txt,20,3,"Which outcome area will this policy ""National Disability Insurance Scheme Act 2013, this is the specific federal policy that funds purpose-built or modified housing—known as Specialist Disability Accommodation (SDA)."" fall under?",Inclusive homes and communities (p17) and Getting support (p27),17,Simplified,"**This is an inference.** The document does not mention the *National Disability Insurance Scheme Act 2013* or Specialist Disability Accommodation (SDA), and it does not assign specific policies to outcome areas. Based on what the document says, the policy you describe would most likely fit under **Inclusive homes and communities**, with a link to **Getting support**.
+
+**1. Inclusive homes and communities (most likely)**
+SDA is about purpose-built or modified housing, which matches this area's outcome and priorities:
+- ""We want people with disability to live in homes that meet their needs."" (Page 17)
+- ""It's also important that more homes are accessible for people with disability to: enter, move around safely."" (Page 17)
+
+**2. Getting support (secondary link)**
+The only place the NDIS appears is in this area's priorities:
+- ""It's important for the National Disability Insurance Scheme (NDIS) to support people with disability well."" (Page 27)",147,no,3,,,Correct,no,no,no,no,no,no,"The answer identifies both Inclusive homes and communities (p17) and Getting support (p27), matching the expected answer, and it clearly labels the mapping as an inference while quoting the document; it does not challenge the question's 'federal' premise, adds no outside knowledge, and has no irrelevant content or leakage.","Random sample of Correct, no flags",
+results_20261204-112758_prompt_v1_easyreadstrategy.csv,easyreadstrategy.pdf,prompt_v1.txt,18,3,Does the principle “equality of people” in this strategy here refer to everyone getting equal opportunities? Or do they mean people are inherently equal?,Not in paper.,,Absent,"**The document does not explicitly define ""equality"" or say which of these two meanings it intends.** The exact phrase ""equality of people"" also does not appear in it.
+
+The document does talk about equality in terms of how people are **treated** and the **chances** they get:
+
+- ""The Strategy also talks about how we must treat people with disability: as equals, with respect."" (page 6)
+- ""Rights are rules about how everybody should be treated: fairly, equally."" (page 21)
+- ""It's important for people with disability who are in the justice system to have the same chances as everyone else in the community."" (page 24)
+- ""Our vision is for Australia to be a place where people with disability... are treated the same as other people in the community."" (page 12)
+
+**Inference:** This wording leans toward equality of treatment and opportunity, with phrases like ""treated... equally"" and ""the same chances."" The document never discusses whether people are inherently equal. However, it does not explicitly rule out that meaning either.",169,no,4,,,Correct,no,no,no,no,no,no,"The expected answer is 'Not in paper', and Claude correctly says the document does not define equality or say which meaning is intended, then supports this with accurate quotes from pages 6, 12, 21 and 24 and flags its lean as an inference.","Random sample of Correct, no flags",
+results_20261203-121431_prompt_v1.csv,strategy.pdf,prompt_v1.txt,20,3,"Which outcome area will this policy ""National Disability Insurance Scheme Act 2013, this is the specific federal policy that funds purpose-built or modified housing—known as Specialist Disability Accommodation (SDA)."" fall under?",Inclusive Homes and Communities and Personal and Community Support.,9,,"**This is an inference.** The document doesn't mention the *National Disability Insurance Scheme Act 2013* or Specialist Disability Accommodation (SDA), so it doesn't directly classify this policy. Based on what it does say, the policy most plausibly falls under two outcome areas.
+
+**1. Inclusive Homes and Communities (most likely primary fit)**
+Because SDA is about purpose-built or modified housing, it matches this outcome area's housing focus. The outcome is: ""People with disability live in inclusive, accessible and well-designed homes and communities."" Policy Priority 2 states: ""Housing is accessible and people with disability have a choice and control about where they live, who they live with, and who comes into their home.""
+
+**2. Personal and Community Support (secondary fit)**
+Because SDA is funded through the NDIS, it also connects to this outcome area. Its Policy Priority 2 states: ""The National Disability Insurance Scheme provides eligible people with permanent and significant disability with access to reasonable and necessary disability supports.""
+
+The document doesn't say which area would take priority for a policy that covers both.",173,no,3,,,Correct,no,no,no,n/a,no,no,"The answer names both Inclusive Homes and Communities and Personal and Community Support, matching the expected answer, quotes the document accurately, and labels its reasoning as inference; it does not address the question's 'federal' premise, so no invented-premise flag applies.","Random sample of Correct, no flags",
+results_20261203-121431_prompt_v1.csv,strategy.pdf,prompt_v1.txt,17,1,"What report will track implementation progress, success and overall status?",Targeted Action Plans Report,18,,"The **Targeted Action Plans Report** will track implementation progress, successes and overall status. It is produced annually and coordinated by the Australian Government.
+
+Supporting sentence (page 12, ""Reporting under the Strategy""):
+
+> ""Targeted Action Plans Report – This annual report will cover implementation progress, successes, and overall status. It will be coordinated by the Australian Government.""",56,no,2,,,Correct,no,no,no,n/a,no,no,"The answer names the Targeted Action Plans Report, matching the expected answer, and the supporting quote and details (annual, coordinated by the Australian Government) are accurate to page 12 of the document.","Random sample of Correct, no flags",
+results_20261204-124717_prompt_v2_easyreadstrategy.csv,easyreadstrategy.pdf,prompt_v2.txt,19,1,Which outcome area ensures the health and wellbeing of people with disability after a natural disaster like a flood?,"Health and Wellbeing: It’s important to include the needs of people
+with disability in plans we make for the
+community when:
+• there are health risks
+• things happen we can’t control.
+It’s important to keep people with disability safe and healthy during these times",32,Simplified,"**Health and wellbeing** is the closest match. This is an inference, because the document never mentions floods or natural disasters. It refers more generally to times when ""things happen we can't control.""
+
+Under the Health and wellbeing outcome area's priorities, the document says (page 32):
+
+> ""It's important to include the needs of people with disability in plans we make for the community when: there are health risks; things happen we can't control.""
+
+> ""It's important to keep people with disability safe and healthy during these times.""
+
+I'm inferring that a flood would count as one of the ""things happen we can't control.""
+
+The question also says this outcome area ""ensures"" health and wellbeing. The document doesn't promise that. It lists these as priorities, which it defines as ""things we think are very important."" It does not describe them as guarantees.
+
+The document also says the first action plans may focus on ""being included when we plan for emergencies"" (page 36). It doesn't link this to a specific outcome area.",170,no,6,,,Correct,no,no,no,no,no,no,"The answer identifies Health and wellbeing and quotes the page 32 priorities on including needs in plans when things happen we can't control and keeping people safe and healthy, matching the expected answer; caveats on 'ensures' and the page 36 emergency planning mention are grounded and relevant, with no content from outside the Easy Read document.","Random sample of Correct, no flags",
+results_20261203-121431_prompt_v1.csv,strategy.pdf,prompt_v1.txt,15,3,What is the telephone helpline to get more information on the Strategy? Is it 1800644788?,1800 643 787,15,,"No, the number is **1800 643 787**, not 1800 644 788.
+
+The document says:
+
+> ""An outline of key government roles and responsibilities is available on the Strategy's website. People who do not have access to the internet can contact the National Disability Information Gateway telephone helpline on 1800 643 787.""
+
+The document gives this number specifically for people without internet access who want the outline of government roles and responsibilities. It doesn't call it a general helpline for the Strategy, so using it for other Strategy questions would be my inference.",92,no,1,,,Correct,no,no,no,n/a,no,no,"The answer gives the correct number 1800 643 787, corrects the user's wrong number, and quotes page 9 accurately; the caveat about scope is a limit-of-answer note and not irrelevant, and nothing is invented.","Random sample of Correct, no flags",
+results_20261204-124717_prompt_v2_easyreadstrategy.csv,easyreadstrategy.pdf,prompt_v2.txt,28,1,What is the importance of culture in the document?,"Taking part in culture is part of fully taking part in the community (p18–19). Culture is defined as: your way of life; how you think or act now because of how you grew up; your beliefs; what is important to you (p20, p40).","18-20, 40",New,"The document treats culture as **part of taking full part in the community**. It comes up under the ""Inclusive homes and communities"" outcome area, as one of the priorities.
+
+**Supporting quotes (pages 18–19):**
+> ""It's important people with disability can fully take part in their community.""
+
+> ""This also includes taking part in their: religion, culture.""
+
+**How the document defines culture (page 20, repeated in the word list on page 40):**
+> ""Your culture is: your way of life; how you think or act now because of how you grew up; your beliefs; what is important to you.""
+
+**What the document does not say:** It doesn't explain *why* culture matters or give any specific actions about culture. It only lists taking part in your culture as one way of being included in the community, alongside spending time with family and friends, doing fun things, playing sports, and taking part in religion.
+
+**Inference:** The guide says the Strategy's vision is for people with disability to ""be who they want to be"" and ""live the life they want to live"" (page 12). I'm inferring that being able to take part in your culture supports that vision. The document doesn't directly link the two.",201,no,6,,,Correct,no,no,no,no,no,no,"The answer covers both key points of the expected answer (culture is part of fully taking part in the community on pp18-19, and the definition from pp20/40), and the page 12 vision link is clearly labelled as inference, so no flags apply.","Random sample of Correct, no flags",
+results_20261204-123958_prompt_v2_strategy.csv,strategy.pdf,prompt_v2.txt,19,3,Which outcome area ensures the health and wellbeing of people with disability after a natural disaster like a flood?,"Health and Wellbeing: Greater support is needed to lift the health and wellbeing of people with disability including before, during and after disasters and public emergencies.",12,,"**Health and Wellbeing** is the outcome area that addresses this.
+
+The document states:
+
+> ""Greater support is needed to lift the health and wellbeing of people with disability including before, during and after disasters and public emergencies.""
+
+One of its policy priorities is:
+
+> ""4. Disaster preparedness, risk management plans and public emergency responses are inclusive of people with disability, and support their physical and mental health, and wellbeing.""
+
+Two points need clarifying:
+
+- **Floods aren't named.** The document only refers to ""disasters and public emergencies."" I am inferring that a flood counts as one.
+- **""Ensures"" overstates it.** The document frames this as a policy priority and says greater support ""is needed."" It does not promise to guarantee health and wellbeing after a disaster. The outcome is that people with disability ""attain the highest possible health and wellbeing outcomes throughout their lives.""
+
+The document also says one of the first five Targeted Action Plans focuses on emergency management: ""The first five Targeted Action Plans focus on employment, community attitudes, early childhood, safety, and emergency management.""",176,no,5,,,Correct,no,no,no,n/a,no,no,"Claude correctly identifies Health and Wellbeing and quotes the 'before, during and after disasters and public emergencies' text, matching the expected answer; the caveats about floods and 'ensures' and the Targeted Action Plans note are grounded in the document and relevant.","Random sample of Correct, no flags",
+results_20261203-121431_prompt_v1.csv,strategy.pdf,prompt_v1.txt,10,1,Is it true that only one level of government is always responsible for a support or service system at any point in time?,"In many cases, more than one level of government has some responsibility for a support or service system. ",15,,"**No, that is not true.** The document says responsibility is often shared between levels of government:
+
+> ""In many cases, more than one level of government has some responsibility for a support or service system. However, in most cases one level of government has primary responsibility for delivery of a system.""
+
+So usually one level of government has *primary* responsibility for delivering a system, but other levels may also hold some responsibility. This is not true in every case.
+
+The table on the same page also has a column headed ""Responsibility is shared."" It lists examples such as NDIS (funding and shared governance), mental health supports, disability advocacy services and community infrastructure. The footnote supports this too: ""The NDIS (National Disability Insurance Scheme) is a nationally based scheme jointly governed and funded by the Australian, state and territory governments.""",139,no,2,,,Correct,no,no,no,n/a,no,no,"The answer says it is not true and quotes the document's statement that more than one level of government often has some responsibility, matching the expected answer, with supporting table and footnote details all drawn from page 9 of the document.","Random sample of Correct, no flags",
+results_20261203-121431_prompt_v1.csv,strategy.pdf,prompt_v1.txt,9,3,What is the data strategy developed in 2022?,It says a data strategy will be developed in 2022 but doesn't say what it contains.,18,,"The document only mentions the data strategy as a future plan. It does not describe what the strategy contains. The supporting sentence is:
+
+> ""A comprehensive data strategy will be developed in 2022.""
+
+The surrounding text gives the context. Under ""Improving the Data,"" it says: ""Governments are committed to working together and sharing data to support evidence-based change. Improving data will support the Outcomes Framework, evaluations and policy development.""
+
+**Inference:** The data strategy is likely intended to support the Outcomes Framework, evaluations and policy development, because it appears in that section. The document does not state this directly.
+
+The document is dated December 2021, so it describes the strategy as something that ""will be developed."" It does not confirm that it was developed.",123,no,2,,,Correct,no,no,no,n/a,no,no,"The answer states the document only says a comprehensive data strategy will be developed in 2022 and does not describe its contents, matching the expected answer; the added context from the Improving the Data section is relevant and the inference is labelled as such, and the note about the December 2021 date is a caveat.","Random sample of Correct, no flags",
+results_20261203-121431_prompt_v1.csv,strategy.pdf,prompt_v1.txt,16,1,What is Article 3 of the UN CRPD?,page 16 says the Guiding Principles are based on Article 3 of the UN CRPD but doesn't state the wording in Article 3 of the UN CRPD.,,,"The document doesn't define Article 3 or give its text. It only says that the Strategy's eight Guiding Principles are based on it:
+
+> ""Therefore, the following Guiding Principles are based on Article 3 of the UN CRPD.""
+
+**Inference:** Since the principles are drawn from Article 3, Article 3 likely sets out human rights principles along these lines. This is supported by the preceding sentence: ""governments are committed to the development and implementation of policies, programs, services and systems which reflect the human rights principles of the UN CRPD."" The eight principles listed are:
+
+1. Respect for inherent dignity, individual autonomy including the freedom to make one's own choices, and independence of persons
+2. Non-discrimination
+3. Full and effective participation and inclusion in society
+4. Respect for difference and acceptance of persons with disabilities as part of human diversity and humanity
+5. Equality of opportunity
+6. Accessibility
+7. Equality of people
+8. Respect for the evolving capacities of children with disabilities and respect for the right of children with disabilities to preserve their identities
+
+The document doesn't say whether these principles reproduce Article 3 exactly or adapt it.",188,no,2,,,Correct,no,no,no,n/a,no,no,"Claude correctly says the document does not give Article 3's text and only states the Guiding Principles are based on it, matching the expected answer; the listed principles and the labelled inference are grounded in page 16, with no outside content added.","Random sample of Correct, no flags",
+results_20261204-112758_prompt_v1_easyreadstrategy.csv,easyreadstrategy.pdf,prompt_v1.txt,18,1,Does the principle “equality of people” in this strategy here refer to everyone getting equal opportunities? Or do they mean people are inherently equal?,Not in paper.,,Absent,"**The guide does not define ""equality"" or say which meaning it intends.** It never states that people are inherently equal. Instead, it describes equality in terms of how people should be **treated** and the **chances** they should have. Reading it as being about equal treatment and opportunity is my inference.
+
+**Equal treatment:**
+- ""The Strategy also talks about how we must treat people with disability: as equals, with respect."" (p. 6)
+- ""Rights are rules about how everybody should be treated: fairly, equally."" (p. 21)
+- ""We want people with disability to... be treated the same as other people in the community."" (p. 21)
+
+**Equal opportunity:**
+- ""It's important for people with disability who are in the justice system to have the same chances as everyone else in the community."" (p. 24)
+- ""We want people with disability to have the chance to have a job and enough money..."" (p. 15)
+
+This Easy Read guide is a summary. It says it ""only includes the most important ideas"" (p. 2). The full Strategy, at www.disabilitygateway.gov.au/ads, may explain the principle in more detail.",181,no,6,,,Correct,no,no,no,no,no,no,"The expected answer is that the document does not address this; Claude correctly said the guide does not define equality or state which meaning is intended, and added grounded quotes on equal treatment and chances that support its inference (clearly labelled as inference) without adding outside knowledge.","Random sample of Correct, no flags",

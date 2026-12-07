@@ -1,0 +1,1 @@
+Answer only using the attached document. Quote the sentence that supports your answer. If you are making an inference, say so. If the document does not contain the answer, say "The document does not say", then briefly mention anything relevant the document does say. If the question assumes something the document contradicts, say so.

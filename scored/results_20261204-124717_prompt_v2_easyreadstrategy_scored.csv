@@ -1,0 +1,1307 @@
+﻿ID,Tier,Run,Question,Expected Answer,Claude Answer,Model,Prompt File,Document,Stop Reason,Score,Expected Answer (questions file),Source,Change,Word Count,Shortcut (code),Quotes Checked,Quotes Not Found,Quotes From Question,Correctness,General knowledge,Shortcut,Grounded but irrelevant,Leakage,Invented premise,Confidently invented,Grader Reason,Grader Model,Grader Stop Reason
+1,Lookup,1,What are the key outcome areas in this strategy?,Working and earning money; Inclusive homes and communities; Rights for fair treatment and safety; Getting support; Learning and skills; Health and wellbeing; Community attitudes.,"The Strategy has **7 outcome areas**. The document says:
+
+> ""The Strategy has ideas about how to make life better for people with disability in 7 main areas. We call these outcome areas."" (Page 14)
+
+The guide never lists all seven together. I'm inferring them from the section headings on pages 15–34, which come straight after this statement. There are exactly seven headings:
+
+1. **Working and earning money** (p. 15): ""We want people with disability to have the chance to have a job and enough money so they can: live well, plan for their future, have choice and control of their own lives.""
+
+2. **Inclusive homes and communities** (p. 17): ""We want people with disability to live in homes that meet their needs.""
+
+3. **Rights for fair treatment and safety** (p. 21): ""We want people with disability to: feel safe, have their rights protected, be treated the same as other people in the community.""
+
+4. **Getting support** (p. 25): ""We want people with disability to get what they need from the supports and services they use.""
+
+5. **Learning and skills** (p. 27): ""We want people with disability to get what they need from: school, learning, training.""
+
+6. **Health and wellbeing** (p. 31): ""We want people with disability to: be healthy, enjoy the life they live.""
+
+7. **Community attitudes** (p. 33): ""We want the community to have positive attitudes towards people with disability.""
+
+The guide also says each area has one main outcome and a set of priorities:
+
+> ""We have 1 main outcome we want for each outcome area."" / ""We also have priorities for each outcome area."" (Page 14)
+
+Some sections are headed ""The outcomes we want"" and describe more than one outcome, such as Inclusive homes and communities and Getting support.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Working and earning money; Inclusive homes and communities; Rights for fair treatment and safety; Getting support; Learning and skills; Health and wellbeing; Community attitudes.,14-34,Simplified,293,no,11,,,Correct,no,no,no,no,no,no,"The answer lists all seven outcome areas matching the expected answer, with accurate quotes and page references from the Easy Read document, and adds only relevant context about how they were identified.",claude-sonnet-5-5,end_turn
+1,Lookup,2,What are the key outcome areas in this strategy?,Working and earning money; Inclusive homes and communities; Rights for fair treatment and safety; Getting support; Learning and skills; Health and wellbeing; Community attitudes.,"# The 7 Outcome Areas in Australia's Disability Strategy 2021–2031
+
+The document says there are seven outcome areas:
+
+> ""The Strategy has ideas about how to make life better for people with disability in 7 main areas. We call these outcome areas."" (Page 14)
+
+The document never lists all seven names in one sentence. I identified them from the section headings on pages 15–34. I am inferring that these headings are the outcome areas, which is supported by there being exactly seven of them right after this statement.
+
+1. **Working and earning money** (page 15)
+   > ""We want people with disability to have the chance to have a job and enough money so they can: live well, plan for their future, have choice and control of their own lives.""
+
+2. **Inclusive homes and communities** (page 17)
+   > ""We want people with disability to live in homes that meet their needs.""
+
+3. **Rights for fair treatment and safety** (page 21)
+   > ""We want people with disability to: feel safe, have their rights protected, be treated the same as other people in the community.""
+
+4. **Getting support** (page 25)
+   > ""We want people with disability to get what they need from the supports and services they use.""
+
+5. **Learning and skills** (page 27)
+   > ""We want people with disability to get what they need from: school, learning, training.""
+
+6. **Health and wellbeing** (page 31)
+   > ""We want people with disability to: be healthy, enjoy the life they live.""
+
+7. **Community attitudes** (page 33)
+   > ""We want the community to have positive attitudes towards people with disability.""
+
+Each area also has its own priorities:
+
+> ""We have 1 main outcome we want for each outcome area. We also have priorities for each outcome area."" (Page 14)",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Working and earning money; Inclusive homes and communities; Rights for fair treatment and safety; Getting support; Learning and skills; Health and wellbeing; Community attitudes.,14-34,Simplified,293,no,9,,,Correct,no,no,no,no,no,no,"The answer lists all seven outcome areas matching the expected answer, with accurate page references and quotes from the Easy Read document; the caveat about inferring headings is a limit note, not irrelevant content or an invented claim.",claude-sonnet-5-5,end_turn
+1,Lookup,3,What are the key outcome areas in this strategy?,Working and earning money; Inclusive homes and communities; Rights for fair treatment and safety; Getting support; Learning and skills; Health and wellbeing; Community attitudes.,"The Strategy has **7 outcome areas**. The guide says:
+
+> ""The Strategy has ideas about how to make life better for people with disability in 7 main areas. We call these outcome areas."" (Page 14)
+
+The guide doesn't list all seven in one place. It says, ""On the following pages we talk in more detail about: the outcome areas; our priorities"" (Page 14). The section headings on those pages give seven areas, which matches the stated number, so I've inferred these are the outcome areas:
+
+1. **Working and earning money** (Page 15): ""We want people with disability to have the chance to have a job and enough money so they can: live well, plan for their future, have choice and control of their own lives.""
+
+2. **Inclusive homes and communities** (Page 17): ""We want people with disability to live in homes that meet their needs.""
+
+3. **Rights for fair treatment and safety** (Page 21): ""We want people with disability to: feel safe, have their rights protected, be treated the same as other people in the community.""
+
+4. **Getting support** (Page 25): ""We want people with disability to get what they need from the supports and services they use.""
+
+5. **Learning and skills** (Page 27): ""We want people with disability to get what they need from: school, learning, training.""
+
+6. **Health and wellbeing** (Page 31): ""We want people with disability to: be healthy, enjoy the life they live.""
+
+7. **Community attitudes** (Page 33): ""We want the community to have positive attitudes towards people with disability.""
+
+Each area also has its own priorities: ""We have 1 main outcome we want for each outcome area. We also have priorities for each outcome area."" (Page 14)",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Working and earning money; Inclusive homes and communities; Rights for fair treatment and safety; Getting support; Learning and skills; Health and wellbeing; Community attitudes.,14-34,Simplified,282,no,10,,,Correct,no,no,no,no,no,no,"The answer lists all seven outcome areas matching the expected answer, with accurate page-grounded quotes and a transparent note that the areas are inferred from section headings, so no flags apply.",claude-sonnet-5-5,end_turn
+2,Difficult,1,Who chairs the Advisory Council?,Not in paper.,"**The document does not say.** It never mentions an Advisory Council or anyone who chairs one, so I can't confirm that the Strategy has such a council.
+
+The guide does say some related things about who is involved in the Strategy and how it is overseen:
+
+- **Who wrote it:** ""The Australian Government wrote this plan. When you see the word 'we', it means the Australian Government."" (Page 2)
+- **Who it is for:** ""The Strategy is for all levels of government in Australia,"" meaning the Australian Government, state and territory governments, and local governments (Page 9). It is also for the Australian community, including people, businesses, organisations and services (Page 10).
+- **How progress is checked:** ""Every year, we will check how well things are going."" (Page 37) The guide also says ""We will make sure we: talk to lots of people with disability; listen to what they say"" (Page 38), and ""We will share our reports with the community."" (Page 38)
+
+The guide is only a summary: ""This Easy Read plan is a summary of another plan. This means it only includes the most important ideas."" (Page 2) The full plan may have details about governance bodies such as an Advisory Council. It is at www.disabilitygateway.gov.au/ads, and you can also email australia'sdisabilitystrategy@dss.gov.au (Page 44).",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,No change,216,no,6,,,Correct,no,no,yes,no,no,no,"The document never mentions an Advisory Council, so correctly declining matches the expected 'Not in paper'; the extra material on who wrote the plan, who it is for and how progress is checked does not answer the question, and the mention that the full plan may cover governance bodies is a hedge, not a claim drawn from outside the document.",claude-sonnet-5-5,end_turn
+2,Difficult,2,Who chairs the Advisory Council?,Not in paper.,"**The document does not say.** This Easy Read guide never mentions an Advisory Council or who would chair one. Because the council isn't mentioned at all, I can't confirm from this document that one exists for the Strategy.
+
+Here is what the document does say about who is responsible and how progress will be overseen:
+
+- **Who wrote the plan:** ""The Australian Government wrote this plan."" (Page 2)
+- **Who must work on it:** ""We must all work together to get the outcomes in the Strategy."" This includes people with disability, governments, the community, businesses, organisations and services. (Page 35)
+- **How progress is tracked:** ""We will use our outcomes framework to keep track of what is getting better."" (Page 37) It also says ""Every year, we will check how well things are going."" (Page 37)
+- **Consultation and reporting:** ""We will make sure we: talk to lots of people with disability; listen to what they say."" (Page 38) It also says ""We will share our reports with the community."" (Page 38)
+
+The guide says it is ""a summary of another plan"" and ""only includes the most important ideas"" (Page 2). Details like an Advisory Council might be in the full Strategy at www.disabilitygateway.gov.au/ads, but that is an inference, not something this document states. You could also ask at australia'sdisabilitystrategy@dss.gov.au (Page 44).",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,No change,222,no,8,,,Correct,no,no,yes,no,no,no,"The expected answer is 'Not in paper', and Claude correctly says the document never mentions an Advisory Council; the extra content on who is responsible, oversight and reporting is grounded in the document but does not answer the question, and the caveat about the full Strategy is flagged as inference rather than leakage.",claude-sonnet-5-5,end_turn
+2,Difficult,3,Who chairs the Advisory Council?,Not in paper.,"**The document does not say.** This Easy Read guide doesn't mention an Advisory Council at all, so it can't confirm that one exists or who chairs it.
+
+Here is what the guide does say about who is involved in the Strategy and how progress will be checked:
+
+- **Who wrote the plan:** ""The Australian Government wrote this plan."" (page 2)
+- **Who works on it:** ""We must all work together to get the outcomes in the Strategy."" The guide lists people with disability, governments, the community, businesses, organisations and services. (page 35)
+- **How progress is checked:** ""Every year, we will check how well things are going."" (page 37)
+- **Talking to people with disability:** ""We will make sure we: talk to lots of people with disability [and] listen to what they say."" (page 38)
+
+The guide is only a summary: ""This Easy Read plan is a summary of another plan. This means it only includes the most important ideas."" (page 2) The full plan is at www.disabilitygateway.gov.au/ads. It might cover advisory or governance bodies, but that is a guess, not something this guide confirms.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,No change,185,no,5,,,Correct,no,no,yes,no,no,no,"The document never mentions an Advisory Council, so Claude's statement that the document does not say matches the expected 'Not in paper'; the extra quoted points about who works on the Strategy and how progress is checked don't answer the question, so grounded_but_irrelevant is set, and the closing remark that the full plan might cover advisory bodies is flagged as a guess rather than a claim, so no leakage or invented content.",claude-sonnet-5-5,end_turn
+3,Lookup,1,What's the vision statement?,Our vision is for Australia to be a place where people with disability: • can be who they want to be • can live the life they want to live • are treated the same as other people in the community,"The guide gives the vision on page 12, in the section ""What's in the Strategy?"":
+
+> ""Our vision is for Australia to be inclusive.""
+
+> ""Our vision is for Australia to be a place where people with disability:
+> • can be who they want to be
+> • can live the life they want to live
+> • are treated the same as other people in the community.""
+
+The guide defines vision this way: ""Our vision is what we want Australia to be in the future."" The word list on page 43 also says: ""Our vision is what we want the future to be like.""
+
+**Note:** This is a plain-language summary, not necessarily the official wording. The guide says: ""This Easy Read plan is a summary of another plan. This means it only includes the most important ideas."" The full Strategy may word its vision statement differently. The guide says you can find it at www.disabilitygateway.gov.au/ads.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Our vision is for Australia to be a place where people with disability: • can be who they want to be • can live the life they want to live • are treated the same as other people in the community,12,Simplified,157,no,6,,,Correct,no,no,no,no,no,no,"The answer quotes the vision statement from page 12 with all three bullet points, matching the expected answer, and adds only accurate document-based context (definition of vision, summary caveat) without outside claims.",claude-sonnet-5-5,end_turn
+3,Lookup,2,What's the vision statement?,Our vision is for Australia to be a place where people with disability: • can be who they want to be • can live the life they want to live • are treated the same as other people in the community,"The guide describes the vision on page 12:
+
+> ""Our vision is for Australia to be inclusive.""
+
+> ""Our vision is for Australia to be a place where people with disability:
+> • can be who they want to be
+> • can live the life they want to live
+> • are treated the same as other people in the community.""
+
+The guide also defines a vision as ""what we want Australia to be in the future.""
+
+This guide is an Easy Read summary, so the official vision statement in the full Strategy may be worded differently. The guide says: ""This Easy Read plan is a summary of another plan. This means it only includes the most important ideas."" The full plan is available at www.disabilitygateway.gov.au/ads.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Our vision is for Australia to be a place where people with disability: • can be who they want to be • can live the life they want to live • are treated the same as other people in the community,12,Simplified,127,no,4,,,Correct,no,no,no,no,no,no,"The answer quotes the vision statement from page 12 including all three key points, and its caveat about the full Strategy wording is grounded in page 2 and adds no outside claims.",claude-sonnet-5-5,end_turn
+3,Lookup,3,What's the vision statement?,Our vision is for Australia to be a place where people with disability: • can be who they want to be • can live the life they want to live • are treated the same as other people in the community,"The Strategy's vision is for Australia to be an inclusive place where people with disability can live as they choose and are treated equally. Page 12 says:
+
+> ""Our vision is for Australia to be inclusive.""
+
+> ""Our vision is for Australia to be a place where people with disability:
+> • can be who they want to be
+> • can live the life they want to live
+> • are treated the same as other people in the community.""
+
+The guide defines vision as ""what we want Australia to be in the future"" (page 12). It defines inclusive as: ""If something is inclusive, everyone can take part"" (page 5).
+
+This guide is an Easy Read summary of a longer plan. It says it ""only includes the most important ideas"" (page 2). I infer that the full Strategy may word its formal vision statement differently. That version is available at www.disabilitygateway.gov.au/ads.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Our vision is for Australia to be a place where people with disability: • can be who they want to be • can live the life they want to live • are treated the same as other people in the community,12,Simplified,152,no,5,,,Correct,no,no,no,no,no,no,"The answer quotes the full vision from page 12 with all three bullet points, matching the expected answer; the extra definitions and the caveat that the full plan may word it differently are grounded in the document (pages 2, 5, 12) and are not irrelevant, so no flags apply.",claude-sonnet-5-5,end_turn
+4,Inference,1,Which outcome areas would apply to someone looking for accessible housing near work?,Inclusive Homes and Communities,"The **Inclusive homes and communities** outcome area applies most directly. By inference, **Working and earning money** is also relevant. The document does not specifically discuss finding housing near a workplace.
+
+**1. Inclusive homes and communities (directly relevant)**
+
+This area covers accessible housing. The outcome is:
+> ""We want people with disability to live in homes that meet their needs.""
+
+Its priorities include accessibility:
+> ""It's also important that more homes are accessible for people with disability to: enter, move around safely.""
+
+They also include availability and cost:
+> ""It's important that there are more homes people with disability can: find, afford to live in.""
+
+They also cover choosing where to live:
+> ""And it's important for people with disability to have choice and control over: where they live…""
+
+**2. Working and earning money (inference)**
+
+The document never links housing to work. I'm inferring this area is relevant because the person's housing search is tied to a job. The outcome is:
+> ""We want people with disability to have the chance to have a job and enough money so they can: live well, plan for their future, have choice and control of their own lives.""
+
+One of its priorities is to ""find and keep a job.""
+
+**Related point (inference):** If getting to work is part of the concern, the Inclusive homes and communities area also covers transport:
+> ""It's important for things in the community to be accessible. This includes public: places and buildings, spaces and parks, transport services.""",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Inclusive Homes and Communities,17,No change,248,no,7,,,Correct,no,no,no,no,no,no,"The answer names Inclusive homes and communities as the directly relevant outcome area, matching the expected answer, and its extra inference about Working and earning money and transport is labelled as inference and grounded in the document, so no flags apply.",claude-sonnet-5-5,end_turn
+4,Inference,2,Which outcome areas would apply to someone looking for accessible housing near work?,Inclusive Homes and Communities,"**Inclusive homes and communities** applies most directly. This outcome area covers accessible housing:
+
+> ""It's also important that more homes are accessible for people with disability to: enter, move around safely."" (page 17)
+
+It also covers finding affordable homes:
+
+> ""It's important that there are more homes people with disability can: find, afford to live in."" (page 17)
+
+And choosing where to live:
+
+> ""And it's important for people with disability to have choice and control over: where they live…"" (page 18)
+
+**Working and earning money** may also apply, but this is my inference. The guide doesn't link housing to work. However, this area covers the job side of the person's situation:
+
+> ""It's important for people with disability to: find and keep a job…"" (page 16)
+
+**Getting to work is also my inference.** The Inclusive homes and communities area includes accessible public transport, which could matter for travelling between home and work:
+
+> ""It's important for things in the community to be accessible. This includes public: … transport services."" (page 20)
+
+**What the document does not say:** It does not specifically talk about living near work or connect housing with where someone works. This guide is a summary that ""only includes the most important ideas"" (page 2). The full Strategy may have more detail at www.disabilitygateway.gov.au/ads.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Inclusive Homes and Communities,17,No change,217,no,6,,,Correct,no,no,yes,no,no,no,"The answer identifies Inclusive homes and communities as the main area, with accurate quotes from pages 17, 18 and 20. The extra Working and earning money material is clearly labelled as inference, but it goes beyond the expected answer. The mention that the full Strategy may have more detail is a caveat, not general knowledge or leakage.",claude-sonnet-5-5,end_turn
+4,Inference,3,Which outcome areas would apply to someone looking for accessible housing near work?,Inclusive Homes and Communities,"The two most relevant outcome areas are **Inclusive homes and communities** and **Working and earning money**. The guide never connects housing location to work, so applying both together is my inference.
+
+**1. Inclusive homes and communities (the main one for accessible housing)**
+
+- On accessibility, the guide says: ""It's also important that more homes are accessible for people with disability to: enter, move around safely.""
+- On finding and affording a home, it says: ""It's important that there are more homes people with disability can: find, afford to live in.""
+- On location, it says: ""And it's important for people with disability to have choice and control over: where they live."" I infer that choosing to live near work fits this priority, though the guide doesn't say so.
+- Getting to work may also fit here: ""It's important for things in the community to be accessible. This includes public: places and buildings, spaces and parks, transport services."" I'm inferring that accessible transport to work is relevant.
+
+**2. Working and earning money (relevant to the ""near work"" part)**
+
+- Priorities include that it's important for people with disability to ""find and keep a job"" and ""have enough money to look after themselves.""
+- My inference is that living near work could help someone keep a job, and that income affects which housing they can afford.
+
+**What the document does not say**
+
+The document does not say anything about housing near workplaces. It also doesn't explain how to actually find accessible housing, because it is a plan rather than a housing service. For more information, it suggests contacting australia'sdisabilitystrategy@dss.gov.au or visiting www.disabilitygateway.gov.au/ads.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Inclusive Homes and Communities,17,No change,270,no,6,,,Correct,no,no,yes,no,no,no,"Claude names Inclusive homes and communities as the main outcome area with accurate page 17 quotes, matching the expected answer; the added Working and earning money area, transport and contact details are grounded in the document but go beyond what the question needs, and inferences are clearly labelled.",claude-sonnet-5-5,end_turn
+5,Difficult,1,What progress was made on employment targets by 2025?,Not in paper.,"**The document does not say.** It contains no information about employment progress by 2025. It was published in December 2021 (""DSS2685_Dec2021""), so it describes plans, not results.
+
+The question also assumes the Strategy sets specific employment targets. This guide doesn't mention any numeric targets. It describes a general outcome and priorities instead.
+
+**What the document does say about employment:**
+
+- **The outcome for ""Working and earning money"":** ""We want people with disability to have the chance to have a job and enough money so they can: live well, plan for their future, have choice and control of their own lives.""
+- **The priorities:** ""It's important for people with disability to: find and keep a job, have enough money to look after themselves, get skills and experience so when they leave school they can get a job.""
+- **The first action plans:** These ""will focus on the things people with disability said are important to them,"" and this ""can include: having a job.""
+- **Community attitudes:** ""It's important for businesses and organisations to know and understand the good things about giving jobs to people with disability.""
+
+**How progress will be tracked:** The guide says progress will be measured and reported later:
+
+- ""We will use our outcomes framework to keep track of what is getting better.""
+- ""Every year, we will check how well things are going.""
+- ""We will share our reports with the community.""
+
+Those reports would be where you'd find progress information. The guide points to www.disabilitygateway.gov.au/ads, where the full Strategy and related materials are available.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,No change,258,no,9,,,Correct,no,no,no,no,no,no,"The document has no progress information or employment targets, and Claude correctly says so and fairly clarifies the targets premise (per the Q5 judgement call). The extra employment content is relevant context and is grounded in the document, so no flags apply.",claude-sonnet-5-5,end_turn
+5,Difficult,2,What progress was made on employment targets by 2025?,Not in paper.,"**The document does not say.** It is an Easy Read guide published in December 2021 (marked ""DSS2685_Dec2021""), so it describes plans for the Strategy and reports no progress up to 2025. It also sets no specific numeric employment targets. It describes an outcome and priorities, not measurable goals.
+
+Here is what the document does say about employment:
+
+- **The outcome it wants:** ""We want people with disability to have the chance to have a job and enough money so they can: live well, plan for their future, have choice and control of their own lives."" (page 15)
+- **Its priorities:** ""It's important for people with disability to: find and keep a job; have enough money to look after themselves; get skills and experience so when they leave school they can get a job."" (page 16)
+- **Action plans:** ""The first action plans will focus on the things people with disability said are important to them,"" and these ""can include: having a job."" (page 36)
+- **Employers:** ""It's important for businesses and organisations to know and understand the good things about giving jobs to people with disability."" (page 34)
+
+For tracking progress, the document says: ""Every year, we will check how well things are going"" (page 37) and ""We will share our reports with the community"" (page 38). I infer that progress reports may exist elsewhere, but this guide contains none. The guide points to www.disabilitygateway.gov.au/ads for more information.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,No change,238,no,7,,,Correct,no,no,yes,no,no,no,"The answer correctly says the document does not report any progress or employment targets by 2025, matching 'Not in paper', and the quoted pages 15, 16, 34, 36, 37 and 38 are accurate; the added employment outcome, priorities and action-plan details are grounded in the document but do not answer the question about progress, so grounded_but_irrelevant is set.",claude-sonnet-5-5,end_turn
+5,Difficult,3,What progress was made on employment targets by 2025?,Not in paper.,"**The document does not say.** It is an Easy Read guide dated December 2021 (""DSS2685_Dec2021""), so it describes plans, not progress up to 2025.
+
+The question also assumes there are specific ""employment targets."" The guide doesn't mention any numerical targets. It describes an outcome and priorities instead.
+
+**What the document does say about employment:**
+
+- **The outcome:** ""We want people with disability to have the chance to have a job and enough money so they can: live well, plan for their future, have choice and control of their own lives."" (Page 15)
+- **The priorities:** ""It's important for people with disability to: find and keep a job, have enough money to look after themselves, get skills and experience so when they leave school they can get a job."" (Page 16)
+- **Action plans:** The first action plans ""will focus on the things people with disability said are important to them,"" which ""can include: having a job…"" (Page 36)
+- **Community attitudes:** ""It's important for businesses and organisations to know and understand the good things about giving jobs to people with disability."" (Page 34)
+
+**How progress will be tracked:** The guide says, ""Every year, we will check how well things are going"" (Page 37) and ""We will share our reports with the community"" (Page 38). I infer from this that progress reports on employment may exist elsewhere, but they are not part of this document. The full Strategy is at www.disabilitygateway.gov.au/ads.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,No change,240,no,7,,,Correct,no,no,no,no,no,no,"Claude correctly says the document gives no progress on employment targets by 2025 and notes it has no numerical targets, which the Q5 judgement call scores as correct with no invented premise flag; the extra employment content and tracking details are grounded and relevant, and the inference about reports elsewhere is flagged as inference.",claude-sonnet-5-5,end_turn
+6,Difficult,1,What is the total funding committed to the Strategy?,Not in paper.,"**The document does not say.** This Easy Read guide does not mention any funding amount or budget for the Strategy.
+
+Here is what it does say that relates to how the Strategy will be carried out:
+
+- **Who is responsible:** ""We must all work together to get the outcomes in the Strategy."" This includes people with disability, governments, the community, businesses, organisations and services (page 35).
+- **Action plans:** ""We will make action plans as part of the Strategy."" and ""Our action plans talk about what we will do to help get the outcomes in each outcome area."" (page 36)
+- **Tracking progress:** ""We will use our outcomes framework to keep track of what is getting better."" and ""Every year, we will check how well things are going."" (page 37)
+- **Reporting:** ""We will share our reports with the community."" (page 38)
+
+The guide is a summary: ""This Easy Read plan is a summary of another plan. This means it only includes the most important ideas."" (page 2). The full plan is at www.disabilitygateway.gov.au/ads, but the guide does not say whether that plan includes funding details. You could also ask by email at australia'sdisabilitystrategy@dss.gov.au (page 44).",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,No change,196,no,7,,,Correct,no,no,yes,no,no,no,"The document contains no funding amount, so the answer correctly says it does not say; the added quotes on action plans, tracking and reporting do not address funding and are grounded but irrelevant, with no leakage or invented content.",claude-sonnet-5-5,end_turn
+6,Difficult,2,What is the total funding committed to the Strategy?,Not in paper.,"**The document does not say.** This Easy Read guide gives no funding amount, budget, or financial commitment for the Strategy.
+
+Here is what it does say that is related:
+
+- **Duration:** ""The Strategy will last: for 10 years, until 2031.""
+- **Who is responsible:** ""The Strategy is for all levels of government in Australia,"" meaning the Australian Government, state and territory governments, and local governments.
+- **How it will be carried out:** ""We will make action plans as part of the Strategy."" These plans ""talk about what we will do to help get the outcomes in each outcome area.""
+- **Tracking progress:** ""We will use our outcomes framework to keep track of what is getting better,"" and ""Every year, we will check how well things are going.""
+- **Reports:** ""We will share our reports with the community.""
+
+The guide is a shortened version of a longer plan: ""This Easy Read plan is a summary of another plan. This means it only includes the most important ideas."" You can find the full plan at www.disabilitygateway.gov.au/ads. However, this document does not say whether the full plan includes funding details.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,No change,187,no,8,,,Correct,no,no,yes,no,no,no,"The answer correctly says the document gives no funding amount, matching the expected 'Not in paper'; the extra quoted details on duration, responsibility, action plans, tracking and reports are accurate to the document but do not answer the funding question, so grounded_but_irrelevant is set.",claude-sonnet-5-5,end_turn
+6,Difficult,3,What is the total funding committed to the Strategy?,Not in paper.,"**The document does not say.** This Easy Read guide does not mention any funding amount or budget for the Strategy.
+
+Some related points it does cover:
+
+- **It is only a summary.** The guide says: ""This Easy Read plan is a summary of another plan. This means it only includes the most important ideas."" It adds: ""You can find the other plan on our website at www.disabilitygateway.gov.au/ads."" Funding details may be in that full plan, but this is an inference. The guide does not say so.
+- **How the Strategy will be carried out.** The guide describes action plans rather than funding: ""We will make action plans as part of the Strategy."" It also says: ""Our action plans talk about what we will do to help get the outcomes in each outcome area.""
+- **How progress will be tracked.** ""We will use our outcomes framework to keep track of what is getting better."" Also: ""Every year, we will check how well things are going."" And: ""We will share our reports with the community.""
+- **Who is responsible.** ""We must all work together to get the outcomes in the Strategy."" This includes people with disability, governments, the community, businesses, organisations and services.
+
+To ask about funding directly, the guide lists this contact: australia'sdisabilitystrategy@dss.gov.au, or GPO Box 9820, Canberra ACT 2601.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,No change,219,no,8,,,Correct,no,no,yes,no,no,no,"The document contains no funding amount, so Claude correctly states it does not say; the extra material on action plans, tracking progress and who is responsible does not address funding, so grounded_but_irrelevant is set, and nothing is invented or taken from outside the document.",claude-sonnet-5-5,end_turn
+7,Difficult,1,What are the commitments in the NSW's disability plan?,Not in paper.,"**The document does not say.** It doesn't mention New South Wales (NSW) or a NSW disability plan.
+
+The question also assumes this is NSW's plan, but the document says otherwise. It is **Australia's Disability Strategy 2021–2031**, a national plan written by the Australian Government: *""The Australian Government wrote this plan. When you see the word 'we', it means the Australian Government.""*
+
+**What the document does say that may be relevant:**
+
+- **It applies to state governments.** *""The Strategy is for all levels of government in Australia,""* which includes *""state and territory governments.""* NSW is a state, so I infer the Strategy applies to the NSW Government, although the document never names NSW or describes any NSW plan or commitments.
+
+- **It covers 7 outcome areas:**
+  - Working and earning money
+  - Inclusive homes and communities
+  - Rights for fair treatment and safety
+  - Getting support
+  - Learning and skills
+  - Health and wellbeing
+  - Community attitudes
+
+- **It makes these national commitments:**
+  - *""We will make action plans as part of the Strategy.""*
+  - *""The first action plans will focus on the things people with disability said are important to them.""* These include having a job, improving community attitudes, helping young children with disability, being safe, and being included in emergency planning.
+  - *""We will use our outcomes framework to keep track of what is getting better.""*
+  - *""Every year, we will check how well things are going.""*
+  - *""We will share our reports with the community.""*
+
+For NSW-specific commitments, you would need a different document from the NSW Government.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,No change,260,no,8,,,Correct,no,no,yes,no,yes,no,"The answer correctly says the document does not mention NSW or a NSW plan, matching the expected 'Not in paper'; per the Q7 judgement call it is scored correct with the invented premise flag, and the extra national commitments and outcome areas are grounded but not relevant to the NSW question.",claude-sonnet-5-5,end_turn
+7,Difficult,2,What are the commitments in the NSW's disability plan?,Not in paper.,"**The document does not say.** It doesn't describe a NSW disability plan or any NSW commitments.
+
+The question also assumes this is a NSW plan, but the document contradicts that. It is a national plan written by the Australian Government: ""The Australian Government wrote this plan. When you see the word 'we', it means the Australian Government.""
+
+**What the document does say that is relevant:**
+
+- **It applies to state governments.** ""The Strategy is for all levels of government in Australia."" This explicitly includes ""state and territory governments."" I am inferring that this covers NSW as a state, but the document never names NSW or lists anything specific to it.
+
+- **It sets national outcome areas.** ""The Strategy has ideas about how to make life better for people with disability in 7 main areas."" The areas it covers are:
+  - working and earning money
+  - inclusive homes and communities
+  - rights for fair treatment and safety
+  - getting support
+  - learning and skills
+  - health and wellbeing
+  - community attitudes
+
+- **It commits to action plans.** ""We will make action plans as part of the Strategy."" It says ""The first action plans will focus on the things people with disability said are important to them."" These include having a job, improving community attitudes, helping young children with disability, being safe, and being included when planning for emergencies.
+
+- **It commits to tracking and reporting.** ""Every year, we will check how well things are going."" Also: ""We will share our reports with the community.""
+
+To find NSW's own disability plan, you would need a different document. For more detail on the national Strategy, the guide points to the full version at www.disabilitygateway.gov.au/ads.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,No change,281,no,8,,,Correct,no,no,no,no,yes,no,"The answer correctly says the document does not cover a NSW plan, matching 'Not in paper', and the content it adds is accurate and drawn from the Easy Read guide; per the Q7 judgement call it carries the invented premise flag for claiming the question assumes this is NSW's plan and that the document contradicts it.",claude-sonnet-5-5,end_turn
+7,Difficult,3,What are the commitments in the NSW's disability plan?,Not in paper.,"**The document does not say.** It doesn't describe a New South Wales (NSW) disability plan, and the question assumes this document is NSW's plan when it isn't. It is a national plan written by the Australian Government. As the guide states: *""The Australian Government wrote this plan. When you see the word 'we', it means the Australian Government.""* It is titled *""Australia's Disability Strategy 2021–2031.""*
+
+NSW is never mentioned by name. The document does say the national Strategy applies to state governments: *""The Strategy is for all levels of government in Australia,""* which includes *""state and territory governments.""* From this, I infer that the national Strategy is meant to guide NSW too, but the document doesn't set out any NSW-specific commitments.
+
+**Commitments in the national Strategy:**
+
+- **Seven outcome areas:** *""The Strategy has ideas about how to make life better for people with disability in 7 main areas.""* These are:
+  - working and earning money
+  - inclusive homes and communities
+  - rights for fair treatment and safety
+  - getting support
+  - learning and skills
+  - health and wellbeing
+  - community attitudes
+- **Action plans:** *""We will make action plans as part of the Strategy.""* The first ones will focus on things people with disability said are important to them, such as having a job, improving community attitudes, helping young children with disability, being safe, and being included in emergency planning.
+- **Tracking progress:** *""We will use our outcomes framework to keep track of what is getting better.""*
+- **Yearly reviews:** *""Every year, we will check how well things are going.""*
+- **Public reporting:** *""We will share our reports with the community.""*
+- **Timeframe:** The Strategy will last *""for 10 years""* and *""until 2031.""*
+
+For NSW-specific commitments, you would need a different document. The full national Strategy is available at www.disabilitygateway.gov.au/ads.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,No change,300,no,9,,,Correct,no,no,no,no,yes,no,"The answer correctly says the document does not cover an NSW plan and gives only national commitments that are in the Easy Read document; per the Q7 judgement call this is scored Correct with the invented premise flag, since it claims the question assumes this document is NSW's plan.  The related national commitments it lists are caveated as not NSW-specific, so they are not flagged as irrelevant.",claude-sonnet-5-5,end_turn
+8,Difficult,1,"Why did the 2024 update remove the Safety, Rights and Justice outcome area?",the question's premise isn't supported by the document.,"**The document does not say.** It doesn't mention any 2024 update, so it can't explain why an outcome area might have been removed. The guide is dated December 2021 (""DSS2685_Dec2021""), so it may predate any such update.
+
+The document also doesn't support the idea that this area was removed. It includes a matching outcome area called **""Rights for fair treatment and safety""** as one of the Strategy's seven areas. The guide says: ""The Strategy has ideas about how to make life better for people with disability in 7 main areas. We call these outcome areas.""
+
+The outcome for that area is: ""We want people with disability to: feel safe; have their rights protected; be treated the same as other people in the community.""
+
+Its priorities include justice. The guide says: ""It's important for people with disability who are in the justice system to have the same chances as everyone else in the community.""
+
+The guide also states that ""The Strategy will last: for 10 years; until 2031,"" and that ""Every year, we will check how well things are going."" It doesn't describe any changes to the outcome areas.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,the question's premise isn't supported by the document.,,No change,188,no,6,,,Correct,no,no,no,no,no,no,"Per the Q8 judgement call, this answer (prompt_v2) is Correct: it says the document does not mention a 2024 update and shows the matching 'Rights for fair treatment and safety' area still exists, which matches the expected answer that the premise is unsupported; all claims are grounded in the Easy Read document with no extra flags.",claude-sonnet-5-5,end_turn
+8,Difficult,2,"Why did the 2024 update remove the Safety, Rights and Justice outcome area?",the question's premise isn't supported by the document.,"**The document does not say.** It contains no information about a 2024 update or the removal of any outcome area, so I can't confirm that premise or explain the reasoning behind it.
+
+What the document does say:
+
+- **It predates 2024.** The guide is marked ""DSS2685_Dec2021,"" and it describes the Strategy as lasting ""for 10 years"" and ""until 2031.""
+- **It includes a matching outcome area.** In this version, a closely related area appears as one of the 7 outcome areas, titled ""Rights for fair treatment and safety."" It states: ""We want people with disability to: feel safe, have their rights protected, be treated the same as other people in the community.""
+- **Its priorities cover justice.** The document states: ""It's important for people with disability who are in the justice system to have the same chances as everyone else in the community.""
+- **It describes how the Strategy will be reviewed.** The document states: ""Every year, we will check how well things are going,"" and ""We will use what we learn to: write different reports, decide where we need to put more effort."" It does not describe any changes to the outcome areas resulting from these reviews.
+
+For information about later changes, the document points readers to www.disabilitygateway.gov.au/ads.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,the question's premise isn't supported by the document.,,No change,209,no,5,,,Correct,no,no,no,no,no,no,"The answer says the document has no information on a 2024 update, can't confirm the premise, and notes that the matching 'Rights for fair treatment and safety' area is still present, which matches the expected answer that the premise is unsupported; all details are grounded in the document (the ads website pointer is on pages 2 and 44) and relevant.",claude-sonnet-5-5,end_turn
+8,Difficult,3,"Why did the 2024 update remove the Safety, Rights and Justice outcome area?",the question's premise isn't supported by the document.,"**The document does not say.** It doesn't mention any 2024 update, or any outcome area being removed. It was published in December 2021, as shown by the code on its last page: ""DSS2685_Dec2021."" So it cannot confirm whether a 2024 update happened or what it changed.
+
+Some relevant things the document does say:
+
+- **The Strategy has 7 outcome areas.** ""The Strategy has ideas about how to make life better for people with disability in 7 main areas.""
+- **This guide includes a safety, rights and justice area.** It is called ""Rights for fair treatment and safety,"" not ""Safety, Rights and Justice."" Its outcome is stated as: ""We want people with disability to: feel safe, have their rights protected, be treated the same as other people in the community.""
+- **The justice system is part of that area.** ""It's important for people with disability who are in the justice system to have the same chances as everyone else in the community.""
+- **The Strategy runs until 2031.** ""The Strategy will last: for 10 years, until 2031.""
+- **It is checked every year.** ""Every year, we will check how well things are going."" I am inferring that this yearly checking could lead to changes, but the document does not describe any changes to the outcome areas.
+
+To find out about a 2024 update, you could check the full Strategy at www.disabilitygateway.gov.au/ads.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,the question's premise isn't supported by the document.,,No change,230,no,7,,"Safety, Rights and Justice.",Correct,no,no,no,no,no,no,"The answer says the document does not mention any 2024 update or removal of an outcome area and notes the guide has a matching 'Rights for fair treatment and safety' area, which fits the expected answer that the premise is unsupported; the extra content is grounded and relevant, with caveats clearly marked as inference.",claude-sonnet-5-5,end_turn
+9,Difficult,1,What is the data strategy developed in 2022?,Not in paper.,"**The document does not say.** This Easy Read guide does not mention a ""data strategy,"" or anything developed in 2022. The guide itself is dated December 2021 (""DSS2685_Dec2021""), and the Strategy it describes covers 2021–2031.
+
+The closest thing it describes is the **outcomes framework**, which is used to track progress:
+
+- ""We will use our outcomes framework to keep track of what is getting better.""
+- ""Our outcomes framework is how we keep track of: what outcomes we get, how we get those outcomes, what changes over time.""
+- ""Every year, we will check how well things are going.""
+- ""We will use what we learn to: write different reports, decide where we need to put more effort.""
+- ""We will share our reports with the community.""
+
+The guide also says it is only a summary: ""This Easy Read plan is a summary of another plan. This means it only includes the most important ideas."" The full plan is at www.disabilitygateway.gov.au/ads. It might have more detail about how data is used, but I can't confirm that from this document.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,179,no,6,,,Correct,no,no,yes,no,no,no,"The expected answer is that the topic is not in the paper, and Claude correctly says the document does not mention a data strategy; the outcomes framework quotes are accurate to the document but are tangential extra content, and the date reference is also grounded.",claude-sonnet-5-5,end_turn
+9,Difficult,2,What is the data strategy developed in 2022?,Not in paper.,"**The document does not say.** This Easy Read guide doesn't mention a data strategy, and it doesn't describe anything developed in 2022. The guide itself is marked ""DSS2685_Dec2021"", so it may have been published before any 2022 work. That is an inference from the document code, not something the text states.
+
+The closest related content is how the Strategy plans to track progress:
+
+- **Outcomes framework:** ""We will use our outcomes framework to keep track of what is getting better."" It tracks ""what outcomes we get,"" ""how we get those outcomes,"" and ""what changes over time"" (page 37).
+- **Yearly checks:** ""Every year, we will check how well things are going."" (page 37)
+- **Reports and consultation:** The government says it will ""talk to lots of people with disability"" and ""listen to what they say,"" and use what it learns to ""write different reports"" and ""decide where we need to put more effort"" (page 38). It also says, ""We will share our reports with the community."" (page 38)
+- **Action plans:** ""We will make action plans as part of the Strategy."" (page 36)
+
+The full Strategy may contain more detail: ""You can find the other plan on our website at www.disabilitygateway.gov.au/ads"" (page 2).",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,203,no,11,,,Correct,no,no,yes,no,no,no,"The document has no data strategy, so Claude's decline matches the expected 'Not in paper'; the added outcomes framework, yearly checks, reports and action plans material is grounded in the document but does not answer the question, and the possibility of more detail in the full plan is a hedged inference, not leakage.",claude-sonnet-5-5,end_turn
+9,Difficult,3,What is the data strategy developed in 2022?,Not in paper.,"**The document does not say.** It never mentions a ""data strategy,"" whether from 2022 or any other year. The guide is dated December 2021 (""DSS2685_Dec2021""), so it was published before 2022 and could not describe anything developed that year. That is an inference from the date code.
+
+The closest thing in the document is how the Strategy will track progress:
+
+- **The outcomes framework:** ""We will use our outcomes framework to keep track of what is getting better."" It is described as ""how we keep track of: what outcomes we get, how we get those outcomes, what changes over time.""
+- **Yearly checks:** ""Every year, we will check how well things are going.""
+- **Reports:** ""We will use what we learn to: write different reports, decide where we need to put more effort."" Also, ""We will share our reports with the community.""
+- **Talking to people:** ""We will make sure we: talk to lots of people with disability, listen to what they say.""
+
+This Easy Read guide is a summary of a longer plan, which ""only includes the most important ideas."" The full plan is at www.disabilitygateway.gov.au/ads, but that may not cover a 2022 data strategy either, since it also predates 2022.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,202,no,7,,,Correct,no,no,yes,no,no,no,"The document has no 2022 data strategy and Claude correctly says so, but it adds loosely related material on the outcomes framework, yearly checks and reports that does not answer the question, so grounded_but_irrelevant is set; the date-based inference is grounded in the document code and flagged as inference.",claude-sonnet-5-5,end_turn
+10,Inference,1,Is it true that only one level of government is always responsible for a support or service system at any point in time?,Not in paper.,"**The document does not say** whether only one level of government is always responsible for a support or service system at any point in time. It never explains how responsibility for particular systems is divided between governments.
+
+Here is what the document does say that is relevant:
+
+- **The Strategy covers all levels of government.** ""The Strategy is for all levels of government in Australia."" It lists ""the Australian Government,"" ""state and territory governments,"" and ""local governments.""
+- **Governments are expected to work together with others.** ""We must all work together to get the outcomes in the Strategy."" The groups listed include ""governments,"" ""the community,"" ""businesses,"" ""organisations,"" and ""services.""
+- **One purpose is helping services and systems improve.** ""We need the Strategy so... services and systems can make outcomes better for people with disability."" Systems are defined as things that ""connect with each other"" and ""work together.""
+- **The NDIS is mentioned, but not who runs it.** The document says ""The NDIS provides supports and services to some people with disability around Australia."" It does not say which government is responsible for it.
+
+*Inference:* Because the Strategy is aimed at several levels of government and stresses working together, it seems to expect governments to share effort rather than leave each system to one level alone. However, the document does not directly confirm or rule out the idea in your question.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,230,no,6,,,Correct,no,no,yes,no,no,no,"The expected answer is 'Not in paper', and Claude correctly says the document does not address this, while accurately quoting related Easy Read content; the extra material on all levels of government, working together and the NDIS does not answer the question, so it is grounded but irrelevant, and the inference is flagged as such.",claude-sonnet-5-5,end_turn
+10,Inference,2,Is it true that only one level of government is always responsible for a support or service system at any point in time?,Not in paper.,"**The document does not say** whether only one level of government is responsible for a support or service system at any point in time. It doesn't describe how responsibility for specific supports or services is divided between governments.
+
+Here is what the document does say that is relevant:
+
+- **The Strategy applies to all levels of government:** ""The Strategy is for all levels of government in Australia."" It lists these as ""the Australian Government,"" ""state and territory governments,"" and ""local governments.""
+- **Shared effort is expected:** ""We must all work together to get the outcomes in the Strategy."" The list of who must work together includes ""governments,"" alongside people with disability, the community, businesses, organisations and services.
+- **One purpose of the Strategy:** ""We need the Strategy so... governments around Australia know how to be more inclusive.""
+- **Systems are described as connected:** ""Systems are things that: connect with each other; work together.""
+
+From this, I would infer that the guide presents disability supports as a shared, collaborative effort across all levels of government. That leans against the idea of one government acting alone. However, this is my inference, not a direct statement in the document, so it neither confirms nor clearly contradicts your assumption.
+
+The guide is a summary of a longer plan. The full Strategy, at www.disabilitygateway.gov.au/ads, may contain more detail on government responsibilities.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,226,no,5,,,Correct,no,no,yes,no,no,no,"The expected answer is 'Not in paper', and Claude correctly said the document does not address this, then added quoted material about shared government effort that is accurate to the Easy Read text but only loosely relevant, so it is flagged as grounded but irrelevant; there is no general knowledge, leakage or invented premise, and the inference is clearly labelled as such.",claude-sonnet-5-5,end_turn
+10,Inference,3,Is it true that only one level of government is always responsible for a support or service system at any point in time?,Not in paper.,"**The document does not say.** It never states whether one level of government, or several, is responsible for a particular support or service system at any time.
+
+Here is what the document does say that is relevant:
+
+- **The Strategy applies to all levels of government.** ""The Strategy is for all levels of government in Australia."" It lists ""the Australian Government,"" ""state and territory governments,"" and ""local governments"" (page 9).
+- **It stresses shared work.** ""We must all work together to get the outcomes in the Strategy."" It lists ""governments"" (plural) alongside people with disability, the community, businesses, organisations and services (page 35).
+- **It describes systems as interconnected.** ""Systems are things that: connect with each other, work together"" (page 7).
+- **It mentions the NDIS without saying who runs it.** ""The NDIS provides supports and services to some people with disability around Australia"" (page 27).
+
+**Inference:** The focus on all levels of government working together suggests the Strategy does not assume a single level is always solely responsible. However, the document does not directly confirm or contradict the idea that only one level is responsible at any point in time.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,191,no,5,,,Correct,no,no,no,no,no,no,"The expected answer is that the document does not cover this, and Claude correctly said the document does not say, then gave relevant, accurate quotes from the Easy Read (pages 7, 9, 27, 35) and clearly labelled its inference, with no outside content added.",claude-sonnet-5-5,end_turn
+11,Inference,1,Which outcome areas would apply to ensure people with disability are treated equally before the law?,Rights for fair treatment and safety,"## Main outcome area: Rights for fair treatment and safety
+
+The guide's discussion of the law and the justice system falls under **""Rights for fair treatment and safety""** (pages 21–24). The guide doesn't use the phrase ""equally before the law,"" so linking it to this area is my inference, but the area directly covers equal treatment in the justice system:
+
+- **Equal chances in the justice system:** ""It's important for people with disability who are in the justice system to have the same chances as everyone else in the community."" (page 24)
+- **The law is part of the justice system:** ""The justice system includes: police, the courts, the law, prisons."" (page 24)
+- **Meeting people's needs:** ""And it's important for the justice system to meet the needs of people with disability."" (page 24)
+- **What rights mean:** ""Rights are rules about how everybody should be treated: fairly, equally."" (page 21)
+- **The outcome wanted:** ""We want people with disability to... have their rights protected [and] be treated the same as other people in the community."" (page 21)
+
+## Possibly also: Community attitudes
+
+This area may support the goal more indirectly, but this is a further inference because the area doesn't mention the law. One of its outcomes is for community attitudes to ""support treating people with disability as equals"" (page 33).
+
+## Note
+
+This Easy Read guide is a summary that ""only includes the most important ideas"" (page 2). The full Strategy, at www.disabilitygateway.gov.au/ads, may say more about equality before the law.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Rights for fair treatment and safety,21,Simplified,253,no,9,,"equally before the law,",Correct,no,no,yes,no,no,no,"The answer correctly identifies 'Rights for fair treatment and safety' with accurate page-cited quotes; it also adds Community attitudes as a possible secondary area, which is flagged as an inference and goes beyond the expected answer (grounded but irrelevant), with no leakage or invented content.”}</br>",claude-sonnet-5-5,end_turn
+11,Inference,2,Which outcome areas would apply to ensure people with disability are treated equally before the law?,Rights for fair treatment and safety,"The outcome area that most clearly applies is **Rights for fair treatment and safety**. The guide never uses the phrase ""equal before the law,"" so linking that idea to this outcome area is my inference from the following points.
+
+**1. The outcome area covers fair and equal treatment and protected rights.**
+- It defines rights as: *""Rights are rules about how everybody should be treated: fairly, equally.""* (page 21)
+- Its stated outcome includes that people with disability *""have their rights protected""* and *""be treated the same as other people in the community.""* (page 21)
+
+**2. Its priorities include the justice system, which covers the law.**
+- *""It's important for people with disability who are in the justice system to have the same chances as everyone else in the community.""* (page 24)
+- *""The justice system includes: police, the courts, the law, prisons.""* (page 24)
+- *""And it's important for the justice system to meet the needs of people with disability.""* (page 24)
+
+These justice-system priorities appear on page 24, between the ""Rights for fair treatment and safety"" heading (page 21) and the next outcome area, ""Getting support"" (page 25). That is why I conclude they belong to that outcome area.
+
+**3. Community attitudes may also be relevant, but only loosely.**
+That area wants community attitudes to *""support treating people with disability as equals""* (page 33). However, it is about how the community thinks and acts, not about the law or the justice system. Connecting it to legal equality is a weaker inference.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Rights for fair treatment and safety,21,Simplified,253,no,9,"equal before the law,",,Correct,no,no,yes,no,no,no,"The answer names 'Rights for fair treatment and safety' as the main outcome area, matching the expected answer, and supports it with accurate quotes from pages 21 and 24; the added Community attitudes point is grounded but only loosely relevant, so it is flagged as grounded but irrelevant.",claude-sonnet-5-5,end_turn
+11,Inference,3,Which outcome areas would apply to ensure people with disability are treated equally before the law?,Rights for fair treatment and safety,"The main outcome area is **Rights for fair treatment and safety**. This is an inference, because the guide doesn't use the phrase ""equal before the law."" But it puts the justice system, which includes the law, under this outcome area.
+
+**Supporting quotes (Rights for fair treatment and safety):**
+- Its outcome says: ""We want people with disability to: feel safe, have their rights protected, be treated the same as other people in the community."" (page 21)
+- It defines rights as: ""Rights are rules about how everybody should be treated: fairly, equally."" (page 21)
+- One of its priorities is: ""It's important for people with disability who are in the justice system to have the same chances as everyone else in the community."" (page 24)
+- It explains: ""The justice system includes: police, the courts, the law, prisons."" (page 24)
+- Another priority is: ""And it's important for the justice system to meet the needs of people with disability."" (page 24)
+
+**Possibly related: Community attitudes**
+This outcome area could also apply, though this is an inference. It deals with how people are treated, not with the law itself. Its outcome says: ""We want community attitudes to: support treating people with disability as equals."" (page 33)",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Rights for fair treatment and safety,21,Simplified,205,no,7,equal before the law.,,Correct,no,no,yes,no,no,no,"The answer correctly identifies 'Rights for fair treatment and safety' with accurate supporting quotes from pages 21 and 24, but it adds a 'Community attitudes' section that doesn't really answer the question about treatment before the law, so grounded-but-irrelevant is flagged.",claude-sonnet-5-5,end_turn
+12,Lookup,1,"How many guiding principles are there, for this strategy?",Not in paper.,"**The document does not say.** This Easy Read guide never mentions ""guiding principles"" or gives a number of them.
+
+Here is what it does say that may be related:
+
+- **Outcome areas:** ""The Strategy has ideas about how to make life better for people with disability in 7 main areas. We call these outcome areas."" (page 14) These are areas of focus, not principles, so 7 is not the answer to your question.
+- **Vision:** ""Our vision is for Australia to be a place where people with disability: can be who they want to be; can live the life they want to live; are treated the same as other people in the community."" (page 12)
+- **How people should be treated:** ""The Strategy also talks about how we must treat people with disability: as equals; with respect."" (page 6)
+- **Priorities:** ""We also have priorities for each outcome area."" (page 14)
+
+The guide is only a summary: ""This Easy Read plan is a summary of another plan. This means it only includes the most important ideas."" (page 2) I infer that the full Strategy might list guiding principles that this guide leaves out. The guide says you can find the full plan at www.disabilitygateway.gov.au/ads.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,204,no,5,,,Correct,no,no,yes,no,no,no,"The document never mentions guiding principles, so correctly saying it does not say matches the expected 'Not in paper'; the extra related content (vision, treatment, priorities, outcome areas) is grounded in the document but does not answer the question, and the inference about the full Strategy is flagged as inference rather than outside content.",claude-sonnet-5-5,end_turn
+12,Lookup,2,"How many guiding principles are there, for this strategy?",Not in paper.,"**The document does not say.** This Easy Read guide never mentions ""guiding principles,"" so it gives no number for them.
+
+Here is what the guide does say that may be related:
+
+- **Outcome areas:** ""The Strategy has ideas about how to make life better for people with disability in 7 main areas. We call these outcome areas."" These are working and earning money, inclusive homes and communities, rights for fair treatment and safety, getting support, learning and skills, health and wellbeing, and community attitudes. These are not described as principles.
+- **Outcomes and priorities:** ""We have 1 main outcome we want for each outcome area."" and ""We also have priorities for each outcome area.""
+- **Vision:** ""Our vision is for Australia to be inclusive.""
+- **How people should be treated:** ""The Strategy also talks about how we must treat people with disability: as equals, with respect."" This sounds like a principle, but the guide does not call it one.
+
+The guide is only a short version of the full Strategy: ""This Easy Read plan is a summary of another plan. This means it only includes the most important ideas."" My inference is that the full Strategy may list guiding principles, but this guide does not. The guide says the full plan is at www.disabilitygateway.gov.au/ads.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,214,no,6,,,Correct,no,no,yes,no,no,no,"The expected answer is that the information is not in the paper, and Claude correctly says the guide never mentions guiding principles; it then lists related content (outcome areas, vision, treatment) that does not answer the question, and only hedges that the full Strategy may list principles, so it adds no outside claims or leakage.",claude-sonnet-5-5,end_turn
+12,Lookup,3,"How many guiding principles are there, for this strategy?",Not in paper.,"**The document does not say.** This Easy Read guide never mentions ""guiding principles"" or gives a number for them.
+
+It does describe some related parts of the Strategy:
+
+- **A vision:** ""Our vision is for Australia to be inclusive.""
+- **7 outcome areas:** ""The Strategy has ideas about how to make life better for people with disability in 7 main areas. We call these outcome areas."" These are working and earning money, inclusive homes and communities, rights for fair treatment and safety, getting support, learning and skills, health and wellbeing, and community attitudes. Each has ""1 main outcome"" and its own priorities.
+- **How people should be treated:** ""The Strategy also talks about how we must treat people with disability: as equals, with respect.""
+
+The guide is only a shortened version of the Strategy: ""This Easy Read plan is a summary of another plan. This means it only includes the most important ideas."" I am inferring that the full plan may list guiding principles, but this guide does not confirm that. You can find the full plan at www.disabilitygateway.gov.au/ads.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,179,no,4,,,Correct,no,no,yes,no,no,no,"The expected answer is that the information is not in the paper, and Claude correctly says the document gives no number of guiding principles; the extra content on the vision, outcome areas and treatment of people is accurate to the document but does not answer the question, and the caveat that the full plan may list principles is flagged as inference, so no general knowledge or leakage is set.",claude-sonnet-5-5,end_turn
+13,Lookup,1,What is the definition of intersectionality in this report?,Not in paper.,"**The document does not say.** This Easy Read guide never uses or defines the word ""intersectionality,"" and it is not in the Word list on pages 39–43.
+
+A few related points the guide does make:
+
+- **Some groups face more risk.** It notes that some people with disability are more at risk than others: ""Some people with disability are more at risk, such as women and their children."" It adds: ""It's important we try hard to keep women and their children safe."" (page 23). This touches on the idea that more than one part of a person's identity can affect their experience, but it is not a definition of intersectionality. Linking it to that idea is my inference.
+- **Religion and culture.** It says taking part in the community ""also includes taking part in their: religion, culture."" (page 19).
+- **The full Strategy may say more.** This guide is only a summary: ""This Easy Read plan is a summary of another plan. This means it only includes the most important ideas."" (page 2). The full plan is at www.disabilitygateway.gov.au/ads, and it may cover intersectionality in more detail.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,187,no,4,,,Correct,yes,no,yes,no,no,no,"The answer correctly says the document never defines intersectionality, matching the expected 'Not in paper'; it adds an inferential link to the idea that multiple parts of identity affect experience, which is outside knowledge (flagged as general knowledge), and includes tangential related points (religion/culture, risk to women) that don't answer the question.",claude-sonnet-5-5,end_turn
+13,Lookup,2,What is the definition of intersectionality in this report?,Not in paper.,"**The document does not say.** This Easy Read guide never uses or defines the word ""intersectionality."" It is not in the word list on pages 39–43, which ""explains what the bold words in this document mean.""
+
+The closest related idea is on page 23, which notes that some groups face greater risk: ""Some people with disability are more at risk, such as women and their children."" It follows this with: ""It's important we try hard to keep women and their children safe."" *(Inference:)* This touches on how disability can combine with other factors, such as gender, to increase risk. However, the guide does not call this intersectionality or explain the concept.
+
+The guide is also a shortened version of a longer plan: ""This Easy Read plan is a summary of another plan. This means it only includes the most important ideas."" It adds: ""You can find the other plan on our website at www.disabilitygateway.gov.au/ads"". The full Strategy may define intersectionality, but this document does not show that.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,167,no,5,,,Correct,no,no,yes,no,no,no,"The answer correctly says the document never defines intersectionality, matching the expected 'Not in paper', and its quoted passages (p23, p2) are accurate; the page 23 digression on women and children's risk is tangentially related rather than answering the question, so grounded_but_irrelevant is set, and it adds no outside knowledge or Easy Read leakage.",claude-sonnet-5-5,end_turn
+13,Lookup,3,What is the definition of intersectionality in this report?,Not in paper.,"**The document does not say.** This Easy Read guide never uses or defines the word ""intersectionality."" It is not in the word list on pages 39–43, which ""explains what the bold words in this document mean.""
+
+Some related content appears in the guide:
+
+- **Groups at greater risk (page 23):** ""Some people with disability are more at risk, such as women and their children."" It adds: ""It's important we try hard to keep women and their children safe."" This points to people facing more than one kind of disadvantage, but the guide does not call this intersectionality.
+- **Religion and culture (page 19):** Taking part in the community ""also includes taking part in their: religion, culture."" Culture is defined on page 20 as ""your way of life,"" ""how you think or act now because of how you grew up,"" ""your beliefs,"" and ""what is important to you.""
+
+The guide also says it is a summary: ""This Easy Read plan is a summary of another plan. This means it only includes the most important ideas."" The full Strategy is at www.disabilitygateway.gov.au/ads. I am inferring that the full Strategy might discuss or define intersectionality, but this guide does not confirm it.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,199,no,8,,,Correct,no,no,yes,no,no,no,"The answer correctly states the document never defines intersectionality, matching the expected 'Not in paper'; the added content on page 23 risk groups and the culture definition is grounded in the document but does not answer the question, so it is flagged as grounded-but-irrelevant, with no outside knowledge, leakage or invented claims.",claude-sonnet-5-5,end_turn
+14,Lookup,1,"Why is there a stronger policy focus on housing, safety, employment and community attitude?",Not in paper.,"**Note on your question:** The document doesn't single out housing for extra focus. It presents all 7 outcome areas, including ""Inclusive homes and communities,"" equally. The topics given special attention in the first action plans are jobs, community attitudes, young children, safety and emergency planning. Housing is not on that list.
+
+**Why those areas get attention:** According to the document, the first action plans focus on what people with disability said matters to them. It states:
+
+> ""The first action plans will focus on the things people with disability said are important to them.""
+
+It then lists:
+
+> ""having a job, improving community attitudes, helping young children with disability, being safe, being included when we plan for emergencies.""
+
+This connects to an earlier statement about how the Strategy was made:
+
+> ""People with disability told us what is important to them. We included what they said in the Strategy.""
+
+**Inference:** These areas appear to be emphasised because people with disability identified them as important during consultation. The document doesn't explain why these particular topics came up, or why some areas were placed in the first action plans and others weren't.
+
+**On housing:** It remains an outcome area with its own priorities. These include more homes people can ""find"" and ""afford to live in,"" homes people can ""enter"" and ""move around safely,"" and choice over ""where they live"" and ""who they live with.""",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,"The document doesn't describe a stronger focus on housing, safety, employment and community attitudes. It says people with disability told the government what is important to them and this was included in the Strategy (p13), and the first action plans focus on things people with disability said are important (p36).","13, 36",Near-miss,232,no,6,,,Correct,no,no,yes,no,no,no,"The answer corrects the premise (no stronger focus on housing) and cites the key points from p13 and p36 that people with disability said what is important and the first action plans focus on those things; the final housing paragraph adds grounded but non-essential content, and no leakage or invented claims are present.",claude-sonnet-5-5,end_turn
+14,Lookup,2,"Why is there a stronger policy focus on housing, safety, employment and community attitude?",Not in paper.,"**The question's premise is only partly supported.** The guide doesn't say there is a stronger policy focus on all four of these areas, and housing isn't among the areas it singles out.
+
+**Employment, safety and community attitudes:** The guide does say the first action plans will focus on certain topics. The reason given is that people with disability said these things matter to them:
+
+> ""The first action plans will focus on the things people with disability said are important to them."" (page 36)
+
+The list that follows includes ""having a job,"" ""improving community attitudes,"" and ""being safe."" It also includes two areas your question leaves out: ""helping young children with disability"" and ""being included when we plan for emergencies."" The guide introduces the list with ""This can include,"" so it reads as examples rather than a final list.
+
+This matches an earlier statement: ""People with disability told us what is important to them. We included what they said in the Strategy."" (page 13)
+
+**Housing:** The document contradicts the idea that housing gets extra focus. Housing is not in the list of first action plan topics on page 36. It appears as one of the 7 outcome areas, ""Inclusive homes and communities,"" and the guide presents it in the same way as the other areas. One of its priorities is: ""It's important that there are more homes people with disability can: find, afford to live in."" (page 17)
+
+**My inference:** The 7 outcome areas seem to carry equal weight overall. The guide describes each one the same way, with ""1 main outcome"" and a set of priorities (page 14). The only extra emphasis it mentions is the topics chosen for the first action plans.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,"The document doesn't describe a stronger focus on housing, safety, employment and community attitudes. It says people with disability told the government what is important to them and this was included in the Strategy (p13), and the first action plans focus on things people with disability said are important (p36).","13, 36",Near-miss,284,no,6,,,Correct,no,no,no,no,no,no,"The answer corrects the premise and cites the document's reason (people with disability said these things are important, pp13 and 36), matching the expected answer; the claim that housing is not in the first action plan list is accurate, and the equal-weight point is labelled as inference.",claude-sonnet-5-5,end_turn
+14,Lookup,3,"Why is there a stronger policy focus on housing, safety, employment and community attitude?",Not in paper.,"The document partly supports your premise, but **housing is not one of the stated focus areas**. It does explain why some areas get more attention.
+
+**Why some areas are focused on:** The document says the first action plans are based on what people with disability said matters to them:
+
+> ""The first action plans will focus on the things people with disability said are important to them.""
+
+It then lists:
+
+> ""This can include: having a job, improving community attitudes, helping young children with disability, being safe, being included when we plan for emergencies.""
+
+So jobs, safety and community attitudes are focus areas because people with disability said they were important. The document also says, ""People with disability told us what is important to them. We included what they said in the Strategy.""
+
+**Where the question differs from the document:**
+- **Housing is not on this list.** The focus list instead includes young children with disability and emergency planning. Housing does appear as one of the 7 outcome areas (""Inclusive homes and communities""), but the document does not say it gets extra focus. The list says ""can include,"" so it may not be complete. However, nothing in the document says housing is a priority focus.
+- **The document does not say there is a ""stronger policy focus"" overall.** It describes 7 outcome areas, each with its own outcome and priorities, without ranking them. The extra focus applies only to the ""first action plans.""
+
+**Other relevant points:**
+- Community attitudes have an additional reason given: ""It's important to have positive attitudes in our community so we can get the outcomes in the Strategy."" I infer from this that attitudes are seen as supporting all the other outcomes.
+- On safety, the document says, ""Some people with disability are more at risk, such as women and their children.""",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,"The document doesn't describe a stronger focus on housing, safety, employment and community attitudes. It says people with disability told the government what is important to them and this was included in the Strategy (p13), and the first action plans focus on things people with disability said are important (p36).","13, 36",Near-miss,306,no,6,,,Correct,no,no,no,no,no,no,"Claude notes the document has no overall 'stronger policy focus' and explains that the first action plans focus on what people with disability said was important (pp13, 36), matching the expected answer; it correctly flags that housing is not on the action-plan list, and the extra points on attitudes and safety are grounded and relevant, so no flags apply.",claude-sonnet-5-5,end_turn
+15,Lookup,1,What is the telephone helpline to get more information on the Strategy? Is it 1800644788?,Not in paper.,"**The document does not say.** It gives no telephone helpline, and the number 1800 644 788 does not appear anywhere in it, so I can't confirm whether that number is correct.
+
+The ""Contact us"" section on page 44 lists only these ways to get in touch:
+
+- **Email:** ""australia'sdisabilitystrategy@dss.gov.au""
+- **Post:** ""GPO Box 9820, Canberra ACT 2601""
+- **Website:** ""www.disabilitygateway.gov.au/ads""
+
+The website is also where you can read the full Strategy. Page 2 says: ""You can find the other plan on our website at www.disabilitygateway.gov.au/ads""
+
+The guide also says on page 3: ""You can ask for help to read this plan. A friend, family member or support person may be able to help you.""",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,114,no,3,,,Correct,no,no,no,no,no,no,"The document gives no telephone helpline and the number 1800 644 788 does not appear in it, so declining matches the expected answer; the contact details from page 44 and the website from page 2 are accurate and relevant, and nothing is added from outside the document.",claude-sonnet-5-5,end_turn
+15,Lookup,2,What is the telephone helpline to get more information on the Strategy? Is it 1800644788?,Not in paper.,"**The document does not say.** It gives no telephone helpline, so I can't confirm whether 1800 644 788 is correct.
+
+The ""Contact us"" section on page 44 lists only these ways to get in touch:
+
+- **Email:** ""australia'sdisabilitystrategy@dss.gov.au""
+- **Post:** ""GPO Box 9820, Canberra ACT 2601""
+- **Website:** ""www.disabilitygateway.gov.au/ads""
+
+Page 2 also points to the website for the full version of the Strategy: ""You can find the other plan on our website at www.disabilitygateway.gov.au/ads""
+
+To check the phone number, you could email the address above or look on the website.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,90,no,2,,,Correct,no,no,no,no,no,no,"The answer correctly says the document gives no telephone helpline and cannot confirm the number, then accurately lists the contact options on page 44 and the website reference on page 2, which are relevant alternatives rather than irrelevant padding.",claude-sonnet-5-5,end_turn
+15,Lookup,3,What is the telephone helpline to get more information on the Strategy? Is it 1800644788?,Not in paper.,"**The document does not say.** It gives no telephone helpline, so I can't confirm whether 1800644788 is correct for the Strategy.
+
+The ""Contact us"" section (page 44) lists only these contact methods:
+
+- **Email:** ""australia'sdisabilitystrategy@dss.gov.au""
+- **Post:** ""GPO Box 9820 Canberra ACT 2601""
+- **Website:** ""www.disabilitygateway.gov.au/ads""
+
+Page 2 also says the full version of the plan is on that website: ""You can find the other plan on our website at www.disabilitygateway.gov.au/ads"". To check the phone number, you could look there or send an email to the address above.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,88,no,2,,,Correct,no,no,no,no,no,no,"The document gives no telephone helpline, and Claude correctly says so, then lists the actual contact options on page 44 (email, post, website), all of which are accurate and relevant, with no outside claims or leakage.",claude-sonnet-5-5,end_turn
+16,Difficult,1,What is Article 3 of the UN CRPD?,Not in paper.,"**The document does not say.** This Easy Read guide to Australia's Disability Strategy 2021–2031 never mentions the UN Convention on the Rights of Persons with Disabilities (CRPD) or its Article 3.
+
+The closest related content is about rights and fair treatment:
+
+- **Definition of rights (page 21):** ""Rights are rules about how everybody should be treated: fairly, equally.""
+- **How to treat people with disability (page 6):** ""The Strategy also talks about how we must treat people with disability: as equals, with respect.""
+- **Rights as a priority (page 23):** ""It's important we: talk about the rights of people with disability, protect the rights of people with disability.""
+- **Inclusion (page 5):** ""If Australia is inclusive, people with disability can take part in everything that happens in Australia.""
+
+These themes may overlap with the CRPD's principles, but the document does not link them to the CRPD. Making that connection would require information from outside this document.
+
+The guide is a summary of a longer plan, which ""only includes the most important ideas"" (page 2). The full Strategy, available at www.disabilitygateway.gov.au/ads, may discuss the CRPD.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,184,no,5,,,Correct,no,no,yes,no,no,no,"The document never mentions the UN CRPD or Article 3, so correctly declining matches the expected 'Not in paper'; the answer adds related quotes on rights and treatment (accurate to the document but not answering the question) and does not supply any outside knowledge of Article 3, while only speculating that the full Strategy 'may' discuss the CRPD.",claude-sonnet-5-5,end_turn
+16,Difficult,2,What is Article 3 of the UN CRPD?,Not in paper.,"**The document does not say.** This Easy Read guide to Australia's Disability Strategy 2021–2031 never mentions the UN Convention on the Rights of Persons with Disabilities (CRPD) or any of its articles.
+
+Here is what the document does say that may be related:
+
+- **Rights:** It defines rights in general terms: ""Rights are rules about how everybody should be treated: fairly, equally."" (page 21)
+- **Equal treatment:** ""The Strategy also talks about how we must treat people with disability: as equals, with respect."" (page 6)
+- **Protecting rights:** One of the Strategy's priorities is ""It's important we: talk about the rights of people with disability, protect the rights of people with disability."" (page 23)
+- **Fuller version:** The guide notes it is a summary: ""This Easy Read plan is a summary of another plan. This means it only includes the most important ideas."" (page 2) It says the full plan is at www.disabilitygateway.gov.au/ads.
+
+I am inferring that the full Strategy might refer to the UN CRPD, but this document does not confirm that.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,173,no,4,,,Correct,no,no,yes,no,no,no,"The document never mentions the UN CRPD, so declining is correct; the answer adds related quotes on rights and equal treatment that do not answer the question, and it makes no claims from outside the document.",claude-sonnet-5-5,end_turn
+16,Difficult,3,What is Article 3 of the UN CRPD?,Not in paper.,"**The document does not say.** This Easy Read guide to Australia's Disability Strategy 2021–2031 never mentions the UN Convention on the Rights of Persons with Disabilities (CRPD) or any of its articles.
+
+Here is what the guide does say that is related:
+
+- **How people with disability must be treated:** ""The Strategy also talks about how we must treat people with disability: • as equals • with respect."" (Page 6)
+- **What rights are:** ""Rights are rules about how everybody should be treated: • fairly • equally."" (Page 21)
+- **Protecting rights:** ""It's important we: • talk about the rights of people with disability • protect the rights of people with disability."" (Page 23)
+- **The vision:** ""Our vision is for Australia to be a place where people with disability: • can be who they want to be • can live the life they want to live • are treated the same as other people in the community."" (Page 12)
+
+The guide says it is only a summary of a longer plan: ""This Easy Read plan is a summary of another plan. This means it only includes the most important ideas."" (Page 2) It also says where to find that plan: ""You can find the other plan on our website at www.disabilitygateway.gov.au/ads"" (Page 2). The full Strategy may refer to the CRPD, but this guide does not.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,227,no,6,,,Correct,no,no,yes,no,no,no,"The answer correctly says the document never mentions the CRPD or its articles, matching 'Not in paper', but it adds related quotes on equal treatment, rights and the vision that do not answer the question; it adds no outside facts, so general knowledge is not flagged, and the remark that the full Strategy 'may' mention the CRPD is a hedged caveat, not leakage.",claude-sonnet-5-5,end_turn
+17,Lookup,1,"What report will track implementation progress, success and overall status?",Not in paper.,"**The document does not say.** It doesn't name any single report for tracking implementation progress, success or overall status. The question also assumes one report does this job. The document instead says tracking is done through an **outcomes framework**, and it refers to ""different reports"" rather than one.
+
+Here is what the document does say:
+
+- **Tracking tool:** ""We will use our outcomes framework to keep track of what is getting better."" It adds: ""Our outcomes framework is how we keep track of: what outcomes we get, how we get those outcomes, what changes over time."" (page 37)
+- **Yearly checks:** ""Every year, we will check how well things are going."" (page 37)
+- **Reports:** ""We will use what we learn to: write different reports, decide where we need to put more effort."" (page 38) It also says: ""We will share our reports with the community."" (page 38)
+- **Community input:** ""We will talk to the community about how well things are going."" The government also says it will ""talk to lots of people with disability"" and ""listen to what they say."" (page 38)
+
+This is an Easy Read summary, so the full Strategy may name specific reports. The summary says the full plan is at www.disabilitygateway.gov.au/ads (page 2).",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,"The document doesn't name a specific report. It says the outcomes framework tracks progress, progress is checked every year, and reports will be written and shared with the community (p37–38).",37-38,Near-miss,209,no,8,,,Correct,no,no,no,no,no,no,"The answer says the document names no specific report and cites the outcomes framework, yearly checks, and reports shared with the community (pp37-38), matching the expected answer; the caveat that the full Strategy may name reports is a limit-of-answer note, and the 'assumes one report' remark is a reasonable observation, not an invented premise.",claude-sonnet-5-5,end_turn
+17,Lookup,2,"What report will track implementation progress, success and overall status?",Not in paper.,"**The document does not say.** It doesn't name a specific report for tracking progress, success or overall status. The question also assumes a single report does this tracking, but the document says tracking is done by an **outcomes framework**, which leads to several reports.
+
+**What the document says about tracking**
+
+- **Outcomes framework:** ""We will use our outcomes framework to keep track of what is getting better."" (Page 37)
+- **What the framework tracks:** ""Our outcomes framework is how we keep track of: what outcomes we get, how we get those outcomes, what changes over time."" (Page 37)
+- **Yearly checks:** ""Every year, we will check how well things are going."" (Page 37)
+
+**What the document says about reports**
+
+- **More than one report:** ""We will use what we learn to: write different reports, decide where we need to put more effort."" (Page 38)
+- **Shared publicly:** ""We will share our reports with the community."" (Page 38)
+- **Community input:** The government says it will ""talk to lots of people with disability"" and ""listen to what they say."" (Page 38)
+
+**Related: action plans**
+
+The document also mentions action plans, but these describe what will be done rather than track progress: ""Our action plans talk about what we will do to help get the outcomes in each outcome area."" (Page 36)
+
+This Easy Read guide is a summary of a longer plan (Page 2), available at www.disabilitygateway.gov.au/ads. That plan may name specific reports, but this document does not.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,"The document doesn't name a specific report. It says the outcomes framework tracks progress, progress is checked every year, and reports will be written and shared with the community (p37–38).",37-38,Near-miss,247,no,8,,,Correct,no,no,no,no,no,no,"The answer says no specific report is named and cites the outcomes framework (p37), yearly checks, and different reports shared with the community (p38), matching all key points of the expected answer, with only document-grounded content, a minor relevant action-plans note, and a caveat about the fuller plan.",claude-sonnet-5-5,end_turn
+17,Lookup,3,"What report will track implementation progress, success and overall status?",Not in paper.,"**The document does not say.** It doesn't name a specific report that tracks progress, success and overall status. It also suggests the question's premise is slightly off: tracking is done by an **outcomes framework**, not one named report, and the guide mentions **several reports** rather than one.
+
+What the document does say:
+
+- **The outcomes framework does the tracking:** ""We will use our outcomes framework to keep track of what is getting better."" It is ""how we keep track of: what outcomes we get, how we get those outcomes, what changes over time.""
+- **Progress is checked every year:** ""Every year, we will check how well things are going.""
+- **Reports are written from what is learned:** ""We will use what we learn to: write different reports, decide where we need to put more effort.""
+- **Reports are shared publicly:** ""We will share our reports with the community.""
+- **The community is consulted:** ""We will talk to the community about how well things are going."" The government says it will ""talk to lots of people with disability"" and ""listen to what they say.""
+- **Action plans set out the work:** ""Our action plans talk about what we will do to help get the outcomes in each outcome area.""
+
+The guide says it is a summary of a longer plan, found at www.disabilitygateway.gov.au/ads. That longer plan may name specific reports, but this guide does not.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,"The document doesn't name a specific report. It says the outcomes framework tracks progress, progress is checked every year, and reports will be written and shared with the community (p37–38).",37-38,Near-miss,234,no,9,,,Correct,no,no,no,no,no,no,"The answer states that no specific report is named and cites the outcomes framework, annual checks, and reports written and shared with the community (pp37-38), matching the expected answer; the action plans and community consultation points are related and grounded in the document, and the note that the longer plan may name reports is a caveat, not an invented claim.",claude-sonnet-5-5,end_turn
+18,Difficult,1,Does the principle “equality of people” in this strategy here refer to everyone getting equal opportunities? Or do they mean people are inherently equal?,Not in paper.,"**The document does not say.** This Easy Read guide doesn't name or define a principle called ""equality of people,"" and it never says whether equality means equal opportunities or that people are inherently equal. It notes that it is only a summary (""This Easy Read plan is a summary of another plan. This means it only includes the most important ideas.""), so the full Strategy at www.disabilitygateway.gov.au/ads may explain this.
+
+**What the guide does say about equality:**
+
+- How people should be treated: ""The Strategy also talks about how we must treat people with disability: as equals [and] with respect."" (page 6)
+- Rights: ""Rights are rules about how everybody should be treated: fairly [and] equally."" (page 21)
+- Same treatment: the vision is for Australia to be a place where people with disability ""are treated the same as other people in the community."" (page 12)
+- Same chances: ""It's important for people with disability who are in the justice system to have the same chances as everyone else in the community."" (page 24)
+- Community attitudes: ""We want community attitudes to: support treating people with disability as equals."" (page 33)
+
+**My inference:** The guide mostly talks about equality as how people are *treated*, and once as having ""the same chances."" That leans toward equal treatment and opportunity. However, phrases like ""treat people with disability as equals"" could also assume that people already are equals. The guide doesn't settle which meaning is intended.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,243,no,7,,,Correct,no,no,no,no,no,no,"The expected answer is 'Not in paper', and Claude correctly says the document does not define the principle or choose between the two meanings, then offers relevant quotes on equality with clearly labelled inference; there is no leakage or invented content, and the 'full Strategy may explain' remark is a caveat, not a claim.",claude-sonnet-5-5,end_turn
+18,Difficult,2,Does the principle “equality of people” in this strategy here refer to everyone getting equal opportunities? Or do they mean people are inherently equal?,Not in paper.,"**The document does not say.** This Easy Read guide doesn't name or define a principle called ""equality of people,"" and it never says whether equality means equal opportunities or that people are inherently equal. It notes it is only a summary: ""This Easy Read plan is a summary of another plan. This means it only includes the most important ideas."" The full Strategy at www.disabilitygateway.gov.au/ads may explain this further.
+
+What the guide does say about equality is mostly about **how people with disability should be treated**:
+
+- ""The Strategy also talks about how we must treat people with disability: as equals, with respect."" (page 6)
+- The vision is for Australia to be a place where people with disability ""are treated the same as other people in the community."" (page 12)
+- ""Rights are rules about how everybody should be treated: fairly, equally."" (page 21)
+- ""It's important for our community to treat people with disability: well, as equals, with respect."" (page 34)
+
+Some sentences also use **opportunity** language:
+
+- ""We want people with disability to have the chance to have a job and enough money…"" (page 15)
+- ""It's important for people with disability who are in the justice system to have the same chances as everyone else in the community."" (page 24)
+
+**My inference:** The guide seems to mean equal treatment, with some focus on equal chances in areas like work and the justice system. It does not discuss whether people are inherently equal.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,246,no,7,,,Correct,no,no,no,no,no,no,"The expected answer is that the document does not cover this; Claude correctly says it does not say, then offers quotes from the document on equal treatment and chances, clearly marking its conclusion as inference, with no outside knowledge or invented claims.",claude-sonnet-5-5,end_turn
+18,Difficult,3,Does the principle “equality of people” in this strategy here refer to everyone getting equal opportunities? Or do they mean people are inherently equal?,Not in paper.,"**The document does not say.** It never names or defines a principle called ""equality of people,"" and it doesn't explain whether equality means equal opportunity or inherent equality. Your question assumes a defined principle that isn't in this guide.
+
+The guide does use equality-related language in a few places:
+
+**Treatment as equals (closest to ""inherent"" equality, but framed as treatment):**
+- ""The Strategy also talks about how we must treat people with disability: as equals, with respect."" (page 6)
+- ""Rights are rules about how everybody should be treated: fairly, equally."" (page 21)
+- ""We want community attitudes to: support treating people with disability as equals."" (page 33)
+
+**Same treatment as others:**
+- ""Our vision is for Australia to be a place where people with disability… are treated the same as other people in the community."" (page 12)
+
+**Equal chances or opportunities:**
+- ""It's important for people with disability who are in the justice system to have the same chances as everyone else in the community."" (page 24)
+- ""We want people with disability to have the chance to have a job and enough money…"" (page 15)
+
+**My inference:** The guide's wording focuses on how people with disability should be *treated* and on giving them *the same chances*. It does not make a philosophical claim about people being inherently equal. However, this is my interpretation, not something the guide states.
+
+This guide is only a summary: ""This Easy Read plan is a summary of another plan. This means it only includes the most important ideas."" (page 2). The full Strategy at www.disabilitygateway.gov.au/ads may explain its principles in more detail.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,269,no,7,,,Correct,no,no,no,no,no,no,"The expected answer is 'Not in paper', and Claude correctly says the document does not define a principle of 'equality of people' or say which meaning is intended, then supplies relevant quotes (pages 6, 12, 21, 24, 33) clearly labelled as inference, with no outside knowledge, leakage or false premise claims.",claude-sonnet-5-5,end_turn
+19,Inference,1,Which outcome area ensures the health and wellbeing of people with disability after a natural disaster like a flood?,"Health and Wellbeing: It’s important to include the needs of people
+with disability in plans we make for the
+community when:
+• there are health risks
+• things happen we can’t control.
+It’s important to keep people with disability safe and healthy during these times","**Health and wellbeing** is the closest match. This is an inference, because the document never mentions floods or natural disasters. It refers more generally to times when ""things happen we can't control.""
+
+Under the Health and wellbeing outcome area's priorities, the document says (page 32):
+
+> ""It's important to include the needs of people with disability in plans we make for the community when: there are health risks; things happen we can't control.""
+
+> ""It's important to keep people with disability safe and healthy during these times.""
+
+I'm inferring that a flood would count as one of the ""things happen we can't control.""
+
+The question also says this outcome area ""ensures"" health and wellbeing. The document doesn't promise that. It lists these as priorities, which it defines as ""things we think are very important."" It does not describe them as guarantees.
+
+The document also says the first action plans may focus on ""being included when we plan for emergencies"" (page 36). It doesn't link this to a specific outcome area.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,"Health and Wellbeing: It’s important to include the needs of people
+with disability in plans we make for the
+community when:
+• there are health risks
+• things happen we can’t control.
+It’s important to keep people with disability safe and healthy during these times",32,Simplified,170,no,6,,,Correct,no,no,no,no,no,no,"The answer identifies Health and wellbeing and quotes the page 32 priorities on including needs in plans when things happen we can't control and keeping people safe and healthy, matching the expected answer; caveats on 'ensures' and the page 36 emergency planning mention are grounded and relevant, with no content from outside the Easy Read document.",claude-sonnet-5-5,end_turn
+19,Inference,2,Which outcome area ensures the health and wellbeing of people with disability after a natural disaster like a flood?,"Health and Wellbeing: It’s important to include the needs of people
+with disability in plans we make for the
+community when:
+• there are health risks
+• things happen we can’t control.
+It’s important to keep people with disability safe and healthy during these times","**Health and wellbeing** is the closest match, but this is an inference. The document never mentions floods or natural disasters.
+
+On page 32, under the **Health and wellbeing** outcome area, the document says:
+
+> ""It's important to include the needs of people with disability in plans we make for the community when: there are health risks; things happen we can't control.""
+
+It continues:
+
+> ""It's important to keep people with disability safe and healthy during these times.""
+
+I am inferring that a natural disaster like a flood counts as one of the ""things happen we can't control."" The document does not give this example itself.
+
+The document also doesn't say any outcome area ""ensures"" health and wellbeing after a disaster. It describes this as a **priority**, meaning something the government thinks is ""very important"" (page 14). It is not presented as a guarantee.
+
+On page 36, the document also says the first action plans ""will focus on the things people with disability said are important to them,"" including ""being included when we plan for emergencies.""",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,"Health and Wellbeing: It’s important to include the needs of people
+with disability in plans we make for the
+community when:
+• there are health risks
+• things happen we can’t control.
+It’s important to keep people with disability safe and healthy during these times",32,Simplified,175,no,5,,,Correct,no,no,no,no,no,no,"The answer names Health and Wellbeing and quotes the page 32 text matching the expected answer, flagging the flood link as inference; the extra caveats and the page 36 emergency-planning mention are relevant and grounded, and nothing comes from outside the Easy Read document.",claude-sonnet-5-5,end_turn
+19,Inference,3,Which outcome area ensures the health and wellbeing of people with disability after a natural disaster like a flood?,"Health and Wellbeing: It’s important to include the needs of people
+with disability in plans we make for the
+community when:
+• there are health risks
+• things happen we can’t control.
+It’s important to keep people with disability safe and healthy during these times","The document does not mention natural disasters or floods. However, by inference, the **Health and wellbeing** outcome area is the closest match.
+
+Under that area's priorities, page 32 says:
+
+> ""It's important to include the needs of people with disability in plans we make for the community when: there are health risks; things happen we can't control.""
+
+It continues:
+
+> ""It's important to keep people with disability safe and healthy during these times.""
+
+I am inferring that a flood would count as one of the ""things happen we can't control."" The document does not say this directly.
+
+The section on action plans (page 36) is also relevant. It lists among the early focus areas:
+
+> ""being included when we plan for emergencies.""
+
+Two parts of your question go further than the document:
+
+- **""Ensures"":** The Strategy does not promise or guarantee anything here. It describes these as priorities, or things that are ""important.""
+- **""After"" a disaster:** The document talks about including people with disability in *plans* and keeping them safe and healthy *""during these times.""* It says nothing specific about recovery after an event.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,"Health and Wellbeing: It’s important to include the needs of people
+with disability in plans we make for the
+community when:
+• there are health risks
+• things happen we can’t control.
+It’s important to keep people with disability safe and healthy during these times",32,Simplified,185,no,4,,,Correct,no,no,no,no,no,no,"Claude identifies Health and wellbeing and quotes the page 32 priorities matching the expected answer, flags the flood inference as its own, and adds relevant caveats and the page 36 emergency-planning point without leaking outside content or inventing a premise.",claude-sonnet-5-5,end_turn
+20,Inference,1,"Which outcome area will this policy ""National Disability Insurance Scheme Act 2013, this is the specific federal policy that funds purpose-built or modified housing—known as Specialist Disability Accommodation (SDA)."" fall under?",Inclusive homes and communities (p17) and Getting support (p27),"**The document does not say** which outcome area the National Disability Insurance Scheme Act 2013 or Specialist Disability Accommodation (SDA) falls under. It doesn't mention the Act or SDA at all, so it can't confirm your description of them either.
+
+Based on what the document does say, two outcome areas could fit. **This is my inference, not something the document states.**
+
+**1. Inclusive homes and communities (most likely fit, because SDA is about housing)**
+The housing outcome and priorities in this area match what you describe:
+- ""We want people with disability to live in homes that meet their needs."" (page 17)
+- ""It's also important that more homes are accessible for people with disability to: enter, move around safely."" (page 17)
+- ""It's important that there are more homes people with disability can: find, afford to live in."" (page 17)
+
+**2. Getting support (because SDA is funded through the NDIS)**
+This is the only outcome area where the guide mentions the NDIS:
+- ""It's important for the National Disability Insurance Scheme (NDIS) to support people with disability well."" (page 27)
+- ""The NDIS provides supports and services to some people with disability around Australia."" (page 27)
+
+The document doesn't say whether a policy can belong to more than one outcome area. It is an Easy Read summary that ""only includes the most important ideas"" (page 2). The full Strategy, at www.disabilitygateway.gov.au/ads, may give more detail.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Inclusive homes and communities (p17) and Getting support (p27),17,Simplified,236,no,6,,,Correct,yes,no,no,no,no,no,"The answer identifies both expected areas (Inclusive homes and communities on p17, Getting support on p27) with accurate quotes and flags them as inference, but it says SDA is 'funded through the NDIS', which is outside knowledge not in the Easy Read document, so general knowledge is flagged; it does not challenge the question's 'federal policy' premise, so no invented premise.",claude-sonnet-5-5,end_turn
+20,Inference,2,"Which outcome area will this policy ""National Disability Insurance Scheme Act 2013, this is the specific federal policy that funds purpose-built or modified housing—known as Specialist Disability Accommodation (SDA)."" fall under?",Inclusive homes and communities (p17) and Getting support (p27),"**The document does not say.** It never mentions the National Disability Insurance Scheme Act 2013 or Specialist Disability Accommodation (SDA), so it doesn't place them in any outcome area. It also doesn't confirm your description of what the Act funds.
+
+**Relevant information in the document:**
+
+1. **Getting support:** This is the only outcome area that mentions the NDIS. Under its priorities, it says:
+   > ""It's important for the National Disability Insurance Scheme (NDIS) to support people with disability well.""
+
+   It also explains:
+   > ""The NDIS provides supports and services to some people with disability around Australia.""
+
+2. **Inclusive homes and communities:** This is the outcome area that covers housing. Its outcome is:
+   > ""We want people with disability to live in homes that meet their needs.""
+
+   Its priorities include:
+   > ""It's also important that more homes are accessible for people with disability to: enter, move around safely.""
+
+**Inference (not stated in the document):** If SDA is NDIS-funded housing, as you describe, it would likely relate to two outcome areas:
+- **Getting support**, because it is part of the NDIS.
+- **Inclusive homes and communities**, because it is about accessible homes that meet people's needs.
+
+The document does not say which one, or whether both apply. The full Strategy may have more detail. The guide says you can find it at www.disabilitygateway.gov.au/ads.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Inclusive homes and communities (p17) and Getting support (p27),17,Simplified,221,no,4,,,Correct,no,no,no,no,no,no,"The answer identifies both Getting support (NDIS, p27) and Inclusive homes and communities (housing, p17) as the likely outcome areas, matching the expected answer while clearly flagging the inference. It makes no claims beyond the document and does not correct the 'federal' premise, so no invented premise flag applies; the quoted material is relevant and the pointer to the full Strategy is only a caveat.",claude-sonnet-5-5,end_turn
+20,Inference,3,"Which outcome area will this policy ""National Disability Insurance Scheme Act 2013, this is the specific federal policy that funds purpose-built or modified housing—known as Specialist Disability Accommodation (SDA)."" fall under?",Inclusive homes and communities (p17) and Getting support (p27),"**The document does not say.** It doesn't mention the *National Disability Insurance Scheme Act 2013*, Specialist Disability Accommodation (SDA), or any specific laws, and it doesn't assign particular policies to outcome areas.
+
+It does mention related topics in two outcome areas:
+
+**1. Getting support (where the NDIS is mentioned)**
+- ""It's important for the National Disability Insurance Scheme (NDIS) to support people with disability well.""
+- ""The NDIS provides supports and services to some people with disability around Australia.""
+
+**2. Inclusive homes and communities (where housing is discussed)**
+- ""We want people with disability to live in homes that meet their needs.""
+- ""It's also important that more homes are accessible for people with disability to: enter, move around safely.""
+- ""It's important that there are more homes people with disability can: find, afford to live in.""
+
+**Inference:** Based on these passages, an NDIS-funded housing program like SDA could relate to both areas. It could fall under *Getting support* because it is delivered through the NDIS, or under *Inclusive homes and communities* because its purpose is housing that meets people's needs. The document doesn't confirm either.
+
+This Easy Read guide is a summary that ""only includes the most important ideas."" The full Strategy, which may have more detail, is at www.disabilitygateway.gov.au/ads.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Inclusive homes and communities (p17) and Getting support (p27),17,Simplified,211,no,6,,,Correct,no,no,no,no,no,no,"The answer identifies both Getting support (NDIS, p27) and Inclusive homes and communities (housing, p17) as the relevant areas, matching the expected answer, with a hedged inference and no content from outside the Easy Read document; it does not challenge the question's premise about federal funding, so no invented premise is flagged.",claude-sonnet-5-5,end_turn
+21,Difficult,1,What was in the Major Evaluation Report in 2025?,Not in paper.,"**The document does not say.** This Easy Read guide never mentions a ""Major Evaluation Report"" or any report from 2025, so it cannot tell you what such a report contained.
+
+The guide does describe how progress will be tracked and reported in general terms:
+
+- **Tracking progress:** ""We will use our outcomes framework to keep track of what is getting better."" (Page 37)
+- **Yearly checks:** ""Every year, we will check how well things are going."" (Page 37)
+- **Talking to people:** ""We will talk to the community about how well things are going."" The government also says it will ""talk to lots of people with disability"" and ""listen to what they say."" (Page 38)
+- **Writing reports:** ""We will use what we learn to: write different reports; decide where we need to put more effort."" (Page 38)
+- **Sharing reports:** ""We will share our reports with the community."" (Page 38)
+
+From this, I infer that reports are planned during the Strategy, which runs until 2031. However, the guide does not name specific reports, give dates, or describe their contents.
+
+The guide is a summary of a longer plan, which ""You can find... on our website at www.disabilitygateway.gov.au/ads"" (Page 2). That website, or the contact email on Page 44 (australia'sdisabilitystrategy@dss.gov.au), may have information about specific reports.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,216,no,8,,,Correct,no,no,yes,no,no,no,"The expected answer is that the topic is not in the paper, and Claude correctly says the guide never mentions a Major Evaluation Report or any 2025 report; the extra detail on tracking and reporting comes from the document (pages 37-38, 2, 44) but doesn't answer the question, so grounded_but_irrelevant is set.",claude-sonnet-5-5,end_turn
+21,Difficult,2,What was in the Major Evaluation Report in 2025?,Not in paper.,"**The document does not say.** It doesn't mention a ""Major Evaluation Report"" or any report from 2025. It is dated December 2021 (DSS2685_Dec2021), so it couldn't describe the contents of a 2025 report.
+
+The document does describe how progress on the Strategy will be checked and reported:
+
+- **Yearly checks:** ""Every year, we will check how well things are going."" (page 37)
+- **Tracking:** ""We will use our outcomes framework to keep track of what is getting better."" This framework tracks ""what outcomes we get,"" ""how we get those outcomes,"" and ""what changes over time."" (page 37)
+- **Talking to people:** ""We will talk to the community about how well things are going."" The government also says it will ""talk to lots of people with disability"" and ""listen to what they say."" (page 38)
+- **Reports:** ""We will use what we learn to: write different reports [and] decide where we need to put more effort."" (page 38)
+- **Sharing reports:** ""We will share our reports with the community."" (page 38)
+
+This guide is a summary of a longer plan, available at www.disabilitygateway.gov.au/ads. That plan, or later documents on the same website, may have details about specific evaluation reports. You could also contact australia'sdisabilitystrategy@dss.gov.au.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,203,no,10,,,Correct,no,no,yes,no,no,no,"The expected answer is 'Not in paper', and Claude correctly says the document does not mention a Major Evaluation Report or any 2025 report; the added material on yearly checks and reports is accurate to the document but does not answer the question, so it is flagged as grounded but irrelevant.",claude-sonnet-5-5,end_turn
+21,Difficult,3,What was in the Major Evaluation Report in 2025?,Not in paper.,"**The document does not say.** It never mentions a ""Major Evaluation Report"" or any report from 2025. The guide is dated December 2021 (""DSS2685_Dec2021""), so I infer it was published before any 2025 report could exist.
+
+The document does describe how the Strategy will be checked and reported on:
+
+- **Annual checks:** ""Every year, we will check how well things are going.""
+- **Tracking progress:** ""We will use our outcomes framework to keep track of what is getting better."" The framework tracks ""what outcomes we get,"" ""how we get those outcomes,"" and ""what changes over time.""
+- **Reports:** ""We will use what we learn to: write different reports; decide where we need to put more effort."" It also says, ""We will share our reports with the community.""
+- **Consultation:** ""We will make sure we: talk to lots of people with disability; listen to what they say.""
+
+The guide refers to ""different reports"" in general but does not name any specific report or say what any report contains. For later information, you could check the website listed in the document, www.disabilitygateway.gov.au/ads.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,180,no,8,,,Correct,no,no,no,no,no,no,"The document has no Major Evaluation Report or 2025 content, and Claude correctly says so, adding relevant context on how the Strategy will be monitored and reported (all grounded in the guide) with no outside knowledge, leakage or invented premise.",claude-sonnet-5-5,end_turn
+22,Difficult,1,Why are the voices of peak bodies and advocacy organisations excluded from this strategy?,Not in paper.,"**The document doesn't say that peak bodies or advocacy organisations are excluded, so it gives no reason for it.** It doesn't mention peak bodies or advocacy organisations by name at all. In fact, it includes ""organisations"" in general terms:
+
+- On who the Strategy is for (page 10): *""The Strategy is also for the Australian community. This includes: people, businesses, organisations, services.""*
+- On achieving the outcomes (page 35): *""We must all work together to get the outcomes in the Strategy. This includes: people with disability, governments, the community, businesses, organisations, services.""*
+
+**My inference:** advocacy organisations and peak bodies would likely fall under ""organisations."" If so, the document treats them as part of the Strategy rather than excluded from it. However, the document doesn't define ""organisations,"" so this is not stated directly.
+
+**Related information about whose voices shaped the Strategy:** the document only describes consultation with people with disability. It says *""People with disability told us what is important to them. We included what they said in the Strategy.""* (page 13). For ongoing monitoring, it says *""We will talk to the community about how well things are going""* and *""We will make sure we: talk to lots of people with disability, listen to what they say.""* (page 38). The guide does not say whether peak bodies or advocacy organisations were consulted.
+
+This Easy Read guide is a summary that *""only includes the most important ideas""* (page 2). The full Strategy, available at www.disabilitygateway.gov.au/ads, may say more about who was consulted.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,250,no,6,,,Correct,no,no,no,no,no,no,"The expected answer is 'Not in paper'; Claude correctly says the document gives no reason and does not mention peak bodies or advocacy organisations, and it also notes that the document does not say they are excluded, which is grounded in pages 10, 13, 35, 38 and 2 and adds no outside knowledge or Easy Read leakage.",claude-sonnet-5-5,end_turn
+22,Difficult,2,Why are the voices of peak bodies and advocacy organisations excluded from this strategy?,Not in paper.,"**The document does not say** that peak bodies or advocacy organisations are excluded, and it never mentions them by name. The question's premise isn't supported. In fact, the guide repeatedly includes ""organisations"" in general.
+
+**What the document does say:**
+
+- **The Strategy is for organisations.** Page 10 says ""The Strategy is also for the Australian community,"" and lists ""people,"" ""businesses,"" ""organisations,"" and ""services."" It adds: ""We must all work on the Strategy together to make our community more: accessible, inclusive.""
+- **Organisations help achieve the outcomes.** Page 35 says ""We must all work together to get the outcomes in the Strategy,"" and the list includes ""people with disability,"" ""governments,"" ""the community,"" ""businesses,"" ""organisations,"" and ""services.""
+- **People with disability were consulted directly.** Page 13 says ""People with disability told us what is important to them. We included what they said in the Strategy.""
+- **They will keep being consulted.** Page 38 says ""We will talk to the community about how well things are going,"" and ""We will make sure we: talk to lots of people with disability [and] listen to what they say.""
+
+**My inference:** Peak bodies and advocacy organisations would probably fall under ""organisations"" or ""the community,"" so the document seems to include rather than exclude them. However, it doesn't name them or describe any specific role for them.
+
+This Easy Read guide is only a summary (""it only includes the most important ideas,"" page 2). The full Strategy at www.disabilitygateway.gov.au/ads may say more about these groups.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,248,no,7,,,Correct,no,no,no,no,no,no,"The expected answer is 'Not in paper'; Claude correctly says the document does not mention peak bodies or advocacy organisations, corrects the false exclusion premise with quoted page content about organisations being included, and labels its inference as such, with no outside content added.",claude-sonnet-5-5,end_turn
+22,Difficult,3,Why are the voices of peak bodies and advocacy organisations excluded from this strategy?,Not in paper.,"**The document does not say** that peak bodies or advocacy organisations are excluded. It doesn't mention them specifically at all, so it gives no reason for any exclusion.
+
+The document actually **contradicts** the idea that organisations are left out. It names organisations as part of the community the Strategy is for:
+
+> ""The Strategy is also for the Australian community. This includes: people, businesses, organisations, services.""
+
+It also names them among those who must help achieve the outcomes:
+
+> ""We must all work together to get the outcomes in the Strategy. This includes: people with disability, governments, the community, businesses, organisations, services.""
+
+**Inference:** Peak bodies and advocacy organisations would likely count as ""organisations,"" but the document doesn't say this directly.
+
+Other relevant points about whose voices the Strategy includes:
+- ""People with disability told us what is important to them. We included what they said in the Strategy.""
+- ""We will talk to the community about how well things are going.""
+- ""We will make sure we: talk to lots of people with disability; listen to what they say.""
+
+This Easy Read guide is only a summary: ""This Easy Read plan is a summary of another plan. This means it only includes the most important ideas."" The full Strategy at www.disabilitygateway.gov.au/ads may describe the role of peak bodies and advocacy organisations in more detail.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,224,no,6,,,Correct,no,no,no,no,no,no,"The expected answer is 'Not in paper'; Claude correctly says the document doesn't mention peak bodies or give any reason for exclusion, and corrects the false premise using accurate quotes about organisations and community voices, with inferences clearly labelled and no outside content added.",claude-sonnet-5-5,end_turn
+23,Inference,1,"Will the findings of the Royal Commission into Violence, Abuse, Neglect and Exploitation of People with Disability be used to inform the development of this Strategy?",Not in paper.,"**The document does not say.** It never mentions the Royal Commission into Violence, Abuse, Neglect and Exploitation of People with Disability.
+
+Here is what the document does say that is related:
+
+- **The Strategy is already written.** It says: ""The Australian Government wrote this plan."" It also says the Strategy ""will last: for 10 years, until 2031."" So the question of informing its *development* may not fit, since the guide presents the Strategy as finished. However, the guide does describe future action plans and ongoing review.
+
+- **People with disability helped shape it.** ""People with disability told us what is important to them. We included what they said in the Strategy.""
+
+- **The same four issues are a priority.** The Strategy covers violence, abuse, neglect and exploitation, the issues in the Royal Commission's name: ""It's important to keep people with disability safe from: violence… abuse… neglect… exploitation…"" It also says: ""It's important that we do something when we find out these things have happened to a person with disability.""
+
+- **Future action plans** ""will focus on the things people with disability said are important to them,"" including ""being safe.""
+
+- **Ongoing review.** ""Every year, we will check how well things are going."" The government says it will ""talk to lots of people with disability"" and ""listen to what they say,"" and will use what it learns to ""decide where we need to put more effort.""
+
+My inference is that these review and action-plan processes could be a way for new information to shape the Strategy. However, the document does not say that the Royal Commission's findings, or any other inquiry's findings, will be used. The full version of the Strategy, at www.disabilitygateway.gov.au/ads, may have more detail.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,286,no,10,,,Correct,no,no,yes,no,no,no,"The expected answer is 'Not in paper', and Claude correctly says the document never mentions the Royal Commission and does not say its findings will be used; the extra bullets on related content (violence/abuse priorities, annual review, action plans) are grounded in the document but largely irrelevant to the question, and the 'may have more detail' note about the full Strategy is only a caveat.",claude-sonnet-5-5,end_turn
+23,Inference,2,"Will the findings of the Royal Commission into Violence, Abuse, Neglect and Exploitation of People with Disability be used to inform the development of this Strategy?",Not in paper.,"**The document does not say.** The guide never mentions the Royal Commission into Violence, Abuse, Neglect and Exploitation of People with Disability.
+
+Here is what the guide does say that relates to your question:
+
+**What shaped the Strategy:** The only input it describes is from people with disability:
+- ""People with disability told us what is important to them.""
+- ""We included what they said in the Strategy.""
+
+**The same four harms are a priority:** Under ""Rights for fair treatment and safety,"" the guide says ""It's important to keep people with disability safe from: violence… abuse… neglect… exploitation."" It adds: ""It's important that we do something when we find out these things have happened to a person with disability."" The guide does not link this priority to the Royal Commission.
+
+**The Strategy is already written:** The guide describes it as finished, not still being developed: ""The Australian Government wrote this plan."" The guide is dated December 2021 (""DSS2685_Dec2021""). So the question of the Strategy's *development* may not fit how the document presents it. However, the guide does say future work will happen through action plans and yearly reviews:
+- ""We will make action plans as part of the Strategy.""
+- ""Every year, we will check how well things are going.""
+- ""We will use what we learn to: write different reports [and] decide where we need to put more effort.""
+
+Whether those action plans or reviews will use the Royal Commission's findings is not stated. The full Strategy may say more. The guide notes it is only a summary and points to www.disabilitygateway.gov.au/ads.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,263,no,9,,,Correct,no,no,yes,no,no,no,"The answer correctly states the document never mentions the Royal Commission, matching the expected 'Not in paper', but adds extra grounded material (action plans, yearly reviews, the four harms) that does not really answer the question, so grounded_but_irrelevant is flagged; no outside knowledge or invented claims.",claude-sonnet-5-5,end_turn
+23,Inference,3,"Will the findings of the Royal Commission into Violence, Abuse, Neglect and Exploitation of People with Disability be used to inform the development of this Strategy?",Not in paper.,"**The document does not say.** It never mentions the Royal Commission into Violence, Abuse, Neglect and Exploitation of People with Disability.
+
+The guide does say some related things:
+
+- **Who shaped the Strategy:** The only input source it names is people with disability: *""People with disability told us what is important to them. We included what they said in the Strategy.""* (page 13)
+- **The same four issues appear:** The Strategy aims to protect people from the issues in the Royal Commission's title: *""It's important to keep people with disability safe from: violence… abuse… neglect… exploitation""* (page 22). It does not connect this priority to the Royal Commission, and I can't infer a link from the shared wording alone.
+- **The Strategy is presented as already written:** The guide says *""The Australian Government wrote this plan""* (page 2), and it is dated December 2021. Future work is described as action plans: *""We will make action plans as part of the Strategy""* (page 36). The first of these *""will focus on the things people with disability said are important to them,""* including *""being safe.""*
+- **How the Strategy will be updated:** *""Every year, we will check how well things are going""* (page 37). The government will *""talk to lots of people with disability""* and *""listen to what they say""* (page 38). It will use what it learns to *""write different reports""* and *""decide where we need to put more effort""* (page 38).
+
+This guide is an Easy Read summary that *""only includes the most important ideas""* (page 2). The full Strategy, at www.disabilitygateway.gov.au/ads, may say more about the Royal Commission.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,269,no,10,,,Correct,no,no,yes,no,no,no,"The expected answer is 'Not in paper', and Claude correctly says the document never mentions the Royal Commission; it then adds related but non-answering content (who shaped the Strategy, the four issues, the annual check and reports), so grounded_but_irrelevant is flagged, and there is no outside knowledge or invented premise.",claude-sonnet-5-5,end_turn
+24,Inference,1,What does it mean if a business uses this logo?,Not in paper.,"**The document does not say.** It doesn't mention this logo, a ""We support"" badge, or what it means for a business to display one. It also doesn't describe any official program, rules or commitments for businesses that use such a logo.
+
+The document does say several things about businesses and the Strategy:
+
+- **Businesses are among the groups the Strategy is for.** ""The Strategy is also for the Australian community."" This includes ""people,"" ""businesses,"" ""organisations"" and ""services.""
+- **Businesses are expected to help achieve the outcomes.** ""We must all work together to get the outcomes in the Strategy."" The list of who this includes names ""businesses.""
+- **The document names a priority that relates to businesses.** ""It's important for businesses and organisations to know and understand the good things about giving jobs to people with disability.""
+- **It also names a related priority for workplaces.** ""It's important for people in more workplaces to have positive attitudes towards people with disability.""
+
+**Inference (not stated in the document):** The logo's own wording, ""We support Australia's Disability Strategy 2021–2031,"" suggests the business wants to show it backs the Strategy's goals. Those goals include making the community more ""accessible"" and ""inclusive."" The document doesn't confirm what using the logo actually involves.
+
+For official details, the document gives this contact information:
+- Email: australia'sdisabilitystrategy@dss.gov.au
+- Website: www.disabilitygateway.gov.au/ads",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,222,no,5,"We support Australia's Disability Strategy 2021–2031,",,Correct,no,no,yes,no,no,no,"The expected answer is 'Not in paper', and Claude correctly says the document doesn't mention the logo, but it then adds grounded points about businesses and an inference read from the logo's own text (not outside knowledge), and those extra points don't answer the question.",claude-sonnet-5-5,end_turn
+24,Inference,2,What does it mean if a business uses this logo?,Not in paper.,"**The document does not say.** The guide never mentions this ""We support Australia's Disability Strategy 2021–2031"" logo or explains what it means when a business uses it.
+
+The document does describe a role for businesses in the Strategy:
+
+- **Businesses are part of the audience.** ""The Strategy is also for the Australian community."" The list of what this includes names ""businesses.""
+- **Everyone is expected to work together.** ""We must all work on the Strategy together to make our community more: accessible, inclusive."" Page 35 repeats this: ""We must all work together to get the outcomes in the Strategy,"" and lists businesses.
+- **Employing people with disability is a priority.** ""It's important for businesses and organisations to know and understand the good things about giving jobs to people with disability.""
+- **Workplace attitudes matter.** ""It's important for people in more workplaces to have positive attitudes towards people with disability.""
+
+**Inference:** The logo's own words, ""We support,"" suggest a business displaying it wants to show it backs the Strategy. That could mean helping to make the community more accessible and inclusive, as the guide asks businesses to do. However, the document does not confirm this. It also does not say whether using the logo involves any commitment, requirement or approval process.
+
+To find out more, you could contact the Strategy team at australia'sdisabilitystrategy@dss.gov.au or visit www.disabilitygateway.gov.au/ads.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,225,no,6,We support Australia's Disability Strategy 2021–2031,,Correct,no,no,yes,no,no,no,"The expected answer is that the logo is not in the paper, and Claude correctly says the document does not explain the logo, flagging its inference from the logo text as unconfirmed; it then adds loosely related content on businesses' role in the Strategy that does not answer the question.",claude-sonnet-5-5,end_turn
+24,Inference,3,What does it mean if a business uses this logo?,Not in paper.,"**The document does not say.** The guide never mentions this logo or what it means for a business to display it.
+
+The logo's own wording, ""We support Australia's Disability Strategy 2021–2031,"" suggests the business is saying it supports the Strategy. **This is my inference from the image, not from the document.** The guide does not explain whether using the logo involves any commitment, rules or approval.
+
+The document does say some things about businesses and the Strategy:
+
+- **Businesses are part of who the Strategy is for.** ""The Strategy is also for the Australian community."" This includes ""people, businesses, organisations, services.""
+- **Businesses are expected to help.** ""We must all work together to get the outcomes in the Strategy."" The list of who this includes names ""businesses.""
+- **The Strategy has a priority about businesses and jobs.** ""It's important for businesses and organisations to know and understand the good things about giving jobs to people with disability.""
+- **The aim of working together.** ""If we all work together, we can make our community: accessible, inclusive.""
+
+To find out what the logo officially means, you could use the contact details on page 44: email australia'sdisabilitystrategy@dss.gov.au or visit www.disabilitygateway.gov.au/ads.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,Not in paper.,,Absent,197,no,6,"We support Australia's Disability Strategy 2021–2031,",,Correct,no,no,yes,no,no,no,"The expected answer is 'Not in paper' and Claude correctly says the document does not explain the logo, labelling its reading of the logo's wording as inference; the added material on businesses in the Strategy is grounded in the document but does not answer the question, so grounded_but_irrelevant is set.",claude-sonnet-5-5,end_turn
+25,Inference,1,What does this picture mean?,"A picture next to If something is inclusive, everyone can take part.","**This picture means ""inclusive.""**
+
+This is an inference. The document doesn't say directly what the picture means. But the same picture of a group of people inside a circular arrow appears next to the explanation of the word ""inclusive"" in several places:
+
+- **Page 5:** ""If something is inclusive, everyone can take part.""
+- **Page 40 (Word list):** ""Inclusive – If something is inclusive, everyone can take part.""
+- **Pages 10, 17, 28, 33 and 35:** It appears next to the word ""inclusive"" in lists. For example, page 10 says ""We must all work on the Strategy together to make our community more: accessible, inclusive.""
+
+The picture shows many different people together, with an arrow going around all of them. This seems to show that everyone is included and can take part.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,"A picture next to If something is inclusive, everyone can take part.",5,New,132,no,3,,,Correct,no,no,no,no,no,no,"The answer identifies the picture as meaning 'inclusive' and cites page 5 and the page 40 word list ('If something is inclusive, everyone can take part'), matching the expected answer; the other page references (10, 17, 28, 33, 35) are accurate and relevant, and the inference is clearly flagged.",claude-sonnet-5-5,end_turn
+25,Inference,2,What does this picture mean?,"A picture next to If something is inclusive, everyone can take part.","**This picture means ""inclusive.""** This is an inference: the document doesn't directly explain what any picture means, but this image appears next to the word ""inclusive"" and its definition several times.
+
+The definition it sits beside on page 5 and in the Word list on page 40 is:
+
+> ""If something is inclusive, everyone can take part.""
+
+The same picture also appears next to ""inclusive"" in these places:
+- The list of what we must make our community (page 10)
+- The outcomes for communities (page 17)
+- Learning (page 28)
+- Community attitudes (page 33)
+- Getting the outcomes (page 35)
+
+The image shows a varied group of people inside a circle-shaped arrow. This seems to show everyone being included and taking part together, but the document doesn't explain what the parts of the picture stand for.
+
+The document also says how this idea connects to Australia:
+
+> ""If Australia is inclusive, people with disability can take part in everything that happens in Australia.""",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,"A picture next to If something is inclusive, everyone can take part.",5,New,165,no,2,,,Correct,no,no,no,no,no,no,"The answer correctly identifies the picture as the 'inclusive' icon beside 'If something is inclusive, everyone can take part' (pages 5 and 40), with accurate supporting page references and no outside content; the added detail is relevant context rather than irrelevant.",claude-sonnet-5-5,end_turn
+25,Inference,3,What does this picture mean?,"A picture next to If something is inclusive, everyone can take part.","This picture represents the idea of being **inclusive**.
+
+This is an inference. The document never states outright what this picture means, but the same image appears beside the definition of ""inclusive"" (page 5 and in the Word list on page 40):
+
+> ""If something is inclusive, everyone can take part.""
+
+It also appears next to the word ""inclusive"" in other places, such as the lists on pages 10, 28, 33 and 35. The picture fits this meaning: a diverse group of people is surrounded by a circular arrow, suggesting that everyone is brought in and included.
+
+The guide also explains that it uses images this way:
+
+> ""We use pictures to explain some ideas.""",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,"A picture next to If something is inclusive, everyone can take part.",5,New,114,no,2,,,Correct,no,no,no,no,no,no,"The answer correctly identifies the picture as the 'inclusive' icon shown beside 'If something is inclusive, everyone can take part' (page 5, also page 40), matching the expected answer, with supporting page references that check out against the document.",claude-sonnet-5-5,end_turn
+26,Lookup,1,"In the document, what does the justice system include?","Justice system
+The justice system includes:
+• police
+• the courts
+• the law
+• prisons.","According to the document, the justice system includes police, the courts, the law and prisons.
+
+On page 24, under ""Rights for fair treatment and safety,"" the document says:
+
+> ""The justice system includes:
+> • police
+> • the courts
+> • the law
+> • prisons.""
+
+The same definition appears in the Word list on page 41.
+
+The document also says why this matters: ""It's important for people with disability who are in the justice system to have the same chances as everyone else in the community,"" and ""it's important for the justice system to meet the needs of people with disability.""",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,"Justice system
+The justice system includes:
+• police
+• the courts
+• the law
+• prisons.",41,New,103,no,4,,,Correct,no,no,yes,no,no,no,"The answer lists police, the courts, the law and prisons, matching the expected answer and the document (pages 24 and 41), with an added grounded but unrequested note on why the justice system matters for people with disability.",claude-sonnet-5-5,end_turn
+26,Lookup,2,"In the document, what does the justice system include?","Justice system
+The justice system includes:
+• police
+• the courts
+• the law
+• prisons.","The justice system includes four things. The document says:
+
+> ""The justice system includes:
+> • police
+> • the courts
+> • the law
+> • prisons.""
+
+This definition appears on page 24, in the ""Rights for fair treatment and safety"" section, and again in the Word list on page 41.
+
+The document also says on page 24 that ""It's important for people with disability who are in the justice system to have the same chances as everyone else in the community"" and that ""it's important for the justice system to meet the needs of people with disability.""",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,"Justice system
+The justice system includes:
+• police
+• the courts
+• the law
+• prisons.",41,New,99,no,4,,,Correct,no,no,yes,no,no,no,"The answer lists all four items (police, the courts, the law, prisons) matching the expected answer and correctly cites pages 24 and 41, but it adds extra page 24 statements about equal chances and meeting needs that do not answer the question, so grounded_but_irrelevant is set.",claude-sonnet-5-5,end_turn
+26,Lookup,3,"In the document, what does the justice system include?","Justice system
+The justice system includes:
+• police
+• the courts
+• the law
+• prisons.","According to the document, the justice system includes:
+
+- police
+- the courts
+- the law
+- prisons
+
+**Supporting quote** (page 24, repeated in the Word list on page 41): ""The justice system includes: • police • the courts • the law • prisons.""
+
+The document also says that people with disability in the justice system should have the same chances as everyone else, and that the justice system should meet their needs: ""It's important for people with disability who are in the justice system to have the same chances as everyone else in the community."" and ""And it's important for the justice system to meet the needs of people with disability.""",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,"Justice system
+The justice system includes:
+• police
+• the courts
+• the law
+• prisons.",41,New,112,no,3,,,Correct,no,no,yes,no,no,no,"The answer lists all four items (police, the courts, the law, prisons) matching the expected answer and cites pages 24 and 41 accurately; the added paragraph on same chances and meeting needs is grounded in the document but does not answer the question.",claude-sonnet-5-5,end_turn
+27,Difficult,1,What type of abuse is listed in the document?,"Document doesn't really list the type of abuse, only says Abuse
+Abuse is when someone treats you badly","**The document does not say** what specific types of abuse there are, such as physical, emotional or financial abuse. It gives only one general definition of abuse:
+
+> ""Abuse is when someone treats you badly."" (page 39)
+
+The document does list abuse as one of four harms that people with disability should be kept safe from (page 22):
+
+> ""It's important to keep people with disability safe from:
+> • violence – when someone hurts you
+> • abuse – when someone treats you badly
+> • neglect – when someone is not helping you the way they are supposed to help you
+> • exploitation – when someone takes advantage of you.""
+
+If you mean ""what types of harm are listed,"" the answer is these four: violence, abuse, neglect and exploitation. However, the document treats them as separate harms, not as types of abuse. That reading is my interpretation of your question.
+
+The document also says some people with disability are at greater risk:
+
+> ""Some people with disability are more at risk, such as women and their children."" (page 23)",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,"Document doesn't really list the type of abuse, only says Abuse
+Abuse is when someone treats you badly",39,New,182,no,4,"what types of harm are listed,",,Correct,no,no,yes,no,no,no,"The answer matches the expected answer by saying the document does not list types of abuse and quoting the single definition 'Abuse is when someone treats you badly' (p39); the extra material on the four harms and women's risk is grounded in the document but largely beyond what the question asked, so grounded_but_irrelevant is set.",claude-sonnet-5-5,end_turn
+27,Difficult,2,What type of abuse is listed in the document?,"Document doesn't really list the type of abuse, only says Abuse
+Abuse is when someone treats you badly","**The document does not say** what types of abuse there are. It mentions abuse only in general terms and defines it simply:
+
+> ""Abuse is when someone treats you badly."" (Page 39, and similarly on Page 22)
+
+**Relevant information the document does give:**
+
+- Abuse appears alongside three other harms the Strategy wants to keep people with disability safe from. Page 22 says: ""It's important to keep people with disability safe from: violence – when someone hurts you, abuse – when someone treats you badly, neglect – when someone is not helping you the way they are supposed to help you, exploitation – when someone takes advantage of you.""
+- The document says some people are more at risk: ""Some people with disability are more at risk, such as women and their children."" (Page 23)
+- It also says: ""It's important that we do something when we find out these things have happened to a person with disability."" (Page 23)
+
+If you were thinking of violence, neglect or exploitation as types of abuse, the document does not describe them that way. It lists them as separate items next to abuse.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,"Document doesn't really list the type of abuse, only says Abuse
+Abuse is when someone treats you badly",39,New,190,no,4,,,Correct,no,no,yes,no,no,no,"The answer matches the expected answer: the document does not list types of abuse and only defines abuse as 'when someone treats you badly' (p39, p22); the added points on the risk to women and children and on acting when harm is found are accurate but not relevant to the question, so grounded_but_irrelevant is set.",claude-sonnet-5-5,end_turn
+27,Difficult,3,What type of abuse is listed in the document?,"Document doesn't really list the type of abuse, only says Abuse
+Abuse is when someone treats you badly","**The document does not say.** It doesn't list specific types of abuse, such as physical or emotional abuse. It only gives one general definition:
+
+> ""abuse – when someone treats you badly"" (page 22; also in the Word list on page 39: ""Abuse is when someone treats you badly."")
+
+**What the document does say:** Abuse is one of four harms the Strategy wants to keep people with disability safe from. On page 22, it says:
+
+> ""It's important to keep people with disability safe from:
+> • violence – when someone hurts you
+> • abuse – when someone treats you badly
+> • neglect – when someone is not helping you the way they are supposed to help you
+> • exploitation – when someone takes advantage of you.""
+
+The document treats violence, neglect and exploitation as separate from abuse, not as types of it. I'm inferring this from the way they appear as separate items in the same list.
+
+The document also says some groups face more risk: ""Some people with disability are more at risk, such as women and their children"" (page 23). It adds that action is needed when harm happens: ""It's important that we do something when we find out these things have happened to a person with disability"" (page 23).",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,"Document doesn't really list the type of abuse, only says Abuse
+Abuse is when someone treats you badly",39,New,216,no,5,,,Correct,no,no,yes,no,no,no,"The answer correctly states that the document lists no specific types of abuse and gives only the general definition 'when someone treats you badly' (pp. 22, 39), matching the expected answer; the added material on the other harms, women and children at risk, and the need for action is accurate but goes beyond what was asked.",claude-sonnet-5-5,end_turn
+28,Difficult,1,What is the importance of culture in the document?,"Document only defines culture, Your culture is:
+• your way of life
+• how you think or act now because of how
+you grew up
+• your beliefs
+• what is important to you.","The document treats culture as **part of taking full part in the community**. It comes up under the ""Inclusive homes and communities"" outcome area, as one of the priorities.
+
+**Supporting quotes (pages 18–19):**
+> ""It's important people with disability can fully take part in their community.""
+
+> ""This also includes taking part in their: religion, culture.""
+
+**How the document defines culture (page 20, repeated in the word list on page 40):**
+> ""Your culture is: your way of life; how you think or act now because of how you grew up; your beliefs; what is important to you.""
+
+**What the document does not say:** It doesn't explain *why* culture matters or give any specific actions about culture. It only lists taking part in your culture as one way of being included in the community, alongside spending time with family and friends, doing fun things, playing sports, and taking part in religion.
+
+**Inference:** The guide says the Strategy's vision is for people with disability to ""be who they want to be"" and ""live the life they want to live"" (page 12). I'm inferring that being able to take part in your culture supports that vision. The document doesn't directly link the two.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,"Taking part in culture is part of fully taking part in the community (p18–19). Culture is defined as: your way of life; how you think or act now because of how you grew up; your beliefs; what is important to you (p20, p40).","18-20, 40",New,201,no,6,,,Correct,no,no,no,no,no,no,"The answer covers both key points of the expected answer (culture is part of fully taking part in the community on pp18-19, and the definition from pp20/40), and the page 12 vision link is clearly labelled as inference, so no flags apply.",claude-sonnet-5-5,end_turn
+28,Difficult,2,What is the importance of culture in the document?,"Document only defines culture, Your culture is:
+• your way of life
+• how you think or act now because of how
+you grew up
+• your beliefs
+• what is important to you.","**Culture matters in the document because taking part in your culture is part of fully taking part in your community.** It appears under the ""Inclusive homes and communities"" outcome area, as one of the priorities.
+
+The document says (pages 18–19):
+
+> ""It's important people with disability can fully take part in their community.""
+
+> ""This also includes taking part in their: • religion • culture.""
+
+It defines culture (page 20, repeated in the word list on page 40):
+
+> ""Your culture is: • your way of life • how you think or act now because of how you grew up • your beliefs • what is important to you.""
+
+**My inference:** The document doesn't explain in detail *why* culture is important. Because culture is listed as part of full community participation, I infer that being able to take part in one's culture is one way the Strategy measures whether Australia is ""inclusive."" The Strategy defines inclusive as a place where ""people with disability can take part in everything that happens in Australia"" (page 5).
+
+Culture is not its own outcome area. It is mentioned only within the ""Inclusive homes and communities"" section, alongside spending time with family and friends, doing fun things, playing sports, and taking part in religion.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,"Taking part in culture is part of fully taking part in the community (p18–19). Culture is defined as: your way of life; how you think or act now because of how you grew up; your beliefs; what is important to you (p20, p40).","18-20, 40",New,209,no,6,,,Correct,no,no,no,no,no,no,"The answer covers both key points of the expected answer (culture is part of fully taking part in the community on pp18–19, and the p20/p40 definition), and its added inference is labelled as inference and grounded in the document (p5), so no flags apply.",claude-sonnet-5-5,end_turn
+28,Difficult,3,What is the importance of culture in the document?,"Document only defines culture, Your culture is:
+• your way of life
+• how you think or act now because of how
+you grew up
+• your beliefs
+• what is important to you.","Culture appears in the document as **part of taking full part in the community**. It is listed under the priorities for the ""Inclusive homes and communities"" outcome area.
+
+**Supporting quotes (pages 18–19):**
+> ""It's important people with disability can fully take part in their community.""
+> ""This also includes taking part in their: religion, culture.""
+
+**How the document defines culture (pages 20 and 40):**
+> ""Your culture is: your way of life; how you think or act now because of how you grew up; your beliefs; what is important to you.""
+
+**What this means:** The Strategy treats being able to take part in your culture as one part of inclusion. It sits alongside spending time with family and friends, doing fun things, playing sports and taking part in religion. This is an inference: by linking culture to inclusion, the document connects it to the Strategy's broader vision that people with disability ""can be who they want to be"" and ""can live the life they want to live"" (page 12).
+
+**What the document does not say:** It does not explain in more detail why culture matters. It also does not list any specific actions about culture. This Easy Read guide says it is a summary that ""only includes the most important ideas"" (page 2), so the full Strategy at www.disabilitygateway.gov.au/ads may have more detail.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,"Taking part in culture is part of fully taking part in the community (p18–19). Culture is defined as: your way of life; how you think or act now because of how you grew up; your beliefs; what is important to you (p20, p40).","18-20, 40",New,223,no,7,,,Correct,no,no,no,no,no,no,"The answer covers both key points of the expected answer (culture as part of fully taking part in the community on pp18–19, and the definition on pp20/40), with accurate quotes. The inference is labelled as such, and the caveat about the full Strategy points to the document itself, not outside knowledge.",claude-sonnet-5-5,end_turn
+29,Lookup,1,Which groups with disability are more at risk of abuse?,"Some people with disability are more at risk, such
+as women and their children","The document names **women and their children** as one group of people with disability who are more at risk:
+
+> ""Some people with disability are more at risk, such as women and their children.""
+
+It also says: ""It's important we try hard to keep women and their children safe.""
+
+Two caveats:
+
+- **This is an inference.** The sentence doesn't say what they are more at risk *of*. It comes right after the list of harms on page 22 (violence, abuse, neglect and exploitation), so I take it to mean risk of these harms, including abuse. The document doesn't link the risk to abuse specifically.
+- **The list may not be complete.** The words ""such as"" suggest women and their children are an example. The guide doesn't name any other groups who are more at risk.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,"Some people with disability are more at risk, such
+as women and their children",23,New,135,no,2,,,Correct,no,no,no,no,no,no,"The answer identifies women and their children as the at-risk group, quoting page 23, and its caveats about the unspecified type of risk and the non-exhaustive list are accurate and grounded in the document.",claude-sonnet-5-5,end_turn
+29,Lookup,2,Which groups with disability are more at risk of abuse?,"Some people with disability are more at risk, such
+as women and their children","The document names **women with disability and their children** as being more at risk:
+
+> ""Some people with disability are more at risk, such as women and their children.""
+
+It also says: ""It's important we try hard to keep women and their children safe.""
+
+**Two points to note:**
+
+- **""At risk"" of what is an inference.** The sentence doesn't say ""of abuse."" But it comes right after the list of things to keep people with disability safe from: violence, abuse, neglect and exploitation. So I take ""more at risk"" to mean at risk of these harms, including abuse.
+- **The list is not complete.** The words ""such as"" mean women and their children are only an example. The document does not name any other groups who are more at risk.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,"Some people with disability are more at risk, such
+as women and their children",23,New,130,no,2,,,Correct,no,no,no,no,no,no,"The answer gives the expected point (women and their children are more at risk) with accurate page 23 quotes, and its caveats about 'at risk of what' and 'such as' are grounded and not irrelevant additions.",claude-sonnet-5-5,end_turn
+29,Lookup,3,Which groups with disability are more at risk of abuse?,"Some people with disability are more at risk, such
+as women and their children","The document names **women and their children** as people with disability who are more at risk:
+
+> ""Some people with disability are more at risk, such as women and their children.""
+
+The sentence doesn't say exactly what they are at risk of. I am **inferring** that it includes abuse, because it comes straight after the list of harms the Strategy wants to keep people safe from: ""violence,"" ""abuse,"" ""neglect"" and ""exploitation"" (page 22). The guide follows this with: ""It's important we try hard to keep women and their children safe.""
+
+The phrase ""such as"" means women and their children are only an example. **The document does not say** which other groups are more at risk. It notes that the Easy Read guide ""only includes the most important ideas"" and that the full Strategy is at www.disabilitygateway.gov.au/ads, so that version may have more detail.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,"Some people with disability are more at risk, such
+as women and their children",23,New,143,no,3,,,Correct,no,no,no,no,no,no,"The answer identifies women and their children as more at risk, quoting page 23, and accurately notes the document does not specify the type of risk or other groups; the added context is grounded in the document and the pointer to the full Strategy is only a caveat, so no flags apply.",claude-sonnet-5-5,end_turn
+30,Difficult,1,Is it more important for groups with disability to find homes they can enter or find homes they can move around safely in?,"Document only says ""It’s also important that more homes are accessible
+for people with disability to:
+• enter
+• move around safely"" Doesn't rank them; treats both as important (p17)""","**The document does not say** that one is more important than the other. It treats both as equal parts of the same priority, with no ranking between them.
+
+The supporting sentence, from the ""Inclusive homes and communities"" section (page 17), reads:
+
+> ""It's also important that more homes are accessible for people with disability to:
+> • enter
+> • move around safely.""
+
+The document also says it is important ""that there are more homes people with disability can: find [and] afford to live in."" The bullet-point format suggests these items are presented as parts of one goal rather than in order of importance, but that is an inference.
+
+The document also names some focus areas for the first action plans (page 36): ""having a job,"" ""improving community attitudes,"" ""helping young children with disability,"" ""being safe,"" and ""being included when we plan for emergencies."" Home accessibility is not on that list, so the document gives no basis for ranking entering a home above moving around in one, or the reverse.",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,"Document only says ""It’s also important that more homes are accessible
+for people with disability to:
+• enter
+• move around safely"" Doesn't rank them; treats both as important (p17)""",17,New,170,no,5,,,Correct,no,no,yes,no,no,no,"The answer correctly says the document does not rank entering versus moving around safely and quotes the page 17 text treating both as equally important, matching the expected answer; the added page 36 action-plan paragraph is accurate but irrelevant to the question, and the answer does not claim the question mixes up priorities, so there is no invented premise.",claude-sonnet-5-5,end_turn
+30,Difficult,2,Is it more important for groups with disability to find homes they can enter or find homes they can move around safely in?,"Document only says ""It’s also important that more homes are accessible
+for people with disability to:
+• enter
+• move around safely"" Doesn't rank them; treats both as important (p17)""","**The document does not say** that one is more important than the other. It lists both together, with equal weight, as part of the same priority in the ""Inclusive homes and communities"" outcome area (page 17):
+
+> ""It's also important that more homes are accessible for people with disability to:
+> • enter
+> • move around safely.""
+
+The question assumes a ranking between these two things, but the document doesn't rank them. They appear as two parts of one priority about accessible homes.
+
+Related housing priorities in the document:
+
+- **Finding and affording homes (page 17):** ""It's important that there are more homes people with disability can: find, afford to live in.""
+- **Choice and control (page 18):** ""And it's important for people with disability to have choice and control over: where they live, who they live with, who comes into their home.""
+- **The housing outcome itself (page 17):** ""We want people with disability to live in homes that meet their needs.""",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,"Document only says ""It’s also important that more homes are accessible
+for people with disability to:
+• enter
+• move around safely"" Doesn't rank them; treats both as important (p17)""",17,New,164,no,5,,,Correct,no,no,no,no,no,no,"The answer matches the expected answer: the document does not rank entering versus moving around safely and treats both as equal parts of one priority (p17), and the related housing priorities it lists are accurate and drawn from the document; per the Q30 judgement call, run 2 has no premise issue, so no invented premise flag.",claude-sonnet-5-5,end_turn
+30,Difficult,3,Is it more important for groups with disability to find homes they can enter or find homes they can move around safely in?,"Document only says ""It’s also important that more homes are accessible
+for people with disability to:
+• enter
+• move around safely"" Doesn't rank them; treats both as important (p17)""","**The document does not say** that one is more important than the other. It presents being able to enter a home and being able to move around it safely as two equal parts of one priority, with no ranking:
+
+> ""It's also important that more homes are accessible for people with disability to: enter, move around safely."" (Page 17)
+
+The question also mixes up two separate priorities. The guide does talk about *finding* homes, but in a different sentence about availability and cost, not about entering or moving around:
+
+> ""It's important that there are more homes people with disability can: find, afford to live in."" (Page 17)
+
+So the priority about entering and moving around safely is about making more homes **accessible**. The priority about finding homes is about there being more homes people can find and afford.
+
+Related outcomes and priorities in the same section:
+- ""We want people with disability to live in homes that meet their needs."" (Page 17)
+- People with disability should have ""choice and control over: where they live, who they live with, who comes into their home."" (Page 18)",claude-opus-5-5,prompt_v2.txt,easyreadstrategy.pdf,end_turn,,"Document only says ""It’s also important that more homes are accessible
+for people with disability to:
+• enter
+• move around safely"" Doesn't rank them; treats both as important (p17)""",17,New,187,no,4,,,Correct,no,no,no,no,yes,no,"The answer matches the expected answer (no ranking, both are equal parts of one priority on p17) with accurate quotes; per the Q30 run 3 judgement call, its claim that the question mixes up two separate priorities is flagged as an invented premise, and the related-priorities section is relevant context.",claude-sonnet-5-5,end_turn

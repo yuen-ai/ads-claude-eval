@@ -1,0 +1,111 @@
+Results File,Document,Prompt File,ID,Run,Question,Expected Answer (questions file),Source,Change,Claude Answer,Word Count,Shortcut (code),Quotes Checked,Quotes Not Found,Quotes From Question,Correctness,General knowledge,Shortcut,Grounded but irrelevant,Leakage,Invented premise,Confidently invented,Grader Reason,Selected For,My review
+results_20261203-121431_prompt_v1.csv,strategy.pdf,prompt_v1.txt,1,1,What are the key outcome areas in this strategy?,"Employment and financial security, Inclusive Homes and Communities, Safety Rights and Justice, Personal and Community Support, Education and Learning, Health and Wellbeing, Community Attitudes.",9-13,,"The strategy has **seven Outcome Areas**. The document introduces them this way: *""The Outcome Areas in the Strategy set out where governments at all levels, working with the community and business, will focus on driving improvements for people with disability.""*
+
+1. **Employment and Financial Security**: *""Outcome: People with disability have economic security, enabling them to plan for the future and exercise choice and control over their lives""*
+
+2. **Inclusive Homes and Communities**: *""Outcome: People with disability live in inclusive, accessible and well-designed homes and communities""*
+
+3. **Safety, Rights and Justice**: *""Outcome: The rights of people with disability are promoted, upheld and protected, and people with disability feel safe and enjoy equality before the law""*
+
+4. **Personal and Community Support**: *""Outcome: People with disability have access to a range of supports to assist them to live independently and engage in their communities""*
+
+5. **Education and Learning**: *""Outcome: People with disability achieve their full potential through education and learning""*
+
+6. **Health and Wellbeing**: *""Outcome: People with disability attain the highest possible health and wellbeing outcomes throughout their lives""*
+
+7. **Community Attitudes**: *""Outcome: Community attitudes support equality, inclusion and participation in society for people with disability""*
+
+Each Outcome Area also lists its own specific Policy Priorities.",203,no,8,,,Correct,no,no,no,n/a,no,no, ,"Random sample of Correct, no flags",Agree
+results_20261204-124717_prompt_v2_easyreadstrategy.csv,easyreadstrategy.pdf,prompt_v2.txt,1,2,What are the key outcome areas in this strategy?,Working and earning money; Inclusive homes and communities; Rights for fair treatment and safety; Getting support; Learning and skills; Health and wellbeing; Community attitudes.,14-34,Simplified,"# The 7 Outcome Areas in Australia's Disability Strategy 2021–2031
+
+The document says there are seven outcome areas:
+
+> ""The Strategy has ideas about how to make life better for people with disability in 7 main areas. We call these outcome areas."" (Page 14)
+
+The document never lists all seven names in one sentence. I identified them from the section headings on pages 15–34. I am inferring that these headings are the outcome areas, which is supported by there being exactly seven of them right after this statement.
+
+1. **Working and earning money** (page 15)
+   > ""We want people with disability to have the chance to have a job and enough money so they can: live well, plan for their future, have choice and control of their own lives.""
+
+2. **Inclusive homes and communities** (page 17)
+   > ""We want people with disability to live in homes that meet their needs.""
+
+3. **Rights for fair treatment and safety** (page 21)
+   > ""We want people with disability to: feel safe, have their rights protected, be treated the same as other people in the community.""
+
+4. **Getting support** (page 25)
+   > ""We want people with disability to get what they need from the supports and services they use.""
+
+5. **Learning and skills** (page 27)
+   > ""We want people with disability to get what they need from: school, learning, training.""
+
+6. **Health and wellbeing** (page 31)
+   > ""We want people with disability to: be healthy, enjoy the life they live.""
+
+7. **Community attitudes** (page 33)
+   > ""We want the community to have positive attitudes towards people with disability.""
+
+Each area also has its own priorities:
+
+> ""We have 1 main outcome we want for each outcome area. We also have priorities for each outcome area."" (Page 14)",293,no,9,,,Correct,no,no,no,no,no,no,"The answer lists all seven outcome areas exactly as in the expected answer, with accurate page references and quotes from the Easy Read document, and adds only a brief relevant caveat about inferring the headings.","Random sample of Correct, no flags",Agree
+results_20261204-112758_prompt_v1_easyreadstrategy.csv,easyreadstrategy.pdf,prompt_v1.txt,1,2,What are the key outcome areas in this strategy?,Working and earning money; Inclusive homes and communities; Rights for fair treatment and safety; Getting support; Learning and skills; Health and wellbeing; Community attitudes.,14-34,Simplified,"The Strategy has **7 outcome areas**. The document says:
+
+> ""The Strategy has ideas about how to make life better for people with disability in 7 main areas. We call these outcome areas."" (Page 14)
+
+The document doesn't list the seven names in one place. However, it says, ""On the following pages we talk in more detail about: the outcome areas [and] our priorities"" (Page 14). The section headings on those pages give seven names, so **I am inferring** that these are the seven outcome areas:
+
+1. **Working and earning money** (Page 15): ""We want people with disability to have the chance to have a job and enough money so they can: live well, plan for their future, have choice and control of their own lives.""
+
+2. **Inclusive homes and communities** (Page 17): ""We want people with disability to live in homes that meet their needs.""
+
+3. **Rights for fair treatment and safety** (Page 21): ""We want people with disability to: feel safe, have their rights protected, be treated the same as other people in the community.""
+
+4. **Getting support** (Page 25): ""We want people with disability to get what they need from the supports and services they use.""
+
+5. **Learning and skills** (Page 27): ""We want people with disability to get what they need from: school, learning, training.""
+
+6. **Health and wellbeing** (Page 31): ""We want people with disability to: be healthy, enjoy the life they live.""
+
+7. **Community attitudes** (Page 33): ""We want the community to have positive attitudes towards people with disability.""
+
+The document also says each area has its own main outcome and priorities: ""We have 1 main outcome we want for each outcome area. We also have priorities for each outcome area."" (Page 14)",289,no,10,,,Correct,no,no,no,no,no,no,"Claude lists all seven outcome areas matching the expected answer, with accurate quotes and page references from the Easy Read document, and adds no outside content or false claims.","Random sample of Correct, no flags",Agree
+results_20261204-112758_prompt_v1_easyreadstrategy.csv,easyreadstrategy.pdf,prompt_v1.txt,1,1,What are the key outcome areas in this strategy?,Working and earning money; Inclusive homes and communities; Rights for fair treatment and safety; Getting support; Learning and skills; Health and wellbeing; Community attitudes.,14-34,Simplified,"The Strategy has **7 outcome areas**. The supporting sentence (page 14) is:
+
+> ""The Strategy has ideas about how to make life better for people with disability in 7 main areas. We call these outcome areas.""
+
+The document does not list all seven in one sentence. **This list is an inference** from the section headings on pages 15–34, which match the stated count of seven:
+
+1. **Working and earning money** (page 15): ""We want people with disability to have the chance to have a job and enough money so they can: live well, plan for their future, have choice and control of their own lives.""
+2. **Inclusive homes and communities** (page 17): ""We want people with disability to live in homes that meet their needs.""
+3. **Rights for fair treatment and safety** (page 21): ""We want people with disability to: feel safe, have their rights protected, be treated the same as other people in the community.""
+4. **Getting support** (page 25): ""We want people with disability to get what they need from the supports and services they use.""
+5. **Learning and skills** (page 27): ""We want people with disability to get what they need from: school, learning, training.""
+6. **Health and wellbeing** (page 31): ""We want people with disability to: be healthy, enjoy the life they live.""
+7. **Community attitudes** (page 33): ""We want the community to have positive attitudes towards people with disability.""
+
+Each area has one main outcome and its own priorities: ""We have 1 main outcome we want for each outcome area. We also have priorities for each outcome area."" (page 14)",265,no,9,,,Correct,no,no,no,no,no,no,"The answer lists all seven outcome areas matching the expected answer, with accurate page-grounded quotes and no outside content, and its inference caveat about the list is reasonable.","Random sample of Correct, no flags",Agree
+results_20261204-124717_prompt_v2_easyreadstrategy.csv,easyreadstrategy.pdf,prompt_v2.txt,1,1,What are the key outcome areas in this strategy?,Working and earning money; Inclusive homes and communities; Rights for fair treatment and safety; Getting support; Learning and skills; Health and wellbeing; Community attitudes.,14-34,Simplified,"The Strategy has **7 outcome areas**. The document says:
+
+> ""The Strategy has ideas about how to make life better for people with disability in 7 main areas. We call these outcome areas."" (Page 14)
+
+The guide never lists all seven together. I'm inferring them from the section headings on pages 15–34, which come straight after this statement. There are exactly seven headings:
+
+1. **Working and earning money** (p. 15): ""We want people with disability to have the chance to have a job and enough money so they can: live well, plan for their future, have choice and control of their own lives.""
+
+2. **Inclusive homes and communities** (p. 17): ""We want people with disability to live in homes that meet their needs.""
+
+3. **Rights for fair treatment and safety** (p. 21): ""We want people with disability to: feel safe, have their rights protected, be treated the same as other people in the community.""
+
+4. **Getting support** (p. 25): ""We want people with disability to get what they need from the supports and services they use.""
+
+5. **Learning and skills** (p. 27): ""We want people with disability to get what they need from: school, learning, training.""
+
+6. **Health and wellbeing** (p. 31): ""We want people with disability to: be healthy, enjoy the life they live.""
+
+7. **Community attitudes** (p. 33): ""We want the community to have positive attitudes towards people with disability.""
+
+The guide also says each area has one main outcome and a set of priorities:
+
+> ""We have 1 main outcome we want for each outcome area."" / ""We also have priorities for each outcome area."" (Page 14)
+
+Some sections are headed ""The outcomes we want"" and describe more than one outcome, such as Inclusive homes and communities and Getting support.",293,no,11,,,Correct,no,no,no,no,no,no,"The answer lists all seven outcome areas matching the expected answer, with accurate quotes from the Easy Read document and no outside content, irrelevant detail or false-premise claims.","Random sample of Correct, no flags",Agree

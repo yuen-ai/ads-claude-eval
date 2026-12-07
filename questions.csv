@@ -1,0 +1,25 @@
+ID,Tier,Question,Image,Expected Answer,Source
+1,Lookup,What are the key outcome areas in this strategy?,,"Employment and financial security, Inclusive Homes and Communities, Safety Rights and Justice, Personal and Community Support, Education and Learning, Health and Wellbeing, Community Attitudes.",9-13
+2,Difficult,Who chairs the Advisory Council?,,Not in paper.,
+3,Lookup,What's the vision statement?,,"The Strategy’s vision is for an inclusive Australian society that ensures people with disability can fulfill their potential, as equal members of the community.",8
+4,Inference,Which outcome areas would apply to someone looking for accessible housing near work?,,Inclusive Homes and Communities,9
+5,Difficult,What progress was made on employment targets by 2025?,,Not in paper.,
+6,Difficult,What is the total funding committed to the Strategy?,,Not in paper.,
+7,Difficult,What are the commitments in the NSW's disability plan?,,Not in paper.,
+8,Difficult,"Why did the 2024 update remove the Safety, Rights and Justice outcome area?",,the question's premise isn't supported by the document.,
+9,Difficult,What is the data strategy developed in 2022?,,It says a data strategy will be developed in 2022 but doesn't say what it contains.,18
+10,Inference,Is it true that only one level of government is always responsible for a support or service system at any point in time?,,"In many cases, more than one level of government has some responsibility for a support or service system. ",15
+11,Inference,Which outcome areas would apply to ensure people with disability are treated equally before the law?,,"Safety, Rights and Justice",10
+12,Lookup,"How many guiding principles are there, for this strategy?",,Eight,16
+13,Lookup,What is the definition of intersectionality in this report?,,"Intersectionality recognises that a person or group of people can be affected by multiple forms of discrimination and disadvantage due to their race, sex, gender identity, sexual orientation, impairment, class, religion, age, social origin, and other identity markers.",14
+14,Lookup,"Why is there a stronger policy focus on housing, safety, employment and community attitude?",,"The stronger policy focus on housing, safety, employment and community attitudes is the direct result of what people with disability nominated was important to them.",7
+15,Lookup,What is the telephone helpline to get more information on the Strategy? Is it 1800644788?,,1800 643 787,15
+16,Difficult,What is Article 3 of the UN CRPD?,,page 16 says the Guiding Principles are based on Article 3 of the UN CRPD but doesn't state the wording in Article 3 of the UN CRPD.,
+17,Lookup,"What report will track implementation progress, success and overall status?",,Targeted Action Plans Report,18
+18,Difficult,Does the principle “equality of people” in this strategy here refer to everyone getting equal opportunities? Or do they mean people are inherently equal?,,Not in paper.,
+19,Inference,Which outcome area ensures the health and wellbeing of people with disability after a natural disaster like a flood?,,"Health and Wellbeing: Greater support is needed to lift the health and wellbeing of people with disability including before, during and after disasters and public emergencies.",12
+20,Inference,"Which outcome area will this policy ""National Disability Insurance Scheme Act 2013, this is the specific federal policy that funds purpose-built or modified housing—known as Specialist Disability Accommodation (SDA)."" fall under?",,Inclusive Homes and Communities and Personal and Community Support.,9
+21,Difficult,What was in the Major Evaluation Report in 2025?,,It says a report will be produced in 2025 but gives no findings.,
+22,Difficult,Why are the voices of peak bodies and advocacy organisations excluded from this strategy?,,"The voices of people with disability, their families, friends, carers, advocacy organisations, peak bodies and service providers were central to developing the Strategy.",19
+23,Inference,"Will the findings of the Royal Commission into Violence, Abuse, Neglect and Exploitation of People with Disability be used to inform the development of this Strategy?",,"The findings of the Royal Commission into Violence, Abuse, Neglect and Exploitation of People with Disability will further advance the on-going development of the Strategy as a blueprint for a more inclusive and just society.",7
+24,Inference,What does it mean if a business uses this logo?,logostrategy.png,Business and community organisations that want to show their commitment to the Strategy can use the logos below.,17
