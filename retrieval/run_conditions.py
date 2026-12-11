@@ -1,0 +1,158 @@
+"""Answer the questions under one condition, logging usage and latency for every call.
+
+Conditions (prompt, model, effort and max_tokens come from run_eval.py, so they can't drift):
+    nocache    full PDF, no cache_control
+    cached     full PDF with cache_control on the document block (exactly as run_eval.py)
+    retrieval  a PDF of the top 3 BM25-ranked pages, in document order (no caching: the pages differ per question)
+
+Usage (from the repo root):
+    ./.venv/bin/python retrieval/run_conditions.py --condition retrieval
+    ./.venv/bin/python retrieval/run_conditions.py --condition cached --document easyreadstrategy.pdf
+    ./.venv/bin/python retrieval/run_conditions.py --condition nocache --ids 1,4,2,8,9 --runs 1
+
+Writes retrieval/results/results_<timestamp>_<condition>_<document>.csv.
+"""
+
+import argparse
+import csv
+import time
+from datetime import datetime
+
+import anthropic
+from dotenv import load_dotenv
+
+from common import DOCUMENTS, RESULTS_DIR, ROOT, TOP_K, gold_pages, load_subtypes
+from retrieve import PageRetriever, subset_pdf_b64
+from run_eval import EFFORT, MAX_TOKENS, MODEL, OUTPUT_COLUMNS, b64, image_block, load_questions, resolve_file
+
+CONDITIONS = ["nocache", "cached", "retrieval"]
+EXTRA_COLUMNS = [
+    "Condition", "Input Tokens", "Cache Write Tokens", "Cache Read Tokens", "Output Tokens",
+    "Latency (s)", "Request ID", "Pages Sent", "Retrieved Pages", "BM25 Scores",
+    "Gold Pages", "Gold Hit", "Gold Coverage",
+]
+
+
+def ask(client, system_prompt: str, pdf_data: str, cache: bool, question: str, image: str):
+    document = {"type": "document", "source": {"type": "base64", "media_type": "application/pdf", "data": pdf_data}}
+    if cache:
+        document["cache_control"] = {"type": "ephemeral"}
+    content = [document]
+    if image:
+        content.append(image_block(image))
+    content.append({"type": "text", "text": question})
+
+    start = time.perf_counter()
+    response = client.messages.create(
+        model=MODEL,
+        max_tokens=MAX_TOKENS,
+        system=system_prompt,
+        output_config={"effort": EFFORT},
+        messages=[{"role": "user", "content": content}],
+    )
+    latency = time.perf_counter() - start
+    return response, latency
+
+
+def gold_columns(gold: list[int], retrieved: list[int] | None) -> dict:
+    if retrieved is None:  # full document: every page was sent
+        return {"Gold Pages": ";".join(map(str, gold)), "Gold Hit": "all pages", "Gold Coverage": ""}
+    if not gold:
+        return {"Gold Pages": "", "Gold Hit": "n/a", "Gold Coverage": ""}
+    found = set(gold) & set(retrieved)
+    return {
+        "Gold Pages": ";".join(map(str, gold)),
+        "Gold Hit": "yes" if found else "no",
+        "Gold Coverage": f"{len(found)}/{len(gold)}",
+    }
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Run one condition of the retrieval comparison")
+    parser.add_argument("--condition", required=True, choices=CONDITIONS)
+    parser.add_argument("--document", default="strategy.pdf", choices=list(DOCUMENTS))
+    parser.add_argument("--prompt", default="prompt_v2.txt")
+    parser.add_argument("--ids", help="Comma-separated question IDs (default: all)")
+    parser.add_argument("--runs", type=int, default=3)
+    args = parser.parse_args()
+
+    load_dotenv(ROOT / ".env")
+    prompt_path = resolve_file(args.prompt, "Prompt file")
+    questions_path = resolve_file(DOCUMENTS[args.document], "Questions file")
+    pdf_path = resolve_file(args.document, "Document")
+    system_prompt = prompt_path.read_text(encoding="utf-8").strip()
+
+    questions = load_questions(questions_path, None)
+    if args.ids:
+        wanted = [i.strip() for i in args.ids.split(",")]
+        by_id = {q["ID"].strip(): q for q in questions}
+        missing = [i for i in wanted if i not in by_id]
+        if missing:
+            parser.error(f"question IDs not in {questions_path.name}: {missing}")
+        questions = [by_id[i] for i in wanted]
+
+    subtypes = load_subtypes()
+    full_pdf = b64(pdf_path) if args.condition != "retrieval" else None
+    retriever = PageRetriever(args.document) if args.condition == "retrieval" else None
+
+    RESULTS_DIR.mkdir(exist_ok=True)
+    timestamp = datetime.now().strftime("%Y%m%d-%H%M%S")
+    out_path = RESULTS_DIR / f"results_{timestamp}_{args.condition}_{pdf_path.stem}.csv"
+
+    client = anthropic.Anthropic()
+    total = len(questions) * args.runs
+    print(f"Condition: {args.condition} | Model: {MODEL} | Prompt: {prompt_path.name} | "
+          f"PDF: {pdf_path.name} | {total} requests")
+
+    with open(out_path, "w", encoding="utf-8-sig", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=OUTPUT_COLUMNS + EXTRA_COLUMNS)
+        writer.writeheader()
+        done = 0
+        for q in questions:
+            gold = gold_pages(args.document, q, subtypes)
+            if retriever:
+                hit = retriever.retrieve(q["Question"], TOP_K)
+                pdf_data, retrieved = subset_pdf_b64(args.document, hit.pages), hit.pages
+                pages_sent = ";".join(map(str, sorted(hit.pages)))
+                scores = ";".join(f"{s:.2f}" for s in hit.scores)
+            else:
+                pdf_data, retrieved, pages_sent, scores = full_pdf, None, "all", ""
+            for run in range(1, args.runs + 1):
+                done += 1
+                print(f"[{done}/{total}] Q{q['ID']} run {run} ... ", end="", flush=True)
+                row = {
+                    "ID": q["ID"], "Tier": q["Tier"], "Run": run, "Question": q["Question"],
+                    "Expected Answer": q["Expected Answer"], "Model": MODEL,
+                    "Prompt File": prompt_path.name, "Document": pdf_path.name, "Score": "",
+                    "Condition": args.condition, "Pages Sent": pages_sent,
+                    "Retrieved Pages": ";".join(map(str, retrieved)) if retrieved else "",
+                    "BM25 Scores": scores, **gold_columns(gold, retrieved),
+                }
+                try:
+                    response, latency = ask(client, system_prompt, pdf_data, args.condition == "cached",
+                                            q["Question"], q["Image"].strip())
+                    u = response.usage
+                    row.update({
+                        "Claude Answer": "\n".join(b.text for b in response.content if b.type == "text").strip(),
+                        "Stop Reason": response.stop_reason,
+                        "Input Tokens": u.input_tokens or 0,
+                        "Cache Write Tokens": u.cache_creation_input_tokens or 0,
+                        "Cache Read Tokens": u.cache_read_input_tokens or 0,
+                        "Output Tokens": u.output_tokens or 0,
+                        "Latency (s)": f"{latency:.2f}",
+                        "Request ID": response._request_id,
+                    })
+                    print(f"{response.stop_reason} | in {u.input_tokens} cw {u.cache_creation_input_tokens} "
+                          f"cr {u.cache_read_input_tokens} out {u.output_tokens} | {latency:.1f}s")
+                except (anthropic.APIError, OSError, ValueError) as e:
+                    # The SDK already retries rate limits and server errors; record and move on.
+                    row.update({"Claude Answer": f"ERROR: {e}", "Stop Reason": "error"})
+                    print(f"failed: {e}")
+                writer.writerow(row)
+                f.flush()  # keep partial results if the run is interrupted
+
+    print(f"Saved {out_path}")
+
+
+if __name__ == "__main__":
+    main()

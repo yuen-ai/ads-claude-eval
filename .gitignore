@@ -12,3 +12,6 @@ __pycache__/
 # Virtual environment
 .venv/
 *.pdf
+
+# Full extracted page text of the source PDFs (regenerate with retrieval/pages.py)
+retrieval/index/*_pages.jsonl
