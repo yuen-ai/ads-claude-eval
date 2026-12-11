@@ -20,6 +20,7 @@ the pages themselves, so Claude sees the pictures. The grader always grades agai
 - `run_conditions.py`: answers the questions for one arm and logs input, cache-write, cache-read and output tokens, latency, request ID, retrieved pages and gold-page hits.
 - `score_conditions.py`: grades with `score_eval.py` and writes to `retrieval/scored/`.
 - `compare.py`: writes `comparison.csv` and `comparison.md`.
+- `recall.py`: writes `recall.md`: recall@3 per document (any and all gold pages retrieved), questions with more than 3 gold pages, and the best gold page's rank for each answer not scored Correct. No API calls.
 - `question_subtypes.csv`: answer type (Answerable / Absent / Near-miss / False premise) per question, and gold-page overrides where Source is blank or incomplete.
 
 ## Run (from the repo root)
@@ -32,5 +33,6 @@ for doc in strategy.pdf easyreadstrategy.pdf; do
 done
 ./.venv/bin/python retrieval/score_conditions.py --all
 ./.venv/bin/python retrieval/compare.py
+./.venv/bin/python retrieval/recall.py
 ```
 To try a few questions first: `--ids 1,4,2,8,9 --runs 1`, then `compare.py --files ... --out comparison_test`.
