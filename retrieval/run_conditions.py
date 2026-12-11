@@ -4,6 +4,7 @@ Conditions (prompt, model, effort and max_tokens come from run_eval.py, so they 
     nocache    full PDF, no cache_control
     cached     full PDF with cache_control on the document block (exactly as run_eval.py)
     retrieval  a PDF of the top 3 BM25-ranked pages, in document order (no caching: the pages differ per question)
+    described  the same, ranked by the described-pages index (describe.DescribedPageRetriever, Pictures line kept)
 
 Usage (from the repo root):
     ./.venv/bin/python retrieval/run_conditions.py --condition retrieval
@@ -22,10 +23,11 @@ import anthropic
 from dotenv import load_dotenv
 
 from common import DOCUMENTS, RESULTS_DIR, ROOT, TOP_K, gold_pages, load_subtypes
+from describe import DescribedPageRetriever
 from retrieve import PageRetriever, subset_pdf_b64
 from run_eval import EFFORT, MAX_TOKENS, MODEL, OUTPUT_COLUMNS, b64, image_block, load_questions, resolve_file
 
-CONDITIONS = ["nocache", "cached", "retrieval"]
+CONDITIONS = ["nocache", "cached", "retrieval", "described"]
 EXTRA_COLUMNS = [
     "Condition", "Input Tokens", "Cache Write Tokens", "Cache Read Tokens", "Output Tokens",
     "Latency (s)", "Request ID", "Pages Sent", "Retrieved Pages", "BM25 Scores",
@@ -92,8 +94,9 @@ def main() -> None:
         questions = [by_id[i] for i in wanted]
 
     subtypes = load_subtypes()
-    full_pdf = b64(pdf_path) if args.condition != "retrieval" else None
-    retriever = PageRetriever(args.document) if args.condition == "retrieval" else None
+    full_pdf = b64(pdf_path) if args.condition in ("nocache", "cached") else None
+    retriever = (PageRetriever(args.document) if args.condition == "retrieval"
+                 else DescribedPageRetriever(args.document, pictures=True) if args.condition == "described" else None)
 
     RESULTS_DIR.mkdir(exist_ok=True)
     timestamp = datetime.now().strftime("%Y%m%d-%H%M%S")

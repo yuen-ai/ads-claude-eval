@@ -20,6 +20,9 @@ the pages themselves, so Claude sees the pictures. The grader always grades agai
 - `run_conditions.py`: answers the questions for one arm and logs input, cache-write, cache-read and output tokens, latency, request ID, retrieved pages and gold-page hits.
 - `score_conditions.py`: grades with `score_eval.py` and writes to `retrieval/scored/`.
 - `compare.py`: writes `comparison.csv` and `comparison.md`.
+- `describe.py`: Claude-written page descriptions (`index/<doc>_descriptions.jsonl`) and `DescribedPageRetriever`.
+- `recall_described.py`: writes `recall_described.md`: recall of the described index next to BM25 and a same-pages control. No API calls.
+- `score_conditions.py --pages-given`: grader told which pages Claude was sent; writes `scored_pages_given/`, then applies `grade_overrides.csv` and the scoring.md cap. See `NEXT_STEPS.md` for status and open decisions.
 - `recall.py`: writes `recall.md`: recall@3 per document (any and all gold pages retrieved), questions with more than 3 gold pages, and the best gold page's rank for each answer not scored Correct. No API calls.
 - `question_subtypes.csv`: answer type (Answerable / Absent / Near-miss / False premise) per question, and gold-page overrides where Source is blank or incomplete.
 
