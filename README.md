@@ -1,5 +1,7 @@
 # Do Easy Read documents give readers the same key information? Testing Claude as the reader
 
+**[Read the case study: Making public information reliably accessible with AI](CASE_STUDY.md)** (work in progress)
+
 An evaluation of Claude on *Australia's Disability Strategy 2021–2031*: the standard summary and the Easy Read summary.
 
 ## 1\. Summary
