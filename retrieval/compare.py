@@ -61,7 +61,7 @@ def cost(row: dict) -> float:
 
 def default_files() -> list[Path]:
     """Cached arm from retrieval/scored; retrieval arms from the frozen pages-given files (top level only:
-    the before_flag_check_* and round1_38 subfolders are superseded)."""
+    the before_flag_check_* and round1_38 subfolders are superseded, local only and gitignored)."""
     return (sorted(SCORED_DIR.glob("results_*_cached_*_scored.csv"))
             + sorted(PAGES_GIVEN_DIR.glob("results_*_retrieval_*_scored.csv"))
             + sorted(PAGES_GIVEN_DIR.glob("results_*_described_*_scored.csv")))

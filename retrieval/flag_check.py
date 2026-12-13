@@ -21,7 +21,7 @@ Usage (from the repo root):
     ./.venv/bin/python retrieval/flag_check.py retrieval/scored_pages_given/<file>_scored.csv [...]
 
 Results go into new columns of each scored file (a copy of the file is kept first in
-scored_pages_given/before_flag_check_<time>/), then finalize() rebuilds the final labels.
+scored_pages_given/before_flag_check_<time>/, gitignored), then finalize() rebuilds the final labels.
 """
 
 import argparse

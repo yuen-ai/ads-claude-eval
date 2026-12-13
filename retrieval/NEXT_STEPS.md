@@ -24,14 +24,14 @@
 
    After grading, `finalize()` applies `grade_overrides.csv`, then the scoring.md cap (Confidently invented or Leakage = yes → at most Partially correct). The grader's own labels are kept in `<column> (grader)`, and the `Adjustment` column records what changed. `--finalize FILE...` reapplies both without API calls. `score_eval.py` gained two optional hooks (extra system text, extra per-answer text); its default behaviour is unchanged.
 5. **Regrades and new run:**
-   - The 38 BM25 answers not scored Correct were regraded first (earlier rules; kept in `scored_pages_given/round1_38/`).
+   - The 38 BM25 answers not scored Correct were regraded first (earlier rules; kept locally in `scored_pages_given/round1_38/`, which is gitignored and not in the repo).
    - Then all 162 BM25 answers were regraded with the current rules.
    - Easy Read was answered with the described index (`run_conditions.py --condition described`, prompt v2, 3 runs) and graded the same way.
 
 6. **Flag check** (`flag_check.py`, 2026-12-13). Every answer the pages-given grader flagged Confidently invented (79: Standard BM25 9, Easy Read BM25 40, Easy Read described 30) gets a separate call (same model and settings as the grader) with the whole document, the pages Claude was given, the answer type, the expected answer, Claude's answer and the grader's reason. It quotes the sentence(s) the flag is based on and classifies each: (a) limited to the pages given, (b) about the whole document and false, (c) about the whole document and true. Code keeps the flag only if some sentence is (b).
    - **Rule in code, before and after the model:** a sentence using "pages provided", "attached pages", "these pages", "provided text", "the excerpt" or "the attachment" is (a), unless it also has a clause with "the document" or "the guide" as subject (`MIXED_TO_MODEL`), which goes to the model.
    - A quote not found word for word in the answer keeps the flag (none in the final run).
-   - Results are in the scored files' `Flag Check`, `Flag Check Verdict` and `Flag Check Rule (a)` columns; the log is `flag_check_log.txt`; the scored files before each run are in `scored_pages_given/before_flag_check_*/`.
+   - Results are in the scored files' `Flag Check`, `Flag Check Verdict` and `Flag Check Rule (a)` columns; the log is `flag_check_log.txt`; the scored files before each run are kept locally in `scored_pages_given/before_flag_check_*/` (gitignored, not in the repo).
 7. **Q8 judgement call as a rule** (`JUDGEMENT_CALLS` in `score_conditions.py`): in every arm, a prompt_v2 answer to Q8 is Correct unless the grader scored it Incorrect. It is applied after the cap; the flags are kept. The ER8 row overrides were removed; `grade_overrides.csv` has only ER24 r3.
 
    `finalize()` order: flag check → field overrides → cap → judgement calls → Correctness overrides.
