@@ -17,7 +17,7 @@ I'm using Australia's Disability Strategy 2021–2031 as my test case, because i
 |Stage|Question it answers|Status|
 |-|-|-|
 |1. Reliability evaluation|How accurately does Claude answer from the standard and Easy Read versions?|Done (published 7 Dec 2026)|
-|2. Retrieval study|What happens to accuracy, cost and speed when Claude reads only part of a document?|In progress|
+|2. Retrieval study|What happens to accuracy, cost and speed when Claude reads only part of a document?|Done (13 Dec 2026)|
 |3. Accessible-document reviewer|Can AI flag what an accessible version leaves out, so a person decides?|Concept|
 |4. Grounded Easy Read assistant|Can Claude answer in Easy Read style, under rules set by disability representatives?|Planned|
 
@@ -40,17 +40,20 @@ That last finding shaped everything after it.
 
 Sending a whole PDF document with every question costs money and time. The common alternative is retrieval: search the document, send only the most relevant pages, and answer from those. I tested the impact of retrieval on the reliability of Claude's responses.
 
-I compared sending the full document, with and without prompt caching, against sending only the three highest-ranked pages, chosen by a keyword search (BM25).
+I compared sending the full document, with and without prompt caching, against sending only the three highest-ranked pages, chosen by a keyword search (BM25). I then tried two ways of improving retrieval.
 
-What I've found so far:
+What I found:
 
-* **For documents this size, sending the whole document wins.** With caching, the full document scored 100% on both versions and cost about the same per answer as retrieval, or less. Caching cut the full-document cost by about 90%. Retrieval was faster (about 4.5 seconds against 5.4 to 8.3), but that was its only advantage.
-* **Retrieval hurt Easy Read far more than the standard version.** On the standard summary, retrieval scored between 88% and 96% correct, depending on the grading rules. On Easy Read, it fell to between 54% and 74%. Easy Read spreads each idea across several pages, with a few short sentences and a picture on each. A keyword search has little text to match, and three pages often can't hold a whole answer.
+* **Sending the whole document gave the most reliable answers.** With caching, the full document answered every question correctly on both versions. Caching cut the full-document cost by about 90%, to around 2 to 3 cents per answer.
+* **Retrieval hurt Easy Read far more than the standard version.** With keyword search, 89% of answers on the standard summary were correct, but only 66% on Easy Read. Easy Read spreads each idea across several pages, with a few short sentences and a picture on each. A keyword search has little text to match, and three pages often can't hold a whole answer.
 * **The most serious failure is a confident wrong answer.** When the right page wasn't retrieved, Claude sometimes said the document doesn't mention something it does mention. For an Easy Read reader, who is least able to check, that is worse than "I don't know".
-* **Better indexing helps.** I had Claude write a short description of every page, including which section it belongs to, and searched those descriptions instead of the raw text. On Easy Read, the right page was found for 13 of 14 questions, up from 11. A control comparison confirmed the gain came from the descriptions themselves.
-* **Grading partial answers is hard.** My original grader penalised Claude for accurately saying "the pages I was given don't include this", because the grader could see the whole document. I've rewritten the grading rules for retrieval and added code checks, and the regrading is under way. The fact that the score moves by 20 points depending on these rules is itself a finding.
+* **Better indexing helps, but not enough.** I had Claude write a short description of every page, including which section it belongs to, and searched those descriptions instead of the raw text. A control comparison confirmed the gain came from the descriptions themselves. On Easy Read, correct answers rose from 66% to 78% overall, and from 16 to 28 of the 42 questions that have an answer in the document. That's still well short of the full document.
+* **Sending whole sections wouldn't close the gap.** Before spending anything on answers, I checked whether sending each matched page's full section would give Claude the pages it needed. It helped only one question, and it would have doubled the cost per answer. The remaining failures are answers spread over most of the document, and pages the search never finds. So I stopped there.
+* **Grading partial answers is hard.** My original grader penalised Claude for accurately saying "the pages I was given don't include this", because the grader could see the whole document. I rewrote the rules, added a second check that quotes the sentence behind each penalty and classifies it against a fixed rule, and tested it against answers I had judged by hand. Depending on the grading rules, the Easy Read retrieval score moved by up to 18 answers out of 90. That sensitivity is a finding in its own right: how you grade can change the conclusion.
 
-Next in this stage: finish the regrade, test the improved retrieval end to end, and test a prompt change that makes Claude talk about "the pages I was given" instead of "the document".
+**My recommendation.** The documents in this case study are small (the standard summary is 20 pages, about 40,000 tokens; the Easy Read version is 44 pages, about 74,000 tokens), and each question uses only one document. In these circumstances, it was cost-efficient to send the whole document and cache it. Retrieval was faster, about 4.7 seconds against 8.3 on Easy Read, and it can be cheaper when the cache has expired. But I expect people using an Easy Read assistant to ask several questions only minutes apart, so the cache stays warm after the first one, and the cost difference comes to cents per conversation. With differences that small, accuracy should take priority over cost and speed. Retrieval is worth optimising when a document is too large to send whole, or at volumes where those cents add up.
+
+One caveat parked for later testing: my prompt tells Claude to say "The document does not say" when it can't find an answer. With retrieval, that turns "I wasn't given that page" into a false claim about the whole document. Wording like "The pages I was given don't say" would be more honest.
 
 ## Stage 3: A reviewer for accessible documents (concept)
 
@@ -72,7 +75,7 @@ I design the evaluations, write the questions and scoring rules, review the resu
 
 ## Progress log
 
-* **13 Dec 2026:** Defined Stage 4 (grounded Easy Read assistant) and the governance approach. Started this case study.
+* **13 Dec 2026:** Completed Stage 2. Finalised the grading rules, tested whether sending whole sections would help (it wouldn't, at twice the cost), and concluded that a cached full document is the right choice at this size. Defined Stage 4 (grounded Easy Read assistant) and the governance approach. Started this case study.
 * **11–12 Dec 2026:** Ran the retrieval study: full-document against top-3 pages, cost and latency logging, a recall analysis against the correct pages, and a described-pages index with a control. Found the grader problem and began revising the grading rules.
 * **7 Dec 2026:** Published Stage 1 (code, questions, scoring guide and results) in this repository.
 
