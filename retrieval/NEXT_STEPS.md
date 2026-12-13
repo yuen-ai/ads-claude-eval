@@ -36,6 +36,46 @@
 
    `finalize()` order: flag check → field overrides → cap → judgement calls → Correctness overrides.
 
+8. **Section retrieval for Easy Read: recall checked, decided not to run** (`section_retrieval.py` → `section_recall.md`, no API calls). The described index's top 3 pages are always sent; then, hit by hit in rank order, the rest of each one's unit, nearest pages first, up to a cap. There are two units:
+   - **section:** the range on the Section line;
+   - **part:** neighbouring pages inside that range that share an outcome area name. This was added because "Outcome areas" covers pages 14–34.
+
+   `run_conditions.py --condition section --unit section|part --cap N [--cache-subset]` is implemented but has not been run. Every call now also logs `Cost ($)` and `Retrieval Settings`.
+
+   Recall (14 Easy Read questions with gold pages; described top 3 = 13/14 any, 9/14 all):
+
+   | Unit | Cap | Any gold | All gold | Mean pages sent | Questions cut by cap |
+   |---|---|---|---|---|---|
+   | section | 6 | 13/14 | 9/14 | 5.6 | 23/30 |
+   | section | 9 | 13/14 | 10/14 | 7.8 | 19/30 |
+   | section | 12 | 13/14 | 10/14 | 9.7 | 18/30 |
+   | section | 15 | 13/14 | 10/14 | 11.5 | 18/30 |
+   | section | 21 | 13/14 | 11/14 | 15.1 | 15/30 |
+   | part | 6 | 13/14 | 9/14 | 5.6 | 21/30 |
+   | part | 9 | 13/14 | 10/14 | 7.4 | 9/30 |
+   | part | 12 | 13/14 | 10/14 | 8.1 | 3/30 |
+   | part | 15 | 13/14 | 10/14 | 8.3 | 1/30 |
+
+   - The only gain at a realistic cap is Q28 (2/4 → all 4).
+   - Q1 and Q20 need the whole 14–34 range: at cap 21, Q20 is covered and Q1 gets 20 of its 21 pages.
+   - Q14 and Q25 are not helped at any cap.
+
+   Per-answer cost, Easy Read. The estimates use about 1,680 input tokens per page, fitted from the logged no-cache and described runs:
+
+   | Arm | $/answer | Break-even vs cached full PDF |
+   |---|---|---|
+   | Full PDF, cached (measured; warm) | 0.030 (0.026) | - |
+   | d top-3 described (measured) | 0.030 | 1 cold call in 92 |
+   | part, cap 9 (est.) | ~0.060 | **~1 cold call in 10** |
+   | part, cap 12 (est.) | ~0.064 | ~1 in 9 |
+   | section, cap 12 (est.) | ~0.075 | ~1 in 7 |
+   | section, cap 22 (est.) | ~0.114 | ~1 in 4 |
+   | part, cap 9, `--cache-subset` (est.) | ~0.032 | - (helps only because the eval repeats each question 3 times) |
+
+   A cold full-PDF call adds about $0.36 on Easy Read: 73k tokens written to the cache instead of read from it.
+
+   **Decision (2026-12-13):** not run. It would double the per-answer cost against the cached full PDF, which pays off only if more than about 1 call in 10 is cold, and it adds 1 question's worth of recall at a realistic cap.
+
 Spent 2026-12-11: descriptions $3.26, first regrade $0.72, full regrade $2.04, described answering $2.68 and grading $1.22, **≈ $9.90**. Spent 2026-12-13: flag check run 1 $1.20 (superseded), final run $1.19, **≈ $2.39**.
 
 ## Grading is frozen (2026-12-13)
@@ -97,7 +137,10 @@ On Easy Read, the descriptions raise Answerable + Near-miss from 16 to 28 of 42 
 - **Prompt v2 interaction:** prompt v2 tells Claude to write "The document does not say". Under the current rule that phrase is a claim about the whole document, so a retrieval miss on a question with partial content (e.g. Q28) is flagged and capped. Grading is frozen with this behaviour; report it as a caveat rather than change the rule.
 
 ## Next tasks
-- Update `compare.py` to read `scored_pages_given/` and the `described` condition (it currently reads only `retrieval/scored/`).
-- Write up the comparison from the frozen numbers above, with the limitations.
+- ~~Update `compare.py` to read `scored_pages_given/` and the `described` condition.~~ Done 2026-12-13:
+  - the cached arm is read from `scored/` and the retrieval arms (c BM25, d described) from the frozen `scored_pages_given/`;
+  - a Grader column and a cache break-even table were added;
+  - "All" rows are written only for arms run on both documents.
+- ~~Write up the comparison from the frozen numbers above, with the limitations.~~ Done: `WRITEUP.md`.
 - Optionally, run the described index on Standard. Recall suggests little gain beyond the control. (Any new arm is graded with the frozen grader, flag check and rules.)
 - Optionally, for picture questions (ER25), describe the question's image and add that to the search query.

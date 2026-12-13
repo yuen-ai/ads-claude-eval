@@ -19,7 +19,9 @@ the pages themselves, so Claude sees the pictures. The grader always grades agai
 - `retrieve.py`: BM25 ranking (`rank_bm25`) and subset-PDF building (`pypdf`).
 - `run_conditions.py`: answers the questions for one arm and logs input, cache-write, cache-read and output tokens, latency, request ID, retrieved pages and gold-page hits.
 - `score_conditions.py`: grades with `score_eval.py` and writes to `retrieval/scored/`.
-- `compare.py`: writes `comparison.csv` and `comparison.md`.
+- `compare.py`: writes `comparison.csv` and `comparison.md`: the cached arm from `scored/`, the retrieval arms (BM25, described) from the frozen `scored_pages_given/`, and the cache break-even.
+- `section_retrieval.py`: section/part expansion of the described index's top pages; recall at several caps (`section_recall.md`) and a cost estimate. No API calls. The `section` condition in `run_conditions.py` uses it (not run).
+- `WRITEUP.md`: the write-up of the comparison, from the frozen numbers.
 - `describe.py`: Claude-written page descriptions (`index/<doc>_descriptions.jsonl`) and `DescribedPageRetriever`.
 - `recall_described.py`: writes `recall_described.md`: recall of the described index next to BM25 and a same-pages control. No API calls.
 - `score_conditions.py --pages-given`: grader told which pages Claude was sent; writes `scored_pages_given/`, then applies `grade_overrides.csv` and the scoring.md cap. See `NEXT_STEPS.md` for status and open decisions.

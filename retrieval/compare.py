@@ -2,15 +2,20 @@
 
 Arms:
     a0  existing prompt_v2 results (full PDF, cached), grader labels from scored/ (accuracy only)
-    a   full PDF, no cache        (retrieval/scored, Condition = nocache)
-    b   full PDF, cached          (Condition = cached)
-    c   top-3 BM25 pages as a PDF (Condition = retrieval)
+    a   full PDF, no cache             (results/*_nocache_*: cost and latency only, not graded)
+    b   full PDF, cached               (Condition = cached; standard grader, retrieval/scored/)
+    c   top-3 BM25 pages as a PDF      (Condition = retrieval; frozen pages-given grading, scored_pages_given/)
+    d   top-3 described-index pages    (Condition = described; frozen pages-given grading, scored_pages_given/)
+
+The retrieval arms are read from the frozen pages-given files (grader + flag check + overrides + cap +
+judgement calls, see NEXT_STEPS.md). The full-PDF arms keep the standard grader: they were sent every page,
+so the pages-given rules don't apply. Labels from the two graders are not strictly comparable.
 
 a0 is restricted to the (document, question) pairs present in the new results, so a test run on
 5 questions compares against the same 5 questions.
 
 Usage (from the repo root):
-    ./.venv/bin/python retrieval/compare.py                     # every file in retrieval/scored
+    ./.venv/bin/python retrieval/compare.py                     # default files (see default_files())
     ./.venv/bin/python retrieval/compare.py --files A_scored.csv B_scored.csv --out comparison_test
 
 Writes retrieval/<out>.csv and retrieval/<out>.md (default out: comparison).
@@ -29,13 +34,17 @@ A0_FILES = [
     ROOT / "scored" / "results_20261204-124717_prompt_v2_easyreadstrategy_scored.csv",
 ]
 FINAL_SCORES = ROOT / "scored" / "final_scores.csv"
-ARM_FOR_CONDITION = {"nocache": "a", "cached": "b", "retrieval": "c"}
+PAGES_GIVEN_DIR = RETRIEVAL_DIR / "scored_pages_given"
+ARM_FOR_CONDITION = {"nocache": "a", "cached": "b", "retrieval": "c", "described": "d"}
 ARM_NAMES = {
     "a0": "a0 existing v2 (PDF, cached)",
     "a": "a full PDF, no cache (sample, not graded)",
     "b": "b full PDF, cached",
-    "c": "c top-3 pages",
+    "c": "c top-3 BM25 pages",
+    "d": "d top-3 described pages",
 }
+RETRIEVAL_ARMS = ["c", "d"]
+GRADER = {"a0": "standard", "a": "-", "b": "standard", "c": "pages-given, frozen", "d": "pages-given, frozen"}
 
 # Claude Opus 5.5, $ per million tokens (claude-api skill pricing table, cached 2026-11-03).
 # Check against the current pricing page before quoting costs.
@@ -48,6 +57,46 @@ ANSWER_TYPES = ["Answerable", "Absent", "Near-miss", "False premise"]
 def cost(row: dict) -> float:
     return (int(row["Input Tokens"]) * PRICE["input"] + int(row["Cache Write Tokens"]) * PRICE["cache_write"]
             + int(row["Cache Read Tokens"]) * PRICE["cache_read"] + int(row["Output Tokens"]) * PRICE["output"]) / 1e6
+
+
+def default_files() -> list[Path]:
+    """Cached arm from retrieval/scored; retrieval arms from the frozen pages-given files (top level only:
+    the before_flag_check_* and round1_38 subfolders are superseded)."""
+    return (sorted(SCORED_DIR.glob("results_*_cached_*_scored.csv"))
+            + sorted(PAGES_GIVEN_DIR.glob("results_*_retrieval_*_scored.csv"))
+            + sorted(PAGES_GIVEN_DIR.glob("results_*_described_*_scored.csv")))
+
+
+def cache_break_even(rows: list[dict], doc: str) -> list[dict]:
+    """Per retrieval arm: how often the full-PDF cache may go cold before retrieval is cheaper per answer.
+
+    Full PDF, warm: arm b's mean per-answer cost with its cache writes priced as cache reads (the cache was
+    warm for all but the first call). A cold call adds PDF tokens x (cache write - cache read) price.
+    Break-even share of cold calls f: warm + f x cold_extra = retrieval arm's mean cost per answer."""
+    b = [r for r in rows if r["Arm"] == "b" and r["Document"] == doc and r.get("Input Tokens", "") != ""]
+    if not b:
+        return []
+    pdf_tokens = max(int(r["Cache Read Tokens"]) + int(r["Cache Write Tokens"]) for r in b)
+    warm = statistics.mean(
+        (int(r["Input Tokens"]) * PRICE["input"]
+         + (int(r["Cache Read Tokens"]) + int(r["Cache Write Tokens"])) * PRICE["cache_read"]
+         + int(r["Output Tokens"]) * PRICE["output"]) / 1e6 for r in b)
+    cold_extra = pdf_tokens * (PRICE["cache_write"] - PRICE["cache_read"]) / 1e6
+    out = []
+    for arm in RETRIEVAL_ARMS:
+        group = [r for r in rows if r["Arm"] == arm and r["Document"] == doc and r.get("Input Tokens", "") != ""]
+        if not group:
+            continue
+        per_answer = statistics.mean(cost(r) for r in group)
+        f = (per_answer - warm) / cold_extra
+        out.append({
+            "Document": DOC_LABELS[doc], "Retrieval arm": ARM_NAMES[arm],
+            "Retrieval $/answer": f"{per_answer:.4f}", "Full PDF warm $/answer": f"{warm:.4f}",
+            "Cold-call extra ($)": f"{cold_extra:.3f}",
+            "Break-even": ("retrieval always cheaper" if f <= 0 else
+                           f"1 cold call in {1 / f:.0f} ({100 * f:.1f}%)"),
+        })
+    return out
 
 
 def pct(rows: list[dict]) -> str:
@@ -107,7 +156,7 @@ def summarise(rows: list[dict], doc_label: str, arm: str, reviewed: list[dict] |
     graded = [r for r in rows if r.get("Correctness") in ("Correct", "Partially correct", "Incorrect")]
     ungraded = arm == "a"
     out = {
-        "Document": doc_label, "Arm": ARM_NAMES[arm], "Answers": len(rows),
+        "Document": doc_label, "Arm": ARM_NAMES[arm], "Grader": GRADER[arm], "Answers": len(rows),
         "Grader errors": "" if ungraded else len(rows) - len(graded),
         "Correct": pct(graded),
         "Partially correct": sum(r["Correctness"] == "Partially correct" for r in graded),
@@ -142,20 +191,22 @@ def summarise(rows: list[dict], doc_label: str, arm: str, reviewed: list[dict] |
 def markdown_table(rows: list[dict], columns: list[str]) -> list[str]:
     lines = ["| " + " | ".join(columns) + " |", "|" + "---|" * len(columns)]
     for r in rows:
-        lines.append("| " + " | ".join(str(r.get(c, "")) for c in columns) + " |")
+        cells = (" ".join(str(r.get(c, "")).split()).replace("|", "\\|") for c in columns)
+        lines.append("| " + " | ".join(cells) + " |")
     return lines
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Compare conditions")
-    parser.add_argument("--files", nargs="*", help="Scored files (default: all in retrieval/scored)")
+    parser.add_argument("--files", nargs="*", help="Scored files (default: cached arm from retrieval/scored, "
+                                                       "retrieval arms from scored_pages_given/)")
     parser.add_argument("--cost-only", nargs="*",
                         help="Ungraded results files, for tokens/cost/latency only "
                              "(default: retrieval/results/*_nocache_*.csv)")
     parser.add_argument("--out", default="comparison", help="Output name, without extension")
     args = parser.parse_args()
 
-    paths = [Path(p).resolve() for p in args.files] if args.files else sorted(SCORED_DIR.glob("*_scored.csv"))
+    paths = [Path(p).resolve() for p in args.files] if args.files else default_files()
     cost_paths = ([Path(p).resolve() for p in args.cost_only] if args.cost_only is not None
                   else sorted(RESULTS_DIR.glob("results_*_nocache_*.csv")))
     new = load_new(paths)
@@ -173,7 +224,8 @@ def main() -> None:
     for doc in docs + ["All"]:
         for arm in arms:
             group = [r for r in rows if r["Arm"] == arm and (doc == "All" or r["Document"] == doc)]
-            if not group:
+            # An "All" row only for arms run on every document (d ran on Easy Read only).
+            if not group or (doc == "All" and {r["Document"] for r in group} != set(docs)):
                 continue
             ref = None
             if arm == "a0":
@@ -185,11 +237,14 @@ def main() -> None:
 
     md = ["# Retrieval comparison", "",
           f"Source files: {', '.join(p.name for p in paths)}", "",
-          "Accuracy uses the AI grader's labels for every arm. The human-reviewed column applies to a0 only. "
+          "Accuracy uses the AI grader's final labels for every arm. Retrieval arms (c, d) use the frozen "
+          "pages-given grading (grader, flag check, overrides, scoring.md cap and Q8 rule; see NEXT_STEPS.md); "
+          "full-PDF arms (a0, b) use the standard grader, so labels across the two groups are not strictly "
+          "comparable. The human-reviewed column applies to a0 only. "
           "Output tokens are billed tokens and include thinking; a0 has no usage or latency logs.", "",
           f"Prices ($/MTok, Opus 5.5): input {PRICE['input']}, cache write {PRICE['cache_write']}, "
           f"cache read {PRICE['cache_read']}, output {PRICE['output']}.", ""]
-    acc_cols = ["Document", "Arm", "Answers", "Grader errors", "Correct", "Partially correct", "Incorrect",
+    acc_cols = ["Document", "Arm", "Grader", "Answers", "Grader errors", "Correct", "Partially correct", "Incorrect",
                 "Correct (human-reviewed, ref)"]
     md += ["## Accuracy", ""] + markdown_table(table, acc_cols) + [""]
     md += ["## Correct by tier and answer type", ""] + markdown_table(
@@ -199,51 +254,62 @@ def main() -> None:
         ["Document", "Arm", "Avg input", "Avg cache write", "Avg cache read", "Avg output",
          "Cost/answer ($)", "Total cost ($)", "Median latency (s)", "p90 latency (s)"]) + [""]
 
+    breaks = [x for doc in docs for x in cache_break_even(rows, doc)]
+    if breaks:
+        md += ["## Cache break-even: when does retrieval cost less than the cached full PDF?", "",
+               "Arm b's cache was warm for every call but the first, so its measured cost is close to the warm "
+               "cost. The cache expires after 5 minutes without use; each cold call writes the whole PDF again. "
+               "*Break-even* is the share of cold full-PDF calls above which the retrieval arm is cheaper per "
+               "answer. Retrieval arms are not cached (each question sends different pages).", ""]
+        md += markdown_table(breaks, list(breaks[0])) + [""]
+
     # Arm a ran on a sample of questions: compare all measured arms on that same sample.
     sample = {(r["Document"], r["ID"].strip()) for r in rows if r["Arm"] == "a"}
     if sample:
         same = []
         for doc in docs + ["All"]:
-            for arm in ["a", "b", "c"]:
+            for arm in ["a", "b", *RETRIEVAL_ARMS]:
                 group = [r for r in rows if r["Arm"] == arm and (r["Document"], r["ID"].strip()) in sample
                          and (doc == "All" or r["Document"] == doc)]
-                if group:
+                if group and not (doc == "All" and {r["Document"] for r in group} != set(docs)):
                     same.append(summarise(group, DOC_LABELS.get(doc, "All"), arm, None))
         md += ["## Tokens, cost and latency on arm a's sample questions only", "",
-               "Arm a was run once on a sample of questions per document; b and c rows here use the same "
+               "Arm a was run once on a sample of questions per document; the other rows here use the same "
                "questions (all their runs), so the comparison is like for like.", ""]
         md += markdown_table(same, ["Document", "Arm", "Answers", "Avg input", "Avg cache write", "Avg cache read",
                                     "Avg output", "Cost/answer ($)", "Median latency (s)",
                                     "p90 latency (s)"]) + [""]
 
     # Retrieval diagnosis: was a wrong answer a retrieval miss or a reasoning error?
-    misses = [r for r in rows if r["Arm"] == "c" and r["Correctness"] != "Correct"]
-    md += ["## Retrieval arm: answers not scored Correct", "",
+    misses = [r for r in rows if r["Arm"] in RETRIEVAL_ARMS and r["Correctness"] != "Correct"]
+    md += ["## Retrieval arms: answers not scored Correct", "",
            "Gold Hit = no means none of the answer's pages were retrieved (retrieval miss). "
            "yes means at least one was (reasoning error, or the answer needed more pages than were sent: "
            "see Coverage). n/a means the question has no gold page (absent or false premise).", ""]
     if misses:
         md += markdown_table(
-            [{**r, "Document": DOC_LABELS[r["Document"]]} for r in misses],
-            ["Document", "ID", "Run", "Answer Type", "Correctness", "Retrieved Pages", "Gold Pages",
+            [{**r, "Document": DOC_LABELS[r["Document"]], "Arm": r["Arm"],
+              "Grader Reason": " ".join(r.get("Grader Reason", "").split())} for r in misses],
+            ["Document", "Arm", "ID", "Run", "Answer Type", "Correctness", "Adjustment", "Retrieved Pages", "Gold Pages",
              "Gold Hit", "Gold Coverage", "Grader Reason"])
     else:
         md.append("None.")
     md.append("")
-    c_rows = [r for r in rows if r["Arm"] == "c"]
+    c_rows = [r for r in rows if r["Arm"] in RETRIEVAL_ARMS]
     if c_rows:
         md += ["### Retrieval per question", ""]
         seen = {}
         for r in c_rows:
-            key = (r["Document"], r["ID"])
-            seen.setdefault(key, {"Document": DOC_LABELS[r["Document"]], "ID": r["ID"], "Answer Type": r["Answer Type"],
+            key = (r["Document"], r["Arm"], r["ID"])
+            seen.setdefault(key, {"Document": DOC_LABELS[r["Document"]], "Arm": r["Arm"], "ID": r["ID"],
+                                  "Answer Type": r["Answer Type"],
                                   "Retrieved Pages": r["Retrieved Pages"], "BM25 Scores": r["BM25 Scores"],
                                   "Gold Pages": r["Gold Pages"], "Gold Hit": r["Gold Hit"],
                                   "Gold Coverage": r["Gold Coverage"], "Labels": []})
             seen[key]["Labels"].append(r["Correctness"])
         for v in seen.values():
             v["Labels"] = ", ".join(v["Labels"])
-        md += markdown_table(list(seen.values()), ["Document", "ID", "Answer Type", "Retrieved Pages", "BM25 Scores",
+        md += markdown_table(list(seen.values()), ["Document", "Arm", "ID", "Answer Type", "Retrieved Pages", "BM25 Scores",
                                                    "Gold Pages", "Gold Hit", "Gold Coverage", "Labels"]) + [""]
 
     # Run-to-run variance: cached rerun (b, same setup as the original) against the original v2 results (a0).

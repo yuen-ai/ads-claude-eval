@@ -5,11 +5,15 @@ Conditions (prompt, model, effort and max_tokens come from run_eval.py, so they 
     cached     full PDF with cache_control on the document block (exactly as run_eval.py)
     retrieval  a PDF of the top 3 BM25-ranked pages, in document order (no caching: the pages differ per question)
     described  the same, ranked by the described-pages index (describe.DescribedPageRetriever, Pictures line kept)
+    section    the described index's top 3 pages, each expanded to its section or part, up to --cap pages
+               (section_retrieval.SectionRetriever; --unit section|part). --cache-subset caches the subset PDF,
+               so a question's later runs read it from the cache
 
 Usage (from the repo root):
     ./.venv/bin/python retrieval/run_conditions.py --condition retrieval
     ./.venv/bin/python retrieval/run_conditions.py --condition cached --document easyreadstrategy.pdf
     ./.venv/bin/python retrieval/run_conditions.py --condition nocache --ids 1,4,2,8,9 --runs 1
+    ./.venv/bin/python retrieval/run_conditions.py --condition section --unit part --cap 9 --document easyreadstrategy.pdf
 
 Writes retrieval/results/results_<timestamp>_<condition>_<document>.csv.
 """
@@ -23,16 +27,22 @@ import anthropic
 from dotenv import load_dotenv
 
 from common import DOCUMENTS, RESULTS_DIR, ROOT, TOP_K, gold_pages, load_subtypes
-from describe import DescribedPageRetriever
+from describe import PRICE, DescribedPageRetriever
+from section_retrieval import UNITS, SectionRetriever
 from retrieve import PageRetriever, subset_pdf_b64
 from run_eval import EFFORT, MAX_TOKENS, MODEL, OUTPUT_COLUMNS, b64, image_block, load_questions, resolve_file
 
-CONDITIONS = ["nocache", "cached", "retrieval", "described"]
+CONDITIONS = ["nocache", "cached", "retrieval", "described", "section"]
 EXTRA_COLUMNS = [
     "Condition", "Input Tokens", "Cache Write Tokens", "Cache Read Tokens", "Output Tokens",
-    "Latency (s)", "Request ID", "Pages Sent", "Retrieved Pages", "BM25 Scores",
-    "Gold Pages", "Gold Hit", "Gold Coverage",
+    "Latency (s)", "Cost ($)", "Request ID", "Pages Sent", "Retrieved Pages", "BM25 Scores",
+    "Gold Pages", "Gold Hit", "Gold Coverage", "Retrieval Settings",
 ]
+
+
+def call_cost(u) -> float:
+    return ((u.input_tokens or 0) * PRICE["input"] + (u.cache_creation_input_tokens or 0) * PRICE["cache_write"]
+            + (u.cache_read_input_tokens or 0) * PRICE["cache_read"] + (u.output_tokens or 0) * PRICE["output"]) / 1e6
 
 
 def ask(client, system_prompt: str, pdf_data: str, cache: bool, question: str, image: str):
@@ -76,6 +86,10 @@ def main() -> None:
     parser.add_argument("--prompt", default="prompt_v2.txt")
     parser.add_argument("--ids", help="Comma-separated question IDs (default: all)")
     parser.add_argument("--runs", type=int, default=3)
+    parser.add_argument("--unit", choices=UNITS, default="part", help="section condition: expansion unit")
+    parser.add_argument("--cap", type=int, default=9, help="section condition: most pages sent")
+    parser.add_argument("--cache-subset", action="store_true",
+                        help="Cache the subset PDF (retrieval arms), so runs 2+ of a question read it from the cache")
     args = parser.parse_args()
 
     load_dotenv(ROOT / ".env")
@@ -96,7 +110,11 @@ def main() -> None:
     subtypes = load_subtypes()
     full_pdf = b64(pdf_path) if args.condition in ("nocache", "cached") else None
     retriever = (PageRetriever(args.document) if args.condition == "retrieval"
-                 else DescribedPageRetriever(args.document, pictures=True) if args.condition == "described" else None)
+                 else DescribedPageRetriever(args.document, pictures=True) if args.condition == "described"
+                 else SectionRetriever(args.document, args.unit, args.cap) if args.condition == "section" else None)
+    settings = retriever.settings if args.condition == "section" else ""
+    if args.cache_subset and retriever:
+        settings = ";".join(filter(None, [settings, "cache_subset"]))
 
     RESULTS_DIR.mkdir(exist_ok=True)
     timestamp = datetime.now().strftime("%Y%m%d-%H%M%S")
@@ -113,7 +131,12 @@ def main() -> None:
         done = 0
         for q in questions:
             gold = gold_pages(args.document, q, subtypes)
-            if retriever:
+            if args.condition == "section":
+                hit, sent, _ = retriever.retrieve(q["Question"])
+                pdf_data, retrieved = subset_pdf_b64(args.document, sent), sent
+                pages_sent = ";".join(map(str, sent))
+                scores = ";".join(f"{p}:{s:.2f}" for p, s in zip(hit.pages, hit.scores))  # the top-K hits
+            elif retriever:
                 hit = retriever.retrieve(q["Question"], TOP_K)
                 pdf_data, retrieved = subset_pdf_b64(args.document, hit.pages), hit.pages
                 pages_sent = ";".join(map(str, sorted(hit.pages)))
@@ -129,10 +152,11 @@ def main() -> None:
                     "Prompt File": prompt_path.name, "Document": pdf_path.name, "Score": "",
                     "Condition": args.condition, "Pages Sent": pages_sent,
                     "Retrieved Pages": ";".join(map(str, retrieved)) if retrieved else "",
-                    "BM25 Scores": scores, **gold_columns(gold, retrieved),
+                    "BM25 Scores": scores, **gold_columns(gold, retrieved), "Retrieval Settings": settings,
                 }
                 try:
-                    response, latency = ask(client, system_prompt, pdf_data, args.condition == "cached",
+                    response, latency = ask(client, system_prompt, pdf_data,
+                                            args.condition == "cached" or (args.cache_subset and retriever is not None),
                                             q["Question"], q["Image"].strip())
                     u = response.usage
                     row.update({
@@ -143,10 +167,11 @@ def main() -> None:
                         "Cache Read Tokens": u.cache_read_input_tokens or 0,
                         "Output Tokens": u.output_tokens or 0,
                         "Latency (s)": f"{latency:.2f}",
+                        "Cost ($)": f"{call_cost(u):.5f}",
                         "Request ID": response._request_id,
                     })
                     print(f"{response.stop_reason} | in {u.input_tokens} cw {u.cache_creation_input_tokens} "
-                          f"cr {u.cache_read_input_tokens} out {u.output_tokens} | {latency:.1f}s")
+                          f"cr {u.cache_read_input_tokens} out {u.output_tokens} | ${call_cost(u):.4f} | {latency:.1f}s")
                 except (anthropic.APIError, OSError, ValueError) as e:
                     # The SDK already retries rate limits and server errors; record and move on.
                     row.update({"Claude Answer": f"ERROR: {e}", "Stop Reason": "error"})
