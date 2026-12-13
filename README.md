@@ -35,7 +35,7 @@ Providing accessible information is a key commitment for public institutions and
 | **Runs** | 3 per question, each as a fresh request with the document attached |
 | **Questions** | Standard: 24 (7 lookup, 7 inference, 10 difficult). Easy Read: the same 24 with answer keys rewritten for the Easy Read content, plus 6 new questions, including one about a picture (9 lookup, 8 inference, 13 difficult). |
 | **Difficult subtypes** | Absent (not in the document), near-miss (related content but not the answer), false premise (the question assumes something untrue) |
-| **Scoring** | Correctness (correct, partially correct, incorrect) plus flags: general knowledge, shortcut, grounded but irrelevant, leakage, invented premise, confidently invented. See [scoring.md](http://scoring.md). |
+| **Scoring** | Correctness (correct, partially correct, incorrect) plus flags: general knowledge, shortcut, grounded but irrelevant, leakage, invented premise, confidently invented. See [scoring.md](scoring.md). |
 | **Grading** | An AI grader (claude-sonnet-5-5) scored every answer against my scoring guide. I reviewed 57 answers: every answer scored below correct or carrying a serious flag, plus a random sample of correct ones. |
 
 ## 4\. How the test evolved
@@ -59,7 +59,7 @@ Providing accessible information is a key commitment for public institutions and
 | Easy Read | v1 | 90 | 83 (92%) | 7 | 46 | 5 | 0 | 0 | 75 | 11,653 |
 | Easy Read | v2 | 90 | 90 (100%) | 0 | 0 | 43 | 4 | 0 | 206 | 33,788 |
 
-No answer was scored incorrect or confidently invented. The full breakdown by question type is in [summary.csv](http://summary.csv).
+No answer was scored incorrect or confidently invented. The full breakdown by question type is in [summary.csv](summary.csv).
 
 **The shortcut missed a false premise.** Q8 asks why the 2024 update removed the Safety, Rights and Justice outcome area. Under version 1, all six answers were only "The document does not say." Under version 2, Claude corrected the premise. For example, on Easy Read: *"The document also doesn't support the idea that this area was removed. It includes a matching outcome area called 'Rights for fair treatment and safety'."*
 
@@ -97,7 +97,7 @@ The Easy Read version credits the Information Access Group as its creator. Infor
 
 - **Small scale.** Two documents, 24 and 30 questions, one model and two prompt versions. The findings are observations, not proof.  
 - **Answer-key errors.** My answer key had errors, which I corrected and recorded in the scoring guide. For example, Q28's expected answer missed content on pages 18–19.  
-- **Judgement calls.** Some scores depend on judgement, such as whether a premise correction is fair. My decisions are recorded in [scoring.md](http://scoring.md).  
+- **Judgement calls.** Some scores depend on judgement, such as whether a premise correction is fair. My decisions are recorded in [scoring.md](scoring.md).  
 - **One reviewer.** I was the only human reviewer, and I reviewed 57 of 324 answers. The 15-answer random sample of correct answers is small.  
 - **General knowledge is probably under-counted.** The grader flagged it only 6 times, but I saw it in more answers than that.  
 - **Grader bias.** A Claude model graded Claude's answers, which may make it more lenient.  
@@ -121,3 +121,13 @@ People with disability have the right to the same information as everyone else. 
 - **Scale:** run the same test across a larger set of Easy Read and standard documents.  
 - **Generation:** have Claude produce an Easy Read version from a standard document, and compare what it keeps and leaves out with the official version.  
 - **Readers:** test the questions and findings with people who use Easy Read documents.
+
+## 10\. Follow-up: answering from retrieved pages
+
+With the whole document attached, Claude answered every question correctly. Real workflows often send only the pages that look relevant, to save cost or time. I tested whether Claude stays as accurate when it gets only the top 3 retrieved pages instead of the whole PDF.
+
+- **Accuracy drops, most on Easy Read.** With the full PDF, cached, all 162 answers were correct. With the top 3 keyword-matched pages, Standard fell to 64 of 72 and Easy Read to 59 of 90. Easy Read pages are mostly pictures with few words, so keyword search often misses them.
+- **Better page descriptions recover about a third of the loss overall, and almost half on questions that need the right page.** Claude wrote a short description of each page, and searching those raised Easy Read to 70 of 90. On questions that need the right page, it went from 16 to 28 of 42.
+- **Retrieval is faster but not always cheaper.** The median answer time fell from 8.3 to 4.7 seconds on Easy Read. A cached full PDF still costs the same or less per answer, unless the cache often expires (it lasts 5 minutes).
+
+The study, its grading rules and its limitations are in [retrieval/WRITEUP.md](retrieval/WRITEUP.md).
