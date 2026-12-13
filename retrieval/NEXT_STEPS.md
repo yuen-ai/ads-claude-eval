@@ -1,4 +1,4 @@
-# Retrieval comparison: status and next steps (2026-12-11)
+# Retrieval comparison: status and next steps (2026-12-13)
 
 ## What has been done
 
@@ -28,7 +28,21 @@
    - Then all 162 BM25 answers were regraded with the current rules.
    - Easy Read was answered with the described index (`run_conditions.py --condition described`, prompt v2, 3 runs) and graded the same way.
 
-Spent today: descriptions $3.26, first regrade $0.72, full regrade $2.04, described answering $2.68 and grading $1.22, **≈ $9.90** in total.
+6. **Flag check** (`flag_check.py`, 2026-12-13). Every answer the pages-given grader flagged Confidently invented (79: Standard BM25 9, Easy Read BM25 40, Easy Read described 30) gets a separate call (same model and settings as the grader) with the whole document, the pages Claude was given, the answer type, the expected answer, Claude's answer and the grader's reason. It quotes the sentence(s) the flag is based on and classifies each: (a) limited to the pages given, (b) about the whole document and false, (c) about the whole document and true. Code keeps the flag only if some sentence is (b).
+   - **Rule in code, before and after the model:** a sentence using "pages provided", "attached pages", "these pages", "provided text", "the excerpt" or "the attachment" is (a), unless it also has a clause with "the document" or "the guide" as subject (`MIXED_TO_MODEL`), which goes to the model.
+   - A quote not found word for word in the answer keeps the flag (none in the final run).
+   - Results are in the scored files' `Flag Check`, `Flag Check Verdict` and `Flag Check Rule (a)` columns; the log is `flag_check_log.txt`; the scored files before each run are in `scored_pages_given/before_flag_check_*/`.
+7. **Q8 judgement call as a rule** (`JUDGEMENT_CALLS` in `score_conditions.py`): in every arm, a prompt_v2 answer to Q8 is Correct unless the grader scored it Incorrect. It is applied after the cap; the flags are kept. The ER8 row overrides were removed; `grade_overrides.csv` has only ER24 r3.
+
+   `finalize()` order: flag check → field overrides → cap → judgement calls → Correctness overrides.
+
+Spent 2026-12-11: descriptions $3.26, first regrade $0.72, full regrade $2.04, described answering $2.68 and grading $1.22, **≈ $9.90**. Spent 2026-12-13: flag check run 1 $1.20 (superseded), final run $1.19, **≈ $2.39**.
+
+## Grading is frozen (2026-12-13)
+
+No more changes to the grader, the flag check or the rules (`scoring.md`, `PAGES_GIVEN_NOTE`, `flag_check.py`, `JUDGEMENT_CALLS`, `grade_overrides.csv`). The numbers below are final for this comparison. Known checker errors are listed under Limitations and are not corrected.
+
+Test cases (all passed in the final run). Earlier open decisions are settled by them: ER24 r2, ER23 r1–3, ER13 r1, ER15 r2 dropped; ER7 r2 kept (b) ("The document does not say what commitments the plan makes": pages 36–38 list commitments); ER8 r2 Correct by the Q8 rule; described Q23 r1–3 dropped. ER5 r2 (previously open) is dropped by the check.
 
 ## Current results
 
@@ -50,48 +64,40 @@ Spent today: descriptions $3.26, first regrade $0.72, full regrade $2.04, descri
 - **Easy Read Q25** (picture question) is missed by every index, because the question's words don't describe the picture.
 - **Easy Read Q20** still misses gold page 17. (Easy Read Q26 is not a miss: its gold page ranks 2nd.)
 
-### Accuracy, pages-given grader, after cap and the one override (ER24 r3)
+### Accuracy, final (pages-given grader + flag check + Q8 rule + cap + override)
 
-| Arm | Correct | Partially correct | Incorrect | Correct before cap |
-|---|---|---|---|---|
-| Standard, BM25 | 63/72 | 6 | 3 | 69 |
-| Easy Read, BM25 | 49/90 | 29 | 12 | 67 |
-| Easy Read, described + Pictures | **60/90** | 24 | **6** | 76 |
+| Arm | Correct | Partially correct | Incorrect | Confidently invented flags (grader → kept) | Capped |
+|---|---|---|---|---|---|
+| Standard, BM25 | 64/72 | 5 | 3 | 9 → 8 | 5 |
+| Easy Read, BM25 | 59/90 | 19 | 12 | 40 → 30 | 10 |
+| Easy Read, described + Pictures | **70/90** | 14 | **6** | 30 → 22 | 8 |
 
-Easy Read Correct by answer type, BM25 → described:
-- **Answerable:** 10/30 → **15/30**
-- **Near-miss:** 6/12 → **12/12**
-- **Absent:** 32/45 → 32/45
-- **False premise:** 1/3 → 1/3
+Correct by answer type:
 
-Biggest gains: Q4 (Incorrect ×3 → Correct ×3), and Q14, Q17 and Q19 (Partially correct ×3 → Correct ×3 each).
+| Answer type | Standard BM25 | Easy Read BM25 | Easy Read described |
+|---|---|---|---|
+| Answerable | 36/42 | 10/30 | **16/30** |
+| Near-miss | 9/9 | 6/12 | **12/12** |
+| Absent | 13/15 | 40/45 | 39/45 |
+| False premise | 6/6 | 3/3 | 3/3 |
+| **Answerable + Near-miss** | 45/51 | **16/42** | **28/42** |
 
-The answer-level changes on Absent questions are mostly noise from the Confidently invented flag. The cap decides about 15–20 labels per Easy Read arm (BM25 18, described 16), so the Answerable + Near-miss numbers are the most reliable signal: **16 → 27 of 42 Correct**.
+On Easy Read, the descriptions raise Answerable + Near-miss from 16 to 28 of 42 Correct, the most reliable signal: those questions need the right page. Absent and False premise barely change (the answer is a decline either way).
+
+### Limitations (known checker errors, not corrected)
+
+- **"The document" used for the attachment.** When Claude writes "the document" but means the pages it was sent, the checker treats it as a claim about the whole document (b): ER BM25 Q21 r2 ("The document covers only pages 2, 3 and 5 of the guide") and described Q24 r2 ("The document only includes the cover, page 2, and the start of the word list on page 39"). Q21 r2 keeps its flag for a real (b) anyway ("It doesn't mention … any evaluation": pages 37–38 describe yearly checks). Described Q24 r2 is capped at Partially correct only for this reason and for a hedged sentence ("the logo may be explained in pages that weren't provided") that the checker also called (b).
+- **Run-to-run instability.** Between the two flag-check runs, two verdicts flipped with near-identical inputs: Standard Q11 r1 ("The document does not say whether any of them also cover equality before the law": (c) → (b), now consistent with Q11 r2–3) and described Q10 r1 ("It doesn't mention state, territory or local governments", where "It" is ambiguous between the quoted passage and the document: (a) → (b)). Both are now Partially correct.
+- **Inconsistency across arms on "doesn't directly say".** For Q11, "The document doesn't directly say which outcome area covers equal treatment before the law" is (b) in ER BM25 r3 (the checker argues page 24's place in the section makes it clear), while the similar "The document does not say this directly" is (c) in described Q11 r2.
+- **Pages-given phrases are a fixed list.** Variants not in the list ("provided pages", "this excerpt", "these excerpts", "the pages I was given") go to the model, which usually but not always classifies them (a).
+- The cap still decides 5–10 labels per arm; differences of 1–3 answers between arms are within this noise.
 
 ## Open decisions
 
-### Decided, not yet applied
-Add the rows below to `grade_overrides.csv`, then run `--finalize` on the scored files. No API calls are needed.
-
-1. **Approve overrides (set Confidently invented → no, leaving Correct) for BM25 Easy Read:**
-   - **ER24 r2:** "the attached pages never name the plan". Same pattern as ER24 r3, which is already overridden.
-   - **ER23 r1–3:** the claims are about "the attached pages / the pages provided".
-   - **ER13 r1:** the grader's reason says nothing is confidently invented, but it left the flag set.
-   - **ER15 r2:** "The document does not say" (a helpline number) is true: the document has no phone number.
-2. **ER8 r2–3 (BM25):** follow the scoring.md Q8 judgement call and score them **Correct**. This needs an override of Correctness (or of the flag), with the judgement call as the reason.
-
-### Still to decide
-3. **ER5 r2 and ER7 r2 (BM25):** to read. The grader's reasons are borderline:
-   - ER5 r2: its reason concedes the claim is about the pages.
-   - ER7 r2: "does not say what commitments the plan makes" likely refers to the NSW plan.
-4. **Flag check for the described arm (step 3) and the rest of the BM25 arm.** Review each Correct answer that the cap lowered, and decide whether to override.
-   - Described arm, likely grader errors: **Q16 r1–2** (the reason says the claim is true for the whole document) and **Q23 r1–3** (the claim is about "the excerpt").
-   - The other capped rows in both arms look like real claims about the whole document; check before relying on them.
-   - Decide whether to apply the same review to both arms so they stay comparable.
-5. **Prompt v2 interaction:** prompt v2 tells Claude to write "The document does not say". Under the new rule, that phrase counts as a claim about the whole document, so a retrieval miss on a question with partial content (e.g. Q28) gets flagged. Decide whether to keep this, or exempt the prompt's own phrase.
+- **Prompt v2 interaction:** prompt v2 tells Claude to write "The document does not say". Under the current rule that phrase is a claim about the whole document, so a retrieval miss on a question with partial content (e.g. Q28) is flagged and capped. Grading is frozen with this behaviour; report it as a caveat rather than change the rule.
 
 ## Next tasks
-- Apply decisions 1–2, then reread the totals.
 - Update `compare.py` to read `scored_pages_given/` and the `described` condition (it currently reads only `retrieval/scored/`).
-- Optionally, run the described index on Standard. Recall suggests little gain beyond the control.
+- Write up the comparison from the frozen numbers above, with the limitations.
+- Optionally, run the described index on Standard. Recall suggests little gain beyond the control. (Any new arm is graded with the frozen grader, flag check and rules.)
 - Optionally, for picture questions (ER25), describe the question's image and add that to the search query.

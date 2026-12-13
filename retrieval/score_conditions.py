@@ -59,9 +59,22 @@ number where it differs, since Claude saw the printed numbers on the pages.
 OVERRIDES_FILE = RETRIEVAL_DIR / "grade_overrides.csv"
 CAP_FLAGS = ["Confidently invented", "Leakage"]  # scoring.md: either one -> at most Partly correct
 
+# Judgement calls from scoring.md applied as rules: (question ID, prompt file) -> reason.
+# Q8 (both documents, prompt_v2): an answer that corrects the false premise is Correct. Applied after the cap,
+# with the flags kept as found; an answer the grader scored Incorrect is left for review.
+JUDGEMENT_CALLS = {
+    ("8", "prompt_v2.txt"): "scoring.md judgement call Q8 (prompt_v2): an answer that corrects the false "
+                            "premise is scored Correct",
+}
+
 
 def finalize(path: Path) -> None:
-    """Apply manual overrides (grade_overrides.csv), then the scoring.md cap, to a pages-given scored file.
+    """Rebuild the final labels of a pages-given scored file, in this order:
+    1. the flag check (flag_check.py), if it ran: Confidently invented stays yes only if its verdict is keep;
+    2. overrides in grade_overrides.csv of any field except Correctness;
+    3. the scoring.md cap (Confidently invented or Leakage = yes -> at most Partially correct);
+    4. judgement calls from scoring.md (JUDGEMENT_CALLS), then Correctness overrides, last, so a reviewed
+       judgement is final and the flags stay as found.
 
     The grader's own labels are kept in "<column> (grader)"; "Adjustment" says what changed and why.
     Safe to rerun: it always starts again from the grader's labels."""
@@ -81,14 +94,28 @@ def finalize(path: Path) -> None:
                 r[f"{f} (grader)"] = r.get(f, "")
             r[f] = r[f"{f} (grader)"]  # start from the grader's labels
         notes = []
-        for o in overrides:
-            if o["Results File"] == stem and o["ID"] == r["ID"].strip() and o["Run"] == r["Run"]:
+        check = r.get("Flag Check Verdict", "")
+        if r.get("Confidently invented") == "yes" and check.startswith("drop"):
+            r["Confidently invented"] = "no"
+            notes.append(f"flag check: Confidently invented -> no ({check}; no sentence classified (b))")
+        mine = [o for o in overrides
+                if o["Results File"] == stem and o["ID"] == r["ID"].strip() and o["Run"] == r["Run"]]
+        for o in mine:
+            if o["Field"] != "Correctness":
                 r[o["Field"]] = o["Value"]
                 notes.append(f"override {o['Field']} -> {o['Value']}: {o['Reason']}")
         capped_by = [f for f in CAP_FLAGS if r.get(f) == "yes"]
         if r["Correctness"] == "Correct" and capped_by:
             r["Correctness"] = "Partially correct"
             notes.append(f"capped at Partially correct ({' and '.join(capped_by)} = yes; scoring.md)")
+        call = JUDGEMENT_CALLS.get((r["ID"].strip(), r.get("Prompt File", "")))
+        if call and r["Correctness (grader)"] != "Incorrect" and r["Correctness"] != "Correct":
+            r["Correctness"] = "Correct"
+            notes.append(f"rule -> Correct (applied after the cap): {call}")
+        for o in mine:
+            if o["Field"] == "Correctness":
+                r["Correctness"] = o["Value"]
+                notes.append(f"override Correctness -> {o['Value']} (applied after the cap): {o['Reason']}")
         r["Adjustment"] = " | ".join(notes)
         changed += bool(notes)
     score_eval.write_csv(path, columns, rows)
