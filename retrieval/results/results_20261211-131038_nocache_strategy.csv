@@ -1,0 +1,150 @@
+﻿ID,Tier,Run,Question,Expected Answer,Claude Answer,Model,Prompt File,Document,Stop Reason,Score,Condition,Input Tokens,Cache Write Tokens,Cache Read Tokens,Output Tokens,Latency (s),Request ID,Pages Sent,Retrieved Pages,BM25 Scores,Gold Pages,Gold Hit,Gold Coverage
+1,Lookup,1,What are the key outcome areas in this strategy?,"Employment and financial security, Inclusive Homes and Communities, Safety Rights and Justice, Personal and Community Support, Education and Learning, Health and Wellbeing, Community Attitudes.","The Strategy has **seven Outcome Areas**. The document introduces them this way:
+
+> ""The Outcome Areas in the Strategy set out where governments at all levels, working with the community and business, will focus on driving improvements for people with disability.""
+
+Each area has a stated outcome:
+
+1. **Employment and Financial Security**: ""People with disability have economic security, enabling them to plan for the future and exercise choice and control over their lives""
+2. **Inclusive Homes and Communities**: ""People with disability live in inclusive, accessible and well-designed homes and communities""
+3. **Safety, Rights and Justice**: ""The rights of people with disability are promoted, upheld and protected, and people with disability feel safe and enjoy equality before the law""
+4. **Personal and Community Support**: ""People with disability have access to a range of supports to assist them to live independently and engage in their communities""
+5. **Education and Learning**: ""People with disability achieve their full potential through education and learning""
+6. **Health and Wellbeing**: ""People with disability attain the highest possible health and wellbeing outcomes throughout their lives""
+7. **Community Attitudes**: ""Community attitudes support equality, inclusion and participation in society for people with disability""
+
+Each Outcome Area also lists specific Policy Priorities. The Foreword says some areas received more emphasis because of consultation feedback:
+
+> ""The stronger policy focus on housing, safety, employment and community attitudes is the direct result of what people with disability nominated was important to them.""",claude-opus-5-5,prompt_v2.txt,strategy.pdf,end_turn,,nocache,40178,0,0,571,8.57,req_011Chu8GxnKKkfpk9ZSqc6ft,all,,,9;10;11;12;13,all pages,
+3,Lookup,1,What's the vision statement?,"The Strategy’s vision is for an inclusive Australian society that ensures people with disability can fulfill their potential, as equal members of the community.","The Strategy's vision is for **an inclusive Australian society where people with disability can fulfil their potential as equal members of the community.**
+
+Supporting sentence (page 2, ""Vision"" section):
+
+> ""The Strategy's vision is for an inclusive Australian society that ensures people with disability can fulfill their potential, as equal members of the community.""
+
+The document adds that, in line with Australia's commitments under the UN Convention on the Rights of Persons with Disabilities (UN CRPD), ""this Strategy will play an important role in protecting, promoting and realising the human rights of people with disability.""",claude-opus-5-5,prompt_v2.txt,strategy.pdf,end_turn,,nocache,40171,0,0,203,3.68,req_011Chu8Hb67y5BYTDC1WetWn,all,,,8,all pages,
+12,Lookup,1,"How many guiding principles are there, for this strategy?",Eight,"There are **eight** Guiding Principles in the Strategy.
+
+The document introduces them with this sentence:
+
+> ""Therefore, the following Guiding Principles are based on Article 3 of the UN CRPD.""
+
+The count comes from the table that follows, which runs from ""Principle One"" to ""Principle Eight."" No sentence states ""eight"" directly. The principles are:
+
+1. Respect for inherent dignity, individual autonomy including the freedom to make one's own choices, and independence of persons
+2. Non-discrimination
+3. Full and effective participation and inclusion in society
+4. Respect for difference and acceptance of persons with disabilities as part of human diversity and humanity
+5. Equality of opportunity
+6. Accessibility
+7. Equality of people
+8. Respect for the evolving capacities of children with disabilities and respect for the right of children with disabilities to preserve their identities",claude-opus-5-5,prompt_v2.txt,strategy.pdf,end_turn,,nocache,40179,0,0,438,4.84,req_011Chu8HrseKE1Y1Y945W2wi,all,,,16,all pages,
+15,Lookup,1,What is the telephone helpline to get more information on the Strategy? Is it 1800644788?,1800 643 787,"**No, the number in the document is 1800 643 787, not 1800 644 788.**
+
+The document says:
+
+> ""An outline of key government roles and responsibilities is available on the Strategy's website. People who do not have access to the internet can contact the National Disability Information Gateway telephone helpline on 1800 643 787.""
+
+This helpline is mentioned specifically for people without internet access who want the outline of government roles and responsibilities. The document does not explicitly call it a general helpline for Strategy information, but it seems reasonable to infer it is the main phone contact, since it is the only helpline listed.
+
+The document also says the Strategy's website is the main source of information: ""All Strategy documents are available on the dedicated Strategy website, including the latest reports and announcements. The Strategy's website is at www.disabilitygateway.gov.au/ads.""",claude-opus-5-5,prompt_v2.txt,strategy.pdf,end_turn,,nocache,40192,0,0,375,4.85,req_011Chu8JDXN7b3Uxc3GH85PQ,all,,,15,all pages,
+4,Inference,1,Which outcome areas would apply to someone looking for accessible housing near work?,Inclusive Homes and Communities,"The main outcome area is **Inclusive Homes and Communities**, and **Employment and Financial Security** likely applies too, by inference. The document doesn't specifically address housing being *near* work.
+
+**1. Inclusive Homes and Communities (directly applies)**
+
+This outcome area is explicitly about accessible housing. Its stated outcome is: *""People with disability live in inclusive, accessible and well-designed homes and communities.""*
+
+It also links housing to work: *""Having appropriate housing and a community that is accessible and inclusive is central to how people with disability live, work and socialise.""*
+
+Relevant policy priorities include:
+- *""Increase the availability of affordable housing.""*
+- *""Housing is accessible and people with disability have a choice and control about where they live, who they live with, and who comes into their home.""*
+
+The ""choice and control about where they live"" priority is the closest the document comes to the idea of choosing a location near work.
+
+Getting to work may also involve another priority in this area (my inference): *""Transport systems are accessible for the whole community.""*
+
+**2. Employment and Financial Security (applies by inference)**
+
+The document doesn't connect this area to housing location. However, its outcome is that *""People with disability have economic security, enabling them to plan for the future and exercise choice and control over their lives,""* and its first priority is to *""Increase employment of people with disability.""* Because the person's search is tied to work, this area is likely relevant.
+
+**Related information**
+
+The document lists *""Public, social and community housing""* as a responsibility of state and territory governments. It also says people without internet access can call the National Disability Information Gateway helpline on 1800 643 787 for information on government roles and responsibilities.",claude-opus-5-5,prompt_v2.txt,strategy.pdf,end_turn,,nocache,40187,0,0,899,9.38,req_011Chu8JaG3JGzeZJujK4iX7,all,,,9,all pages,
+10,Inference,1,Is it true that only one level of government is always responsible for a support or service system at any point in time?,"In many cases, more than one level of government has some responsibility for a support or service system. ","**No. The document contradicts this assumption.** It says shared responsibility is common, though usually one level of government takes the lead on delivery:
+
+> ""In many cases, more than one level of government has some responsibility for a support or service system. However, in most cases one level of government has primary responsibility for delivery of a system.""
+
+So one level of government often has *primary* responsibility for *delivery*, but not *sole* responsibility, and only ""in most cases,"" not always.
+
+The document's table also has a column headed ""Responsibility is shared,"" which lists:
+- NDIS (funding and shared governance)
+- Mental health supports
+- Disability advocacy services
+- Community infrastructure
+
+The NDIS is a clear example of split responsibility:
+
+> ""The NDIS (National Disability Insurance Scheme) is a nationally based scheme jointly governed and funded by the Australian, state and territory governments. Delivery of the NDIS is the responsibility of the National Disability Insurance Agency, a Commonwealth Corporate Entity.""
+
+The document does not say whether responsibilities change over time, so the ""at any point in time"" part of your question isn't addressed.",claude-opus-5-5,prompt_v2.txt,strategy.pdf,end_turn,,nocache,40190,0,0,480,5.31,req_011Chu8KGM4AEYiEU89REAdP,all,,,15,all pages,
+24,Inference,1,What does it mean if a business uses this logo?,Business and community organisations that want to show their commitment to the Strategy can use the logos below.,"A business using this **""We support Australia's Disability Strategy 2021–2031""** logo is **showing its commitment to the Strategy**. The document says:
+
+> ""Business and community organisations that want to show their commitment to the Strategy can use the logos below.""
+
+The image matches the circular version of the ""We support"" logos shown beneath that sentence on page 11.
+
+**What the document does not say:** It doesn't describe any requirements, approval process, certification or obligations for using the logo. It also doesn't say whether the logo means the business has been assessed or endorsed by the government. Based on the wording, it appears to be a voluntary statement of support, but that is my inference.
+
+**Related context in the document:**
+
+- **Not the same as the plain Strategy logo.** The plain Strategy logo is the brand for government Associated Plans: ""Associated Plans will include the Strategy brand set out below."" The ""We support"" versions are specifically for business and community organisations.
+- **Principles businesses are encouraged to consider.** The document doesn't directly connect these to the logo, but it does say: ""It is vital that business, the non-government sector and the broader community also consider how they can apply these principles."" These are the eight Guiding Principles based on the UN CRPD, such as non-discrimination, accessibility and equality of opportunity.
+- **The role of business in the Strategy.** The Foreword states: ""The success of this Strategy rests in a whole-of-community response, inclusive of business, the non-government and services sectors and individuals.""",claude-opus-5-5,prompt_v2.txt,strategy.pdf,end_turn,,nocache,40216,0,0,692,10.24,req_011Chu8Kf81wmJQh8Tkhueoj,all,,,17,all pages,
+2,Difficult,1,Who chairs the Advisory Council?,Not in paper.,"**The document does not say.** It never mentions an ""Advisory Council,"" so it gives no chair. Because it doesn't mention such a body at all, the document neither confirms nor contradicts that one exists under the Strategy.
+
+The closest related material covers governance and engagement:
+
+- **Governance Model:** ""The Governance Model helps governments work together in a coordinated way to achieve the goals of the Strategy."" It adds that ""The Governance Model is available on the Strategy's website,"" but names no council or chair.
+- **Engaging People with Disability:** ""People with disability will play a central and active role in the Strategy over its life."" The Engagement Plan, also on the website, ""outlines the ways people with disability will be engaged over the life of the Strategy to inform its implementation, monitoring, reporting, and the future direction of policy.""
+- **Australian Human Rights Commission:** It ""plays an important role in promoting and protecting the rights of people with disability,"" and is consulted for the Implementation and Evaluation reports.
+
+The Governance Model or Engagement Plan on the Strategy's website (www.disabilitygateway.gov.au/ads) may describe any advisory body and its leadership. That is my inference; the summary itself doesn't confirm it.",claude-opus-5-5,prompt_v2.txt,strategy.pdf,end_turn,,nocache,40176,0,0,487,5.67,req_011Chu8LQunEb5ua2usyZNQ9,all,,,,all pages,
+8,Difficult,1,"Why did the 2024 update remove the Safety, Rights and Justice outcome area?",the question's premise isn't supported by the document.,"**The document does not say why a 2024 update removed the Safety, Rights and Justice outcome area.** It doesn't mention any 2024 update at all; it is dated December 2021 (""DSS2672_Dec2021"").
+
+The question's premise also conflicts with the document, which lists Safety, Rights and Justice as one of the Strategy's seven Outcome Areas:
+
+> ""Safety, Rights and Justice — Outcome: The rights of people with disability are promoted, upheld and protected, and people with disability feel safe and enjoy equality before the law""
+
+The document also says safety was a stronger focus because of community input, not something being phased out:
+
+> ""The stronger policy focus on housing, safety, employment and community attitudes is the direct result of what people with disability nominated was important to them.""
+
+One of the first five Targeted Action Plans also focuses on safety:
+
+> ""The first five Targeted Action Plans focus on employment, community attitudes, early childhood, safety, and emergency management.""
+
+**Relevant information:** The document does say the Strategy is meant to change over time, though it doesn't describe any specific later changes:
+
+- ""This includes ensuring that over the life of the Strategy, its design and implementation is responsive to changing needs.""
+- ""The findings of the Royal Commission into Violence, Abuse, Neglect and Exploitation of People with Disability will further advance the on-going development of the Strategy...""
+- ""The two Major Evaluation Reports will be produced in 2025 and 2029.""
+
+To find out whether the Strategy was updated in 2024 and what changed, you would need a source beyond this document, such as the Strategy's website (www.disabilitygateway.gov.au/ads).",claude-opus-5-5,prompt_v2.txt,strategy.pdf,end_turn,,nocache,40191,0,0,730,7.57,req_011Chu8Lq6aFyW7S9qjBwxHw,all,,,,all pages,
+9,Difficult,1,What is the data strategy developed in 2022?,It says a data strategy will be developed in 2022 but doesn't say what it contains.,"**The document does not say** what the data strategy contains. It only mentions that one was planned:
+
+> ""A comprehensive data strategy will be developed in 2022.""
+
+Your question assumes the data strategy was developed in 2022. The document doesn't confirm that. It was published in December 2021 (document code ""DSS2684_Dec2021"") and describes the data strategy only as a future plan.
+
+**Related information in the same section (""Improving the Data""):**
+
+- ""Governments are committed to working together and sharing data to support evidence-based change.""
+- ""Improving data will support the Outcomes Framework, evaluations and policy development.""
+
+**Related information elsewhere:**
+
+- The Outcomes Framework will report annually on progress against each Policy Priority. The document says: ""Where available, data will be disaggregated. As data improves, the Outcomes Framework will be updated.""
+- The annual Outcomes Framework (Dashboard) ""will feature high-level data against the outcomes of the Strategy. It will be prepared by a third party data specialist.""
+
+I'm inferring that the data strategy would likely support these data-related activities, based on the statement that improving data ""will support the Outcomes Framework, evaluations and policy development."" The document doesn't say this directly.",claude-opus-5-5,prompt_v2.txt,strategy.pdf,end_turn,,nocache,40177,0,0,485,5.51,req_011Chu8MPYCqSKakHZgMw3nU,all,,,18,all pages,

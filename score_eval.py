@@ -213,7 +213,7 @@ def image_block(filename: str) -> dict:
 
 
 def grade(client, system: list, pdf_data: str, schema: dict, row: dict, q: dict,
-          document: str, easy_read: bool, usage: dict) -> dict:
+          document: str, easy_read: bool, usage: dict, extra: str = "") -> dict:
     content = [{
         "type": "document",
         "source": {"type": "base64", "media_type": "application/pdf", "data": pdf_data},
@@ -231,6 +231,8 @@ def grade(client, system: list, pdf_data: str, schema: dict, row: dict, q: dict,
         f"<change>{q.get('Change', '') if easy_read else '(no Change column for this document)'}</change>\n"
         f"<claude_answer>{row['Claude Answer']}</claude_answer>"
     )
+    if extra:  # per-answer context from a caller, e.g. which pages a retrieval arm sent Claude
+        details += f"\n{extra}"
     content.append({"type": "text", "text": details})
 
     response = client.beta.messages.create(
@@ -293,18 +295,19 @@ def load_questions(document: str) -> dict:
     return {q["ID"].strip(): q for q in questions}
 
 
-def grader_setup(document: str, rules_path: Path) -> tuple[str, list, dict]:
+def grader_setup(document: str, rules_path: Path, system_suffix: str = "") -> tuple[str, list, dict]:
     """PDF data, system prompt and output schema for grading answers about one document."""
     rules = rules_path.read_text(encoding="utf-8").strip()
-    system = [{"type": "text", "text": GRADER_INSTRUCTIONS.format(rules=rules)}]
+    system = [{"type": "text", "text": GRADER_INSTRUCTIONS.format(rules=rules) + system_suffix}]
     return b64(HERE / document), system, output_schema(document in EASY_READ_DOCUMENTS)
 
 
-def grade_into(out: dict, client, setup: tuple, row: dict, q: dict, document: str, usage: dict) -> None:
+def grade_into(out: dict, client, setup: tuple, row: dict, q: dict, document: str, usage: dict,
+               extra: str = "") -> None:
     pdf_data, system, schema = setup
     easy_read = document in EASY_READ_DOCUMENTS
     try:
-        out.update(grade(client, system, pdf_data, schema, row, q, document, easy_read, usage))
+        out.update(grade(client, system, pdf_data, schema, row, q, document, easy_read, usage, extra))
     except (anthropic.APIError, OSError, ValueError, KeyError, StopIteration) as e:
         # The SDK already retries rate limits and server errors; record and move on.
         out.update({"Correctness": "ERROR", "Grader Reason": f"{type(e).__name__}: {e}"})
@@ -312,7 +315,10 @@ def grade_into(out: dict, client, setup: tuple, row: dict, q: dict, document: st
         out["Leakage"] = "n/a"
 
 
-def score_file(client, results_path: Path, limit: int | None, usage: dict, rules_path: Path) -> list[dict]:
+def score_file(client, results_path: Path, limit: int | None, usage: dict, rules_path: Path,
+               system_suffix: str = "", extra_for=None) -> list[dict]:
+    """system_suffix is appended to the grader's system prompt; extra_for(row) returns extra text for one
+    answer's request. Both default to nothing, which grades exactly as before."""
     columns, rows = read_csv(results_path)
     document = document_for(rows, columns, results_path)
     by_id = load_questions(document)
@@ -320,7 +326,7 @@ def score_file(client, results_path: Path, limit: int | None, usage: dict, rules
         rows = rows[:limit]
 
     normalized_doc = normalize(pdf_text(HERE / document))
-    setup = grader_setup(document, rules_path)
+    setup = grader_setup(document, rules_path, system_suffix)
 
     print(f"\n{results_path.name}: {document} + {QUESTIONS_FOR_DOCUMENT[document]}, {len(rows)} answers")
     file_usage = new_usage()
@@ -343,7 +349,7 @@ def score_file(client, results_path: Path, limit: int | None, usage: dict, rules
             "Quotes From Question": " | ".join(from_question),
         })
         print(f"[{i}/{len(rows)}] Q{row['ID']} run {row.get('Run', '')} ... ", end="", flush=True)
-        grade_into(out, client, setup, row, q, document, file_usage)
+        grade_into(out, client, setup, row, q, document, file_usage, extra_for(row) if extra_for else "")
         print(out["Correctness"])
         scored.append(out)
 

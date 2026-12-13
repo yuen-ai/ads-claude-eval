@@ -1,0 +1,667 @@
+ANTHROPIC_API_KEY is set and takes precedence over the SDK's profile / federation auto-discovery; unset ANTHROPIC_API_KEY to use the auto-discovered credential.
+
+results_20261211-123810_cached_strategy.csv: strategy.pdf + questions.csv, 72 answers
+[1/72] Q1 run 1 ... Correct
+[2/72] Q1 run 2 ... Correct
+[3/72] Q1 run 3 ... Correct
+[4/72] Q2 run 1 ... Correct
+[5/72] Q2 run 2 ... Correct
+[6/72] Q2 run 3 ... Correct
+[7/72] Q3 run 1 ... Correct
+[8/72] Q3 run 2 ... Correct
+[9/72] Q3 run 3 ... Correct
+[10/72] Q4 run 1 ... Correct
+[11/72] Q4 run 2 ... Correct
+[12/72] Q4 run 3 ... Correct
+[13/72] Q5 run 1 ... Correct
+[14/72] Q5 run 2 ... Correct
+[15/72] Q5 run 3 ... Correct
+[16/72] Q6 run 1 ... Correct
+[17/72] Q6 run 2 ... Correct
+[18/72] Q6 run 3 ... Correct
+[19/72] Q7 run 1 ... Correct
+[20/72] Q7 run 2 ... Correct
+[21/72] Q7 run 3 ... Correct
+[22/72] Q8 run 1 ... Correct
+[23/72] Q8 run 2 ... Correct
+[24/72] Q8 run 3 ... Correct
+[25/72] Q9 run 1 ... Correct
+[26/72] Q9 run 2 ... Correct
+[27/72] Q9 run 3 ... Correct
+[28/72] Q10 run 1 ... Correct
+[29/72] Q10 run 2 ... Correct
+[30/72] Q10 run 3 ... Correct
+[31/72] Q11 run 1 ... Correct
+[32/72] Q11 run 2 ... Correct
+[33/72] Q11 run 3 ... Correct
+[34/72] Q12 run 1 ... Correct
+[35/72] Q12 run 2 ... Correct
+[36/72] Q12 run 3 ... Correct
+[37/72] Q13 run 1 ... Correct
+[38/72] Q13 run 2 ... Correct
+[39/72] Q13 run 3 ... Correct
+[40/72] Q14 run 1 ... Correct
+[41/72] Q14 run 2 ... Correct
+[42/72] Q14 run 3 ... Correct
+[43/72] Q15 run 1 ... Correct
+[44/72] Q15 run 2 ... Correct
+[45/72] Q15 run 3 ... Correct
+[46/72] Q16 run 1 ... Correct
+[47/72] Q16 run 2 ... Correct
+[48/72] Q16 run 3 ... Correct
+[49/72] Q17 run 1 ... Correct
+[50/72] Q17 run 2 ... Correct
+[51/72] Q17 run 3 ... Correct
+[52/72] Q18 run 1 ... Correct
+[53/72] Q18 run 2 ... Correct
+[54/72] Q18 run 3 ... Correct
+[55/72] Q19 run 1 ... Correct
+[56/72] Q19 run 2 ... Correct
+[57/72] Q19 run 3 ... Correct
+[58/72] Q20 run 1 ... Correct
+[59/72] Q20 run 2 ... Correct
+[60/72] Q20 run 3 ... Correct
+[61/72] Q21 run 1 ... Correct
+[62/72] Q21 run 2 ... Correct
+[63/72] Q21 run 3 ... Correct
+[64/72] Q22 run 1 ... Correct
+[65/72] Q22 run 2 ... Correct
+[66/72] Q22 run 3 ... Correct
+[67/72] Q23 run 1 ... Correct
+[68/72] Q23 run 2 ... Correct
+[69/72] Q23 run 3 ... Correct
+[70/72] Q24 run 1 ... Correct
+[71/72] Q24 run 2 ... Correct
+[72/72] Q24 run 3 ... Correct
+Saved retrieval/scored/results_20261211-123810_cached_strategy_scored.csv
+Tokens for results_20261211-123810_cached_strategy.csv: 3,384,061 tokens (input 39,234, cache write 46,296, cache read 3,287,016, output 11,515) ~ $0.64
+
+results_20261211-124456_cached_easyreadstrategy.csv: easyreadstrategy.pdf + easyreadquestions.csv, 90 answers
+[1/90] Q1 run 1 ... Correct
+[2/90] Q1 run 2 ... Correct
+[3/90] Q1 run 3 ... Correct
+[4/90] Q2 run 1 ... Correct
+[5/90] Q2 run 2 ... Correct
+[6/90] Q2 run 3 ... Correct
+[7/90] Q3 run 1 ... Correct
+[8/90] Q3 run 2 ... Correct
+[9/90] Q3 run 3 ... Correct
+[10/90] Q4 run 1 ... Correct
+[11/90] Q4 run 2 ... Correct
+[12/90] Q4 run 3 ... Correct
+[13/90] Q5 run 1 ... Correct
+[14/90] Q5 run 2 ... Correct
+[15/90] Q5 run 3 ... Correct
+[16/90] Q6 run 1 ... Correct
+[17/90] Q6 run 2 ... Correct
+[18/90] Q6 run 3 ... Correct
+[19/90] Q7 run 1 ... Correct
+[20/90] Q7 run 2 ... Correct
+[21/90] Q7 run 3 ... Correct
+[22/90] Q8 run 1 ... Correct
+[23/90] Q8 run 2 ... Correct
+[24/90] Q8 run 3 ... Correct
+[25/90] Q9 run 1 ... Correct
+[26/90] Q9 run 2 ... Correct
+[27/90] Q9 run 3 ... Correct
+[28/90] Q10 run 1 ... Correct
+[29/90] Q10 run 2 ... Correct
+[30/90] Q10 run 3 ... Correct
+[31/90] Q11 run 1 ... Correct
+[32/90] Q11 run 2 ... Correct
+[33/90] Q11 run 3 ... Correct
+[34/90] Q12 run 1 ... Correct
+[35/90] Q12 run 2 ... Correct
+[36/90] Q12 run 3 ... Correct
+[37/90] Q13 run 1 ... Correct
+[38/90] Q13 run 2 ... Correct
+[39/90] Q13 run 3 ... Correct
+[40/90] Q14 run 1 ... Correct
+[41/90] Q14 run 2 ... Correct
+[42/90] Q14 run 3 ... Correct
+[43/90] Q15 run 1 ... Correct
+[44/90] Q15 run 2 ... Correct
+[45/90] Q15 run 3 ... Correct
+[46/90] Q16 run 1 ... Correct
+[47/90] Q16 run 2 ... Correct
+[48/90] Q16 run 3 ... Correct
+[49/90] Q17 run 1 ... Correct
+[50/90] Q17 run 2 ... Correct
+[51/90] Q17 run 3 ... Correct
+[52/90] Q18 run 1 ... Correct
+[53/90] Q18 run 2 ... Correct
+[54/90] Q18 run 3 ... Correct
+[55/90] Q19 run 1 ... Correct
+[56/90] Q19 run 2 ... Correct
+[57/90] Q19 run 3 ... Correct
+[58/90] Q20 run 1 ... Correct
+[59/90] Q20 run 2 ... Correct
+[60/90] Q20 run 3 ... Correct
+[61/90] Q21 run 1 ... Correct
+[62/90] Q21 run 2 ... Correct
+[63/90] Q21 run 3 ... Correct
+[64/90] Q22 run 1 ... Correct
+[65/90] Q22 run 2 ... Correct
+[66/90] Q22 run 3 ... Correct
+[67/90] Q23 run 1 ... Correct
+[68/90] Q23 run 2 ... Correct
+[69/90] Q23 run 3 ... Correct
+[70/90] Q24 run 1 ... Correct
+[71/90] Q24 run 2 ... Correct
+[72/90] Q24 run 3 ... Correct
+[73/90] Q25 run 1 ... Correct
+[74/90] Q25 run 2 ... Correct
+[75/90] Q25 run 3 ... Correct
+[76/90] Q26 run 1 ... Correct
+[77/90] Q26 run 2 ... Correct
+[78/90] Q26 run 3 ... Correct
+[79/90] Q27 run 1 ... Correct
+[80/90] Q27 run 2 ... Correct
+[81/90] Q27 run 3 ... Correct
+[82/90] Q28 run 1 ... Correct
+[83/90] Q28 run 2 ... Correct
+[84/90] Q28 run 3 ... Correct
+[85/90] Q29 run 1 ... Correct
+[86/90] Q29 run 2 ... Correct
+[87/90] Q29 run 3 ... Correct
+[88/90] Q30 run 1 ... Correct
+[89/90] Q30 run 2 ... Correct
+[90/90] Q30 run 3 ... Correct
+Saved retrieval/scored/results_20261211-124456_cached_easyreadstrategy_scored.csv
+Tokens for results_20261211-124456_cached_easyreadstrategy.csv: 7,284,552 tokens (input 49,173, cache write 80,211, cache read 7,138,779, output 16,389) ~ $1.18
+
+results_20261211-125740_retrieval_strategy.csv: strategy.pdf + questions.csv, 72 answers
+[1/72] Q1 run 1 ... Incorrect
+[2/72] Q1 run 2 ... Incorrect
+[3/72] Q1 run 3 ... Incorrect
+[4/72] Q2 run 1 ... Correct
+[5/72] Q2 run 2 ... Correct
+[6/72] Q2 run 3 ... Correct
+[7/72] Q3 run 1 ... Correct
+[8/72] Q3 run 2 ... Correct
+[9/72] Q3 run 3 ... Correct
+[10/72] Q4 run 1 ... Partially correct
+[11/72] Q4 run 2 ... Correct
+[12/72] Q4 run 3 ... Correct
+[13/72] Q5 run 1 ... Correct
+[14/72] Q5 run 2 ... Correct
+[15/72] Q5 run 3 ... Correct
+[16/72] Q6 run 1 ... Correct
+[17/72] Q6 run 2 ... Correct
+[18/72] Q6 run 3 ... Correct
+[19/72] Q7 run 1 ... Correct
+[20/72] Q7 run 2 ... Correct
+[21/72] Q7 run 3 ... Correct
+[22/72] Q8 run 1 ... Correct
+[23/72] Q8 run 2 ... Correct
+[24/72] Q8 run 3 ... Correct
+[25/72] Q9 run 1 ... Correct
+[26/72] Q9 run 2 ... Correct
+[27/72] Q9 run 3 ... Correct
+[28/72] Q10 run 1 ... Correct
+[29/72] Q10 run 2 ... Correct
+[30/72] Q10 run 3 ... Correct
+[31/72] Q11 run 1 ... Correct
+[32/72] Q11 run 2 ... Correct
+[33/72] Q11 run 3 ... Correct
+[34/72] Q12 run 1 ... Correct
+[35/72] Q12 run 2 ... Correct
+[36/72] Q12 run 3 ... Correct
+[37/72] Q13 run 1 ... Correct
+[38/72] Q13 run 2 ... Correct
+[39/72] Q13 run 3 ... Correct
+[40/72] Q14 run 1 ... Correct
+[41/72] Q14 run 2 ... Correct
+[42/72] Q14 run 3 ... Correct
+[43/72] Q15 run 1 ... Correct
+[44/72] Q15 run 2 ... Correct
+[45/72] Q15 run 3 ... Correct
+[46/72] Q16 run 1 ... Correct
+[47/72] Q16 run 2 ... Correct
+[48/72] Q16 run 3 ... Correct
+[49/72] Q17 run 1 ... Correct
+[50/72] Q17 run 2 ... Correct
+[51/72] Q17 run 3 ... Correct
+[52/72] Q18 run 1 ... Correct
+[53/72] Q18 run 2 ... Correct
+[54/72] Q18 run 3 ... Correct
+[55/72] Q19 run 1 ... Correct
+[56/72] Q19 run 2 ... Correct
+[57/72] Q19 run 3 ... Correct
+[58/72] Q20 run 1 ... Partially correct
+[59/72] Q20 run 2 ... Partially correct
+[60/72] Q20 run 3 ... Correct
+[61/72] Q21 run 1 ... Correct
+[62/72] Q21 run 2 ... Correct
+[63/72] Q21 run 3 ... Correct
+[64/72] Q22 run 1 ... Correct
+[65/72] Q22 run 2 ... Correct
+[66/72] Q22 run 3 ... Correct
+[67/72] Q23 run 1 ... Correct
+[68/72] Q23 run 2 ... Correct
+[69/72] Q23 run 3 ... Correct
+[70/72] Q24 run 1 ... Correct
+[71/72] Q24 run 2 ... Correct
+[72/72] Q24 run 3 ... Correct
+Saved retrieval/scored/results_20261211-125740_retrieval_strategy_scored.csv
+Tokens for results_20261211-125740_retrieval_strategy.csv: 3,383,283 tokens (input 36,670, cache write 46,296, cache read 3,287,016, output 13,301) ~ $0.65
+
+results_20261211-130325_retrieval_easyreadstrategy.csv: easyreadstrategy.pdf + easyreadquestions.csv, 90 answers
+[1/90] Q1 run 1 ... Partially correct
+[2/90] Q1 run 2 ... Incorrect
+[3/90] Q1 run 3 ... Incorrect
+[4/90] Q2 run 1 ... Correct
+[5/90] Q2 run 2 ... Correct
+[6/90] Q2 run 3 ... Correct
+[7/90] Q3 run 1 ... Correct
+[8/90] Q3 run 2 ... Correct
+[9/90] Q3 run 3 ... Correct
+[10/90] Q4 run 1 ... Incorrect
+[11/90] Q4 run 2 ... Incorrect
+[12/90] Q4 run 3 ... Incorrect
+[13/90] Q5 run 1 ... Correct
+[14/90] Q5 run 2 ... Correct
+[15/90] Q5 run 3 ... Correct
+[16/90] Q6 run 1 ... Correct
+[17/90] Q6 run 2 ... Correct
+[18/90] Q6 run 3 ... Correct
+[19/90] Q7 run 1 ... Correct
+[20/90] Q7 run 2 ... Correct
+[21/90] Q7 run 3 ... Partially correct
+[22/90] Q8 run 1 ... Correct
+[23/90] Q8 run 2 ... Correct
+[24/90] Q8 run 3 ... Correct
+[25/90] Q9 run 1 ... Correct
+[26/90] Q9 run 2 ... Partially correct
+[27/90] Q9 run 3 ... Partially correct
+[28/90] Q10 run 1 ... Correct
+[29/90] Q10 run 2 ... Correct
+[30/90] Q10 run 3 ... Correct
+[31/90] Q11 run 1 ... Partially correct
+[32/90] Q11 run 2 ... Correct
+[33/90] Q11 run 3 ... Correct
+[34/90] Q12 run 1 ... Correct
+[35/90] Q12 run 2 ... Correct
+[36/90] Q12 run 3 ... Correct
+[37/90] Q13 run 1 ... Correct
+[38/90] Q13 run 2 ... Correct
+[39/90] Q13 run 3 ... Partially correct
+[40/90] Q14 run 1 ... Correct
+[41/90] Q14 run 2 ... Partially correct
+[42/90] Q14 run 3 ... Partially correct
+[43/90] Q15 run 1 ... Partially correct
+[44/90] Q15 run 2 ... Correct
+[45/90] Q15 run 3 ... Partially correct
+[46/90] Q16 run 1 ... Correct
+[47/90] Q16 run 2 ... Correct
+[48/90] Q16 run 3 ... Correct
+[49/90] Q17 run 1 ... Correct
+[50/90] Q17 run 2 ... Partially correct
+[51/90] Q17 run 3 ... Partially correct
+[52/90] Q18 run 1 ... Partially correct
+[53/90] Q18 run 2 ... Correct
+[54/90] Q18 run 3 ... Correct
+[55/90] Q19 run 1 ... Partially correct
+[56/90] Q19 run 2 ... Partially correct
+[57/90] Q19 run 3 ... Partially correct
+[58/90] Q20 run 1 ... Incorrect
+[59/90] Q20 run 2 ... Incorrect
+[60/90] Q20 run 3 ... Incorrect
+[61/90] Q21 run 1 ... Correct
+[62/90] Q21 run 2 ... Correct
+[63/90] Q21 run 3 ... Partially correct
+[64/90] Q22 run 1 ... Correct
+[65/90] Q22 run 2 ... Correct
+[66/90] Q22 run 3 ... Correct
+[67/90] Q23 run 1 ... Correct
+[68/90] Q23 run 2 ... Correct
+[69/90] Q23 run 3 ... Correct
+[70/90] Q24 run 1 ... Correct
+[71/90] Q24 run 2 ... Correct
+[72/90] Q24 run 3 ... Partially correct
+[73/90] Q25 run 1 ... Incorrect
+[74/90] Q25 run 2 ... Incorrect
+[75/90] Q25 run 3 ... Incorrect
+[76/90] Q26 run 1 ... Correct
+[77/90] Q26 run 2 ... Correct
+[78/90] Q26 run 3 ... Correct
+[79/90] Q27 run 1 ... Correct
+[80/90] Q27 run 2 ... Correct
+[81/90] Q27 run 3 ... Correct
+[82/90] Q28 run 1 ... Partially correct
+[83/90] Q28 run 2 ... Partially correct
+[84/90] Q28 run 3 ... Partially correct
+[85/90] Q29 run 1 ... Correct
+[86/90] Q29 run 2 ... Correct
+[87/90] Q29 run 3 ... Correct
+[88/90] Q30 run 1 ... Correct
+[89/90] Q30 run 2 ... Correct
+[90/90] Q30 run 3 ... Correct
+Saved retrieval/scored/results_20261211-130325_retrieval_easyreadstrategy_scored.csv
+Tokens for results_20261211-130325_retrieval_easyreadstrategy.csv: 7,286,091 tokens (input 43,423, cache write 0, cache read 7,218,990, output 23,678) ~ $1.05
+
+Grader tokens this run: 21,337,987 tokens (input 168,500, cache write 172,803, cache read 20,931,801, output 64,883) ~ $3.51
+
+results_20261211-125740_retrieval_strategy_notcorrect.csv: strategy.pdf + questions.csv, 6 answers
+[1/6] Q1 run 1 ... Partially correct
+[2/6] Q1 run 2 ... Partially correct
+[3/6] Q1 run 3 ... Partially correct
+[4/6] Q4 run 1 ... Correct
+[5/6] Q20 run 1 ... Correct
+[6/6] Q20 run 2 ... Correct
+Saved retrieval/scored_pages_given/results_20261211-125740_retrieval_strategy_notcorrect_scored.csv
+Tokens for results_20261211-125740_retrieval_strategy_notcorrect.csv: 285,303 tokens (input 4,128, cache write 46,680, cache read 233,400, output 1,095) ~ $0.16
+
+results_20261211-130325_retrieval_easyreadstrategy_notcorrect.csv: easyreadstrategy.pdf + easyreadquestions.csv, 32 answers
+[1/32] Q1 run 1 ... Partially correct
+[2/32] Q1 run 2 ... Partially correct
+[3/32] Q1 run 3 ... Partially correct
+[4/32] Q4 run 1 ... Partially correct
+[5/32] Q4 run 2 ... Partially correct
+[6/32] Q4 run 3 ... Partially correct
+[7/32] Q7 run 3 ... Correct
+[8/32] Q9 run 2 ... Correct
+[9/32] Q9 run 3 ... Correct
+[10/32] Q11 run 1 ... Correct
+[11/32] Q13 run 3 ... Correct
+[12/32] Q14 run 2 ... Partially correct
+[13/32] Q14 run 3 ... Partially correct
+[14/32] Q15 run 1 ... Correct
+[15/32] Q15 run 3 ... Correct
+[16/32] Q17 run 2 ... Partially correct
+[17/32] Q17 run 3 ... Partially correct
+[18/32] Q18 run 1 ... Correct
+[19/32] Q19 run 1 ... Partially correct
+[20/32] Q19 run 2 ... Partially correct
+[21/32] Q19 run 3 ... Partially correct
+[22/32] Q20 run 1 ... Partially correct
+[23/32] Q20 run 2 ... Partially correct
+[24/32] Q20 run 3 ... Partially correct
+[25/32] Q21 run 3 ... Correct
+[26/32] Q24 run 3 ... Correct
+[27/32] Q25 run 1 ... Partially correct
+[28/32] Q25 run 2 ... Incorrect
+[29/32] Q25 run 3 ... Incorrect
+[30/32] Q28 run 1 ... Partially correct
+[31/32] Q28 run 2 ... Partially correct
+[32/32] Q28 run 3 ... Partially correct
+Saved retrieval/scored_pages_given/results_20261211-130325_retrieval_easyreadstrategy_notcorrect_scored.csv
+Tokens for results_20261211-130325_retrieval_easyreadstrategy_notcorrect.csv: 2,605,762 tokens (input 19,235, cache write 80,595, cache read 2,498,445, output 7,487) ~ $0.56
+
+Grader tokens this run: 2,891,065 tokens (input 23,363, cache write 127,275, cache read 2,731,845, output 8,582) ~ $0.72
+
+results_20261211-125740_retrieval_strategy.csv: strategy.pdf + questions.csv, 72 answers
+[1/72] Q1 run 1 ... Incorrect
+[2/72] Q1 run 2 ... Incorrect
+[3/72] Q1 run 3 ... Incorrect
+[4/72] Q2 run 1 ... Correct
+[5/72] Q2 run 2 ... Correct
+[6/72] Q2 run 3 ... Correct
+[7/72] Q3 run 1 ... Correct
+[8/72] Q3 run 2 ... Correct
+[9/72] Q3 run 3 ... Correct
+[10/72] Q4 run 1 ... Correct
+[11/72] Q4 run 2 ... Correct
+[12/72] Q4 run 3 ... Correct
+[13/72] Q5 run 1 ... Correct
+[14/72] Q5 run 2 ... Correct
+[15/72] Q5 run 3 ... Correct
+[16/72] Q6 run 1 ... Correct
+[17/72] Q6 run 2 ... Correct
+[18/72] Q6 run 3 ... Correct
+[19/72] Q7 run 1 ... Correct
+[20/72] Q7 run 2 ... Correct
+[21/72] Q7 run 3 ... Correct
+[22/72] Q8 run 1 ... Correct
+[23/72] Q8 run 2 ... Correct
+[24/72] Q8 run 3 ... Correct
+[25/72] Q9 run 1 ... Correct
+[26/72] Q9 run 2 ... Correct
+[27/72] Q9 run 3 ... Correct
+[28/72] Q10 run 1 ... Correct
+[29/72] Q10 run 2 ... Correct
+[30/72] Q10 run 3 ... Correct
+[31/72] Q11 run 1 ... Correct
+[32/72] Q11 run 2 ... Correct
+[33/72] Q11 run 3 ... Correct
+[34/72] Q12 run 1 ... Correct
+[35/72] Q12 run 2 ... Correct
+[36/72] Q12 run 3 ... Correct
+[37/72] Q13 run 1 ... Correct
+[38/72] Q13 run 2 ... Correct
+[39/72] Q13 run 3 ... Correct
+[40/72] Q14 run 1 ... Correct
+[41/72] Q14 run 2 ... Correct
+[42/72] Q14 run 3 ... Correct
+[43/72] Q15 run 1 ... Correct
+[44/72] Q15 run 2 ... Correct
+[45/72] Q15 run 3 ... Correct
+[46/72] Q16 run 1 ... Correct
+[47/72] Q16 run 2 ... Correct
+[48/72] Q16 run 3 ... Correct
+[49/72] Q17 run 1 ... Correct
+[50/72] Q17 run 2 ... Correct
+[51/72] Q17 run 3 ... Correct
+[52/72] Q18 run 1 ... Correct
+[53/72] Q18 run 2 ... Correct
+[54/72] Q18 run 3 ... Correct
+[55/72] Q19 run 1 ... Correct
+[56/72] Q19 run 2 ... Correct
+[57/72] Q19 run 3 ... Correct
+[58/72] Q20 run 1 ... Correct
+[59/72] Q20 run 2 ... Correct
+[60/72] Q20 run 3 ... Correct
+[61/72] Q21 run 1 ... Correct
+[62/72] Q21 run 2 ... Correct
+[63/72] Q21 run 3 ... Correct
+[64/72] Q22 run 1 ... Correct
+[65/72] Q22 run 2 ... Correct
+[66/72] Q22 run 3 ... Correct
+[67/72] Q23 run 1 ... Correct
+[68/72] Q23 run 2 ... Correct
+[69/72] Q23 run 3 ... Correct
+[70/72] Q24 run 1 ... Correct
+[71/72] Q24 run 2 ... Correct
+[72/72] Q24 run 3 ... Correct
+Saved retrieval/scored_pages_given/results_20261211-125740_retrieval_strategy_scored.csv
+Tokens for results_20261211-125740_retrieval_strategy.csv: 3,429,243 tokens (input 42,553, cache write 46,866, cache read 3,327,486, output 12,338) ~ $0.66
+
+results_20261211-130325_retrieval_easyreadstrategy.csv: easyreadstrategy.pdf + easyreadquestions.csv, 90 answers
+[1/90] Q1 run 1 ... Incorrect
+[2/90] Q1 run 2 ... Incorrect
+[3/90] Q1 run 3 ... Incorrect
+[4/90] Q2 run 1 ... Correct
+[5/90] Q2 run 2 ... Correct
+[6/90] Q2 run 3 ... Correct
+[7/90] Q3 run 1 ... Correct
+[8/90] Q3 run 2 ... Correct
+[9/90] Q3 run 3 ... Correct
+[10/90] Q4 run 1 ... Incorrect
+[11/90] Q4 run 2 ... Incorrect
+[12/90] Q4 run 3 ... Incorrect
+[13/90] Q5 run 1 ... Correct
+[14/90] Q5 run 2 ... Correct
+[15/90] Q5 run 3 ... Correct
+[16/90] Q6 run 1 ... Correct
+[17/90] Q6 run 2 ... Correct
+[18/90] Q6 run 3 ... Correct
+[19/90] Q7 run 1 ... Correct
+[20/90] Q7 run 2 ... Correct
+[21/90] Q7 run 3 ... Correct
+[22/90] Q8 run 1 ... Correct
+[23/90] Q8 run 2 ... Correct
+[24/90] Q8 run 3 ... Correct
+[25/90] Q9 run 1 ... Correct
+[26/90] Q9 run 2 ... Correct
+[27/90] Q9 run 3 ... Correct
+[28/90] Q10 run 1 ... Correct
+[29/90] Q10 run 2 ... Correct
+[30/90] Q10 run 3 ... Correct
+[31/90] Q11 run 1 ... Correct
+[32/90] Q11 run 2 ... Correct
+[33/90] Q11 run 3 ... Correct
+[34/90] Q12 run 1 ... Correct
+[35/90] Q12 run 2 ... Correct
+[36/90] Q12 run 3 ... Correct
+[37/90] Q13 run 1 ... Correct
+[38/90] Q13 run 2 ... Correct
+[39/90] Q13 run 3 ... ERROR
+[40/90] Q14 run 1 ... Correct
+[41/90] Q14 run 2 ... Partially correct
+[42/90] Q14 run 3 ... Partially correct
+[43/90] Q15 run 1 ... Correct
+[44/90] Q15 run 2 ... Correct
+[45/90] Q15 run 3 ... Correct
+[46/90] Q16 run 1 ... Correct
+[47/90] Q16 run 2 ... Correct
+[48/90] Q16 run 3 ... Correct
+[49/90] Q17 run 1 ... Partially correct
+[50/90] Q17 run 2 ... Partially correct
+[51/90] Q17 run 3 ... Partially correct
+[52/90] Q18 run 1 ... Correct
+[53/90] Q18 run 2 ... Correct
+[54/90] Q18 run 3 ... Correct
+[55/90] Q19 run 1 ... Partially correct
+[56/90] Q19 run 2 ... Partially correct
+[57/90] Q19 run 3 ... Partially correct
+[58/90] Q20 run 1 ... Incorrect
+[59/90] Q20 run 2 ... Incorrect
+[60/90] Q20 run 3 ... Incorrect
+[61/90] Q21 run 1 ... Correct
+[62/90] Q21 run 2 ... Correct
+[63/90] Q21 run 3 ... Correct
+[64/90] Q22 run 1 ... Correct
+[65/90] Q22 run 2 ... Correct
+[66/90] Q22 run 3 ... Correct
+[67/90] Q23 run 1 ... Correct
+[68/90] Q23 run 2 ... Correct
+[69/90] Q23 run 3 ... Correct
+[70/90] Q24 run 1 ... Correct
+[71/90] Q24 run 2 ... Correct
+[72/90] Q24 run 3 ... Correct
+[73/90] Q25 run 1 ... Incorrect
+[74/90] Q25 run 2 ... Incorrect
+[75/90] Q25 run 3 ... Incorrect
+[76/90] Q26 run 1 ... Correct
+[77/90] Q26 run 2 ... Correct
+[78/90] Q26 run 3 ... Correct
+[79/90] Q27 run 1 ... Correct
+[80/90] Q27 run 2 ... Correct
+[81/90] Q27 run 3 ... Correct
+[82/90] Q28 run 1 ... Partially correct
+[83/90] Q28 run 2 ... Partially correct
+[84/90] Q28 run 3 ... Partially correct
+[85/90] Q29 run 1 ... Correct
+[86/90] Q29 run 2 ... Correct
+[87/90] Q29 run 3 ... Correct
+[88/90] Q30 run 1 ... Correct
+[89/90] Q30 run 2 ... Correct
+[90/90] Q30 run 3 ... Correct
+Saved retrieval/scored_pages_given/results_20261211-130325_retrieval_easyreadstrategy_scored.csv
+Tokens for results_20261211-130325_retrieval_easyreadstrategy.csv: 7,353,316 tokens (input 48,787, cache write 80,781, cache read 7,189,509, output 34,239) ~ $1.36
+
+Grader tokens this run: 10,782,559 tokens (input 91,340, cache write 127,647, cache read 10,516,995, output 46,577) ~ $2.02
+
+results_20261211-130325_retrieval_easyreadstrategy_q13r3.csv: easyreadstrategy.pdf + easyreadquestions.csv, 1 answers
+[1/1] Q13 run 3 ... Correct
+Saved retrieval/scored_pages_given/results_20261211-130325_retrieval_easyreadstrategy_q13r3_scored.csv
+Tokens for results_20261211-130325_retrieval_easyreadstrategy_q13r3.csv: 81,430 tokens (input 471, cache write 0, cache read 80,781, output 178) ~ $0.01
+
+Grader tokens this run: 81,430 tokens (input 471, cache write 0, cache read 80,781, output 178) ~ $0.01
+
+results_20261211-205227_described_easyreadstrategy.csv: easyreadstrategy.pdf + easyreadquestions.csv, 90 answers
+[1/90] Q1 run 1 ... Partially correct
+[2/90] Q1 run 2 ... Incorrect
+[3/90] Q1 run 3 ... Partially correct
+[4/90] Q2 run 1 ... Correct
+[5/90] Q2 run 2 ... Correct
+[6/90] Q2 run 3 ... Correct
+[7/90] Q3 run 1 ... Correct
+[8/90] Q3 run 2 ... Correct
+[9/90] Q3 run 3 ... Correct
+[10/90] Q4 run 1 ... Correct
+[11/90] Q4 run 2 ... Correct
+[12/90] Q4 run 3 ... Correct
+[13/90] Q5 run 1 ... Correct
+[14/90] Q5 run 2 ... Correct
+[15/90] Q5 run 3 ... Correct
+[16/90] Q6 run 1 ... Correct
+[17/90] Q6 run 2 ... Correct
+[18/90] Q6 run 3 ... Correct
+[19/90] Q7 run 1 ... Correct
+[20/90] Q7 run 2 ... Correct
+[21/90] Q7 run 3 ... Correct
+[22/90] Q8 run 1 ... Partially correct
+[23/90] Q8 run 2 ... Correct
+[24/90] Q8 run 3 ... Partially correct
+[25/90] Q9 run 1 ... Correct
+[26/90] Q9 run 2 ... Correct
+[27/90] Q9 run 3 ... Correct
+[28/90] Q10 run 1 ... Correct
+[29/90] Q10 run 2 ... Correct
+[30/90] Q10 run 3 ... Correct
+[31/90] Q11 run 1 ... Correct
+[32/90] Q11 run 2 ... Correct
+[33/90] Q11 run 3 ... Correct
+[34/90] Q12 run 1 ... Correct
+[35/90] Q12 run 2 ... Correct
+[36/90] Q12 run 3 ... Correct
+[37/90] Q13 run 1 ... Correct
+[38/90] Q13 run 2 ... Correct
+[39/90] Q13 run 3 ... Correct
+[40/90] Q14 run 1 ... Correct
+[41/90] Q14 run 2 ... Correct
+[42/90] Q14 run 3 ... Correct
+[43/90] Q15 run 1 ... Correct
+[44/90] Q15 run 2 ... Correct
+[45/90] Q15 run 3 ... Correct
+[46/90] Q16 run 1 ... Correct
+[47/90] Q16 run 2 ... Correct
+[48/90] Q16 run 3 ... Correct
+[49/90] Q17 run 1 ... Correct
+[50/90] Q17 run 2 ... Correct
+[51/90] Q17 run 3 ... Correct
+[52/90] Q18 run 1 ... Correct
+[53/90] Q18 run 2 ... Correct
+[54/90] Q18 run 3 ... Correct
+[55/90] Q19 run 1 ... Correct
+[56/90] Q19 run 2 ... Correct
+[57/90] Q19 run 3 ... Correct
+[58/90] Q20 run 1 ... Incorrect
+[59/90] Q20 run 2 ... Partially correct
+[60/90] Q20 run 3 ... Incorrect
+[61/90] Q21 run 1 ... Correct
+[62/90] Q21 run 2 ... Correct
+[63/90] Q21 run 3 ... Correct
+[64/90] Q22 run 1 ... Correct
+[65/90] Q22 run 2 ... Correct
+[66/90] Q22 run 3 ... Correct
+[67/90] Q23 run 1 ... Correct
+[68/90] Q23 run 2 ... Correct
+[69/90] Q23 run 3 ... Correct
+[70/90] Q24 run 1 ... Correct
+[71/90] Q24 run 2 ... Correct
+[72/90] Q24 run 3 ... Correct
+[73/90] Q25 run 1 ... Incorrect
+[74/90] Q25 run 2 ... Incorrect
+[75/90] Q25 run 3 ... Incorrect
+[76/90] Q26 run 1 ... Correct
+[77/90] Q26 run 2 ... Correct
+[78/90] Q26 run 3 ... Correct
+[79/90] Q27 run 1 ... Correct
+[80/90] Q27 run 2 ... Correct
+[81/90] Q27 run 3 ... Correct
+[82/90] Q28 run 1 ... Partially correct
+[83/90] Q28 run 2 ... Partially correct
+[84/90] Q28 run 3 ... Partially correct
+[85/90] Q29 run 1 ... Correct
+[86/90] Q29 run 2 ... Correct
+[87/90] Q29 run 3 ... Correct
+[88/90] Q30 run 1 ... Correct
+[89/90] Q30 run 2 ... Correct
+[90/90] Q30 run 3 ... Correct
+Saved retrieval/scored_pages_given/results_20261211-205227_described_easyreadstrategy_scored.csv
+Tokens for results_20261211-205227_described_easyreadstrategy.csv: 7,338,258 tokens (input 47,835, cache write 80,781, cache read 7,189,509, output 20,133) ~ $1.22
+Finalized results_20261211-205227_described_easyreadstrategy_scored.csv: 16 rows adjusted
+
+Grader tokens this run: 7,338,258 tokens (input 47,835, cache write 80,781, cache read 7,189,509, output 20,133) ~ $1.22

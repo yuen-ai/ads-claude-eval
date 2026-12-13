@@ -12,3 +12,11 @@ __pycache__/
 # Virtual environment
 .venv/
 *.pdf
+
+# Full extracted page text of the source PDFs (regenerate with retrieval/pages.py)
+retrieval/index/*_pages.jsonl
+
+# Superseded intermediate files from the retrieval comparison (kept locally, not published)
+retrieval/scored_pages_given/before_flag_check_*/
+retrieval/scored_pages_given/round1_38/
+retrieval/test_run/

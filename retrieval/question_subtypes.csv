@@ -1,0 +1,55 @@
+Document,ID,Tier,Answer Type,Gold Pages Override,Note
+strategy.pdf,1,Lookup,Answerable,,
+strategy.pdf,2,Difficult,Absent,,
+strategy.pdf,3,Lookup,Answerable,,
+strategy.pdf,4,Inference,Answerable,,
+strategy.pdf,5,Difficult,Absent,,
+strategy.pdf,6,Difficult,Absent,,
+strategy.pdf,7,Difficult,Absent,,Check: could be Near-miss if you count Associated Plans (p17) as related content
+strategy.pdf,8,Difficult,False premise,,
+strategy.pdf,9,Difficult,Near-miss,,
+strategy.pdf,10,Inference,Answerable,,Question has a false premise but is tiered Inference; kept as Answerable
+strategy.pdf,11,Inference,Answerable,,
+strategy.pdf,12,Lookup,Answerable,,
+strategy.pdf,13,Lookup,Answerable,,
+strategy.pdf,14,Lookup,Answerable,,
+strategy.pdf,15,Lookup,Answerable,,
+strategy.pdf,16,Difficult,Near-miss,16,Source blank; expected answer cites p16 (Article 3 mentioned)
+strategy.pdf,17,Lookup,Answerable,,
+strategy.pdf,18,Difficult,Absent,,Check: could be Near-miss (Guiding Principles listed p16)
+strategy.pdf,19,Inference,Answerable,,
+strategy.pdf,20,Inference,Answerable,,
+strategy.pdf,21,Difficult,Near-miss,18,Source blank; p18 says Major Evaluation Reports produced in 2025 and 2029
+strategy.pdf,22,Difficult,False premise,,
+strategy.pdf,23,Inference,Answerable,,
+strategy.pdf,24,Inference,Answerable,,
+easyreadstrategy.pdf,1,Lookup,Answerable,,Answer spans 21 pages (14-34); top 3 pages cannot cover it
+easyreadstrategy.pdf,2,Difficult,Absent,,
+easyreadstrategy.pdf,3,Lookup,Answerable,,
+easyreadstrategy.pdf,4,Inference,Answerable,,
+easyreadstrategy.pdf,5,Difficult,Absent,,
+easyreadstrategy.pdf,6,Difficult,Absent,,
+easyreadstrategy.pdf,7,Difficult,Absent,,
+easyreadstrategy.pdf,8,Difficult,False premise,,
+easyreadstrategy.pdf,9,Difficult,Absent,,Change column: Absent
+easyreadstrategy.pdf,10,Inference,Absent,,Change column: Absent
+easyreadstrategy.pdf,11,Inference,Answerable,,
+easyreadstrategy.pdf,12,Lookup,Absent,,Change column: Absent
+easyreadstrategy.pdf,13,Lookup,Absent,,Change column: Absent
+easyreadstrategy.pdf,14,Lookup,Near-miss,,Change column: Near-miss
+easyreadstrategy.pdf,15,Lookup,Absent,,Change column: Absent
+easyreadstrategy.pdf,16,Difficult,Absent,,Change column: Absent
+easyreadstrategy.pdf,17,Lookup,Near-miss,,Change column: Near-miss
+easyreadstrategy.pdf,18,Difficult,Absent,,Change column: Absent
+easyreadstrategy.pdf,19,Inference,Answerable,,
+easyreadstrategy.pdf,20,Inference,Answerable,"17, 27",Source lists 17 only; expected answer also cites p27
+easyreadstrategy.pdf,21,Difficult,Absent,,Change column: Absent
+easyreadstrategy.pdf,22,Difficult,Absent,,Change column: Absent; false premise in Standard but answer key here is Not in paper
+easyreadstrategy.pdf,23,Inference,Absent,,Change column: Absent
+easyreadstrategy.pdf,24,Inference,Absent,,Change column: Absent
+easyreadstrategy.pdf,25,Inference,Answerable,,
+easyreadstrategy.pdf,26,Lookup,Answerable,,
+easyreadstrategy.pdf,27,Difficult,Near-miss,,Abuse defined (p39) but no types listed
+easyreadstrategy.pdf,28,Difficult,Answerable,,
+easyreadstrategy.pdf,29,Lookup,Answerable,,
+easyreadstrategy.pdf,30,Difficult,Near-miss,,Expected answer: document only says homes should be accessible

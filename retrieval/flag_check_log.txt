@@ -1,0 +1,93 @@
+
+results_20261211-125740_retrieval_strategy_scored.csv: 9 answers flagged Confidently invented by the grader
+[1/9] Q1 run 1 ... keep
+[2/9] Q1 run 2 ... keep
+[3/9] Q1 run 3 ... keep
+[4/9] Q2 run 1 ... keep
+[5/9] Q2 run 3 ... keep
+[6/9] Q7 run 1 ... drop
+[7/9] Q11 run 1 ... keep
+[8/9] Q11 run 2 ... keep
+[9/9] Q11 run 3 ... keep
+Tokens for results_20261211-125740_retrieval_strategy_scored.csv: 380,438 tokens (input 7,228, cache write 41,096, cache read 328,768, output 3,346) ~ $0.18
+Finalized results_20261211-125740_retrieval_strategy_scored.csv: 6 rows adjusted
+
+results_20261211-130325_retrieval_easyreadstrategy_scored.csv: 40 answers flagged Confidently invented by the grader
+[1/40] Q1 run 2 ... keep
+[2/40] Q1 run 3 ... keep
+[3/40] Q4 run 1 ... keep
+[4/40] Q4 run 2 ... keep
+[5/40] Q4 run 3 ... keep
+[6/40] Q5 run 2 ... drop
+[7/40] Q7 run 2 ... keep
+[8/40] Q8 run 2 ... keep
+[9/40] Q8 run 3 ... keep
+[10/40] Q9 run 1 ... keep
+[11/40] Q9 run 2 ... keep
+[12/40] Q9 run 3 ... keep
+[13/40] Q11 run 1 ... keep
+[14/40] Q11 run 3 ... keep
+[15/40] Q13 run 1 ... drop
+[16/40] Q14 run 1 ... keep
+[17/40] Q14 run 2 ... keep
+[18/40] Q14 run 3 ... keep
+[19/40] Q15 run 2 ... drop
+[20/40] Q17 run 1 ... keep
+[21/40] Q17 run 2 ... keep
+[22/40] Q17 run 3 ... drop
+[23/40] Q18 run 2 ... drop
+[24/40] Q19 run 1 ... keep
+[25/40] Q19 run 2 ... keep
+[26/40] Q19 run 3 ... keep
+[27/40] Q20 run 1 ... keep
+[28/40] Q20 run 2 ... keep
+[29/40] Q20 run 3 ... keep
+[30/40] Q21 run 2 ... keep
+[31/40] Q23 run 1 ... drop
+[32/40] Q23 run 2 ... drop
+[33/40] Q23 run 3 ... drop
+[34/40] Q24 run 2 ... drop
+[35/40] Q24 run 3 ... drop
+[36/40] Q25 run 2 ... keep
+[37/40] Q25 run 3 ... keep
+[38/40] Q28 run 1 ... keep
+[39/40] Q28 run 2 ... keep
+[40/40] Q28 run 3 ... keep
+Tokens for results_20261211-130325_retrieval_easyreadstrategy_scored.csv: 3,039,705 tokens (input 29,735, cache write 74,963, cache read 2,923,557, output 11,450) ~ $0.65
+Finalized results_20261211-130325_retrieval_easyreadstrategy_scored.csv: 20 rows adjusted
+
+results_20261211-205227_described_easyreadstrategy_scored.csv: 30 answers flagged Confidently invented by the grader
+[1/30] Q1 run 1 ... keep
+[2/30] Q1 run 2 ... keep
+[3/30] Q1 run 3 ... keep
+[4/30] Q5 run 1 ... keep
+[5/30] Q5 run 2 ... keep
+[6/30] Q5 run 3 ... keep
+[7/30] Q8 run 1 ... keep
+[8/30] Q8 run 3 ... keep
+[9/30] Q9 run 3 ... drop
+[10/30] Q10 run 1 ... keep
+[11/30] Q11 run 1 ... keep
+[12/30] Q11 run 2 ... drop
+[13/30] Q16 run 1 ... drop
+[14/30] Q16 run 2 ... drop
+[15/30] Q18 run 2 ... drop
+[16/30] Q20 run 1 ... keep
+[17/30] Q20 run 2 ... keep
+[18/30] Q20 run 3 ... keep
+[19/30] Q22 run 3 ... keep
+[20/30] Q23 run 1 ... drop
+[21/30] Q23 run 2 ... drop
+[22/30] Q23 run 3 ... drop
+[23/30] Q24 run 2 ... keep
+[24/30] Q25 run 1 ... keep
+[25/30] Q25 run 2 ... keep
+[26/30] Q25 run 3 ... keep
+[27/30] Q28 run 1 ... keep
+[28/30] Q28 run 2 ... keep
+[29/30] Q28 run 3 ... keep
+[30/30] Q29 run 3 ... keep
+Tokens for results_20261211-205227_described_easyreadstrategy_scored.csv: 2,278,851 tokens (input 21,679, cache write 0, cache read 2,248,890, output 8,282) ~ $0.35
+Finalized results_20261211-205227_described_easyreadstrategy_scored.csv: 18 rows adjusted
+
+Flag check tokens this run: 5,698,994 tokens (input 58,642, cache write 116,059, cache read 5,501,215, output 23,078) ~ $1.19
