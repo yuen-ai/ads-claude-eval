@@ -2,7 +2,7 @@
 
 **Status: work in progress.** This is a live case study. I update this document as each stage is completed, and the progress log at the end records what changed and when.
 
-*Last updated: 13 December 2026*
+*Last updated: 14 December 2026*
 
 ---
 
@@ -19,7 +19,7 @@ I'm using Australia's Disability Strategy 2021–2031 as my test case, because i
 |1. Reliability evaluation|How accurately does Claude answer from the standard and Easy Read versions?|Done (published 7 Dec 2026)|
 |2. Retrieval study|What happens to accuracy, cost and speed when Claude reads only part of a document?|Done (13 Dec 2026)|
 |3. Accessible-document reviewer|Can AI flag what an accessible version leaves out, so a person decides?|Concept|
-|4. Grounded Easy Read assistant|Can Claude answer in Easy Read style, under rules set by disability representatives?|Planned|
+|4. Grounded Easy Read assistant|Can Claude answer in Easy Read style, under rules set by disability representatives?|In progress|
 
 Each stage came out of a question the previous one raised.
 
@@ -69,12 +69,15 @@ I'll test the assistant with the question set from Stage 1, grading both accurac
 
 Known limit: the prototype will answer in text only. Easy Read relies on pictures, and a real version would need a governed picture set.
 
+The governance framework and the approved key points are in [stage4/](stage4/).
+
 ## How I'm building it
 
 I design the evaluations, write the questions and scoring rules, review the results and make the judgement calls. Claude Code writes most of the code under my direction, and I review each change before it's applied. That's the working pattern I'd expect organisations to adopt: people own the decisions and the checking, and AI does the build work.
 
 ## Progress log
 
+* **14 Dec 2026:** Wrote version 1.0 of the governance framework for the Easy Read assistant, and ran the first curation cycle: drafted 24 key points from the source document, approved 23, and marked five as must-include. Built an approved referral list with sources and dates.
 * **13 Dec 2026:** Completed Stage 2. Finalised the grading rules, tested whether sending whole sections would help (it wouldn't, at twice the cost), and concluded that a cached full document is the right choice at this size. Defined Stage 4 (grounded Easy Read assistant) and the governance approach. Started this case study.
 * **11–12 Dec 2026:** Ran the retrieval study: full-document against top-3 pages, cost and latency logging, a recall analysis against the correct pages, and a described-pages index with a control. Found the grader problem and began revising the grading rules.
 * **7 Dec 2026:** Published Stage 1 (code, questions, scoring guide and results) in this repository.
