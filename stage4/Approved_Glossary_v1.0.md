@@ -4,7 +4,7 @@
 |---|---|
 | **Version** | 1.0 |
 | **Date approved** | 15 December 2026 |
-| **Approved by** | [your name], acting as stand-in for the content owner, the representatives of the intended readers and the operator (proof of concept only) |
+| **Approved by** | Yuen Ai Lee, acting as stand-in for the content owner, the representatives of the intended readers and the operator (proof of concept only) |
 | **Source document** | Summary of Australia's Disability Strategy 2021–2031, DSS2672_Dec2021 |
 | **Used for** | Explaining hard words, framework rule L3 |
 | **Process** | Steps 2 and 3 of the curation process in the governance framework (section 7). Drafted in `Glossary_Draft.md`. |
