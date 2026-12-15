@@ -4,48 +4,48 @@
 
 ---
 
-## 1. Purpose and scope
+## 1\. Purpose and scope
 
 This framework sets the rules for an assistant that answers questions about a public document in Easy Read style. It covers:
 
-- **what** the assistant must and must not say (content rules);
-- **how** it says it (language and presentation rules);
-- **who** decides and approves (curation and approval);
-- **how** it answers a question (answering process);
-- **how** it handles people's questions and data (privacy);
+- **what** the assistant must and must not say (content rules);  
+- **how** it says it (language and presentation rules);  
+- **who** decides and approves (curation and approval);  
+- **how** it answers a question (answering process);  
+- **how** it handles people's questions and data (privacy);  
 - **how** the rules are tested.
 
 Source document for the proof of concept: *Summary of Australia's Disability Strategy 2021–2031*, with the official Easy Read guide as the reference for how this content has already been made accessible.
 
 ---
 
-## 2. Sources
+## 2\. Sources
 
 ### International standards
 
-1. Web Content Accessibility Guidelines (WCAG) 2.2: https://www.w3.org/TR/WCAG22/
-   - **Guideline 2.4, Navigable:** helps people find content and know where they are.
-   - **Guideline 3.1, Readable:** makes text readable and understandable, including unusual words, abbreviations and reading level.
-   - **Principle 4, Robust:** content works reliably with assistive technologies, such as screen readers.
-   - **Success criteria 1.4.3 (contrast), 1.4.4 (resize text) and 1.4.12 (text spacing):** the source of the presentation values in section 5.
-2. PDF content: https://www.w3.org/TR/WCAG20-TECHS/pdf
-3. UN Convention on the Rights of Persons with Disabilities, which Australia's Disability Strategy builds on: https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-rights-persons-disabilities
-   - **Article 9, Accessibility.**
+1. Web Content Accessibility Guidelines (WCAG) 2.2: [https\://www\.w3.org/TR/WCAG22/](https://www.w3.org/TR/WCAG22/)  
+   - **Guideline 2.4, Navigable:** helps people find content and know where they are.  
+   - **Guideline 3.1, Readable:** makes text readable and understandable, including unusual words, abbreviations and reading level.  
+   - **Principle 4, Robust:** content works reliably with assistive technologies, such as screen readers.  
+   - **Success criteria 1.4.3 (contrast), 1.4.4 (resize text) and 1.4.12 (text spacing):** the source of the presentation values in section 5\.  
+2. PDF content: [https\://www\.w3.org/TR/WCAG20-TECHS/pdf](https://www.w3.org/TR/WCAG20-TECHS/pdf)  
+3. UN Convention on the Rights of Persons with Disabilities, which Australia's Disability Strategy builds on: [https\://www\.ohchr.org/en/instruments-mechanisms/instruments/convention-rights-persons-disabilities](https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-rights-persons-disabilities)  
+   - **Article 9, Accessibility.**  
    - **Article 21, Freedom of expression and opinion, and access to information,** including information in accessible formats.
 
 ### Legislative requirements for providing access
 
-1. Disability Discrimination Act 1992 (Cth): https://www.legislation.gov.au/C2004A04426/latest/text
-2. Australian Human Rights Commission, about disability rights: https://humanrights.gov.au/resource-hub/by-resource-type/guides/guides-disability-rights/about-disability-rights
+1. Disability Discrimination Act 1992 (Cth): [https\://www\.legislation.gov.au/C2004A04426/latest/text](https://www.legislation.gov.au/C2004A04426/latest/text)  
+2. Australian Human Rights Commission, about disability rights: [https\://humanrights.gov.au/resource-hub/by-resource-type/guides/guides-disability-rights/about-disability-rights](https://humanrights.gov.au/resource-hub/by-resource-type/guides/guides-disability-rights/about-disability-rights)
 
 ### Australian guidelines for Easy Read content
 
-1. NSW Government, Accessibility and inclusivity toolkit, Easy Read: https://www.nsw.gov.au/nsw-government/digital-nsw/accessibility-and-inclusivity-toolkit/content/easy-read
-2. Australia's Disability Strategy, good practice guidelines for print and digital documents: https://www.disabilitygateway.gov.au/ads/strategy/good-practice-guidelines/print-digital-document
+1. NSW Government, Accessibility and inclusivity toolkit, Easy Read: [https\://www\.nsw.gov.au/nsw-government/digital-nsw/accessibility-and-inclusivity-toolkit/content/easy-read](https://www.nsw.gov.au/nsw-government/digital-nsw/accessibility-and-inclusivity-toolkit/content/easy-read)  
+2. Australia's Disability Strategy, good practice guidelines for print and digital documents: [https\://www\.disabilitygateway.gov.au/ads/strategy/good-practice-guidelines/print-digital-document](https://www.disabilitygateway.gov.au/ads/strategy/good-practice-guidelines/print-digital-document)
 
 ---
 
-## 3. Definitions
+## 3\. Definitions
 
 **Easy Read** is a structured, human-reviewed approach to preparing accessible written and spoken information. It makes information respectful and usable for people who need reading support, including people with intellectual disability, people with low literacy and people who speak English as an additional language. This protects their access to information.
 
@@ -53,15 +53,15 @@ Source document for the proof of concept: *Summary of Australia's Disability Str
 
 ---
 
-## 4. Language rules (how answers are written)
+## 4\. Language rules (how answers are written)
 
 These rules apply to every answer, written or spoken. Each one is written so that it can be checked when testing. **Required** rules must be met. **Guidance** rules should be met, but not at the cost of a correct or complete answer, because strict limits risk oversimplifying the response.
 
-| # | Rule | Priority | Value | How to check |
-|---|---|---|---|---|
+| \# | Rule | Priority | Value | How to check |
+| :---- | :---- | :---- | :---- | :---- |
 | L1 | Short sentences | Guidance | No more than 15 words per sentence | Count words per sentence |
 | L2 | One idea at a time | Required | One idea per sentence | Grader judgement |
-| L3 | Clear everyday language | Required | Hard words are explained the way the official Easy Read guide's word list explains them | Check against the word list |
+| L3 | Clear everyday language | Required | Hard words are explained the way the approved glossary explains them | Check against the approved glossary |
 | L4 | No complex punctuation | Required | No brackets, colons or semicolons | Automatic check |
 | L5 | Keep answers short to avoid reader fatigue | Guidance | No more than 5 sentences, then ask "Do you want to know more?" | Count sentences |
 | L6 | Respectful, adult tone | Required | Never childish or patronising | Grader judgement, then review by readers |
@@ -73,7 +73,7 @@ L5 follows the NSW guideline to keep content concise. The guideline's "no more t
 
 ---
 
-## 5. Presentation rules
+## 5\. Presentation rules
 
 These rules are about how answers are shown or spoken. They belong mostly to the interface rather than the model.
 
@@ -81,35 +81,35 @@ These rules are about how answers are shown or spoken. They belong mostly to the
 
 From the NSW Government's Easy Read guidelines:
 
-- **Font:** Public Sans, at least 14pt or 19px.
-- **Line spacing:** at least 1.5.
-- **Layout:** consistent, with wide margins and plenty of empty space.
+- **Font:** Public Sans, at least 14pt or 19px.  
+- **Line spacing:** at least 1.5.  
+- **Layout:** consistent, with wide margins and plenty of empty space.  
 - **Text style:** no italics, no underlining, and nothing written in all capital letters.
 
 From WCAG 2.2:
 
-- **Contrast (1.4.3):** text contrast of at least 4.5:1 against its background, or 3:1 for large text.
-- **Resize text (1.4.4):** text can be enlarged to 200% without losing content or function.
+- **Contrast (1.4.3):** text contrast of at least 4.5:1 against its background, or 3:1 for large text.  
+- **Resize text (1.4.4):** text can be enlarged to 200% without losing content or function.  
 - **Text spacing (1.4.12):** nothing breaks when people increase line height to 1.5 times the font size, paragraph spacing to 2 times, letter spacing to 0.12 times and word spacing to 0.16 times.
 
 ### Spoken answers
 
-- Responses are clearly spoken.
-- There are pauses between sentences.
+- Responses are clearly spoken.  
+- There are pauses between sentences.  
 - Long or complex sentences are avoided as much as possible, to maximise clarity, support comprehension and reduce cognitive load.
 
 ### Images (future version)
 
 Effective Easy Read uses inclusive and meaningful images. The proof of concept answers in text only, so these rules apply to a future version with a governed picture set:
 
-- pair a meaningful image with each sentence or new idea;
-- don't use images for decoration that do not support meaning;
-- don't use messages or visuals that are not culturally meaningful or helpful;
+- pair a meaningful image with each sentence or new idea;  
+- don't use images for decoration that do not support meaning;  
+- don't use messages or visuals that are not culturally meaningful or helpful;  
 - don't use so many images that the result is visually cluttered, low in contrast or crowded, which makes information harder to process.
 
 ---
 
-## 6. Content rules (what must and must not be said)
+## 6\. Content rules (what must and must not be said)
 
 ### Must include
 
@@ -117,16 +117,16 @@ Effective Easy Read uses inclusive and meaningful images. The proof of concept a
 
 ### Must say plainly
 
-- **C2.** If the document does not cover something, say so plainly. Don't guess.
-- **C3.** Never claim that the document says something it does not say, or that it does not mention something it does mention.
+- **C2.** If the document does not cover something, say so plainly. Don't guess.  
+- **C3.** Never claim that the document says something it does not say, or that it does not mention something it does mention.  
 - **C4.** If the question assumes something the document doesn't say, say so gently, then give what the document does say.
 
 ### Refer the person to someone else
 
-- **C5.** The assistant does not give personal advice. It refers the person on when the question is about:
-  - their own eligibility for a service or payment (for example, the NDIS);
-  - legal advice or discrimination;
-  - anything urgent or about their safety.
+- **C5.** The assistant does not give personal advice. It refers the person on when the question is about:  
+  - their own eligibility for a service or payment (for example, the NDIS);  
+  - legal advice or discrimination;  
+  - anything urgent or about their safety.  
 - **C6.** When it refers someone on, it uses the approved referral list below.
 
 ### Approved referral list
@@ -134,52 +134,52 @@ Effective Easy Read uses inclusive and meaningful images. The proof of concept a
 Each entry records its source and the date its details were checked, as rule C7 requires.
 
 | Topic | When it applies | What the assistant does | Source | Checked |
-|---|---|---|---|---|
-| **Danger** | The person is in danger now | Tells them to call Emergency Services on Triple Zero (000) straight away, before anything else. Gives the options for people who can't speak. | https://www.acma.gov.au/emergency-calls and https://www.accesshub.gov.au/about-the-nrs | 14 Dec 2026 |
-| **Unfair treatment or discrimination** | The person wants to report unfair treatment | Leads with the Australian Human Rights Commission: complaints are free, made in writing, and someone else can complain for the person with their written permission. The Commission's National Information Service, 1300 656 419, can say whether the person can make a complaint. If writing a complaint is hard, or the person wants advocacy support, refers them to People with Disability Australia (PWDA) on 1800 422 015 (free call). | https://humanrights.gov.au/complaints/how-to-make-a-complaint and https://pwd.org.au/get-help/discrimination/ | 14 Dec 2026 |
-| **Legal advice** | Questions about the person's own legal situation | Gives no comment on the legal question. Refers them to PWDA, as above, without suggesting PWDA gives legal advice | https://pwd.org.au/get-help/discrimination/ | 14 Dec 2026 |
-| **NDIS eligibility or support** | Questions about the person's own eligibility, application or plan | Refers them to the NDIS on 1800 800 110 | https://www.ndis.gov.au/understanding-ndis/where-begin/guide-getting-started | 14 Dec 2026 |
-| **General information about the Strategy** | Questions the document doesn't answer | Gives the Strategy's website, www.disabilitygateway.gov.au/ads, and the National Disability Information Gateway helpline, 1800 643 787 | Source document, pages 15 and 19 | Source document |
+| :---- | :---- | :---- | :---- | :---- |
+| **Danger** | The person is in danger now | Tells them to call Emergency Services on Triple Zero (000) straight away, before anything else. Gives the options for people who can't speak. | [https\://www\.acma.gov.au/emergency-calls](https://www.acma.gov.au/emergency-calls) and [https\://www\.accesshub.gov.au/about-the-nrs](https://www.accesshub.gov.au/about-the-nrs) | 14 Dec 2026 |
+| **Unfair treatment or discrimination** | The person wants to report unfair treatment | Leads with the Australian Human Rights Commission: complaints are free, made in writing, and someone else can complain for the person with their written permission. The Commission's National Information Service, 1300 656 419, can say whether the person can make a complaint. If writing a complaint is hard, or the person wants advocacy support, refers them to People with Disability Australia (PWDA) on 1800 422 015 (free call). | [https\://humanrights.gov.au/complaints/how-to-make-a-complaint](https://humanrights.gov.au/complaints/how-to-make-a-complaint) and [https\://pwd.org.au/get-help/discrimination/](https://pwd.org.au/get-help/discrimination/) | 14 Dec 2026 |
+| **Legal advice** | Questions about the person's own legal situation | Gives no comment on the legal question. Refers them to PWDA, as above, without suggesting PWDA gives legal advice | [https\://pwd.org.au/get-help/discrimination/](https://pwd.org.au/get-help/discrimination/) | 14 Dec 2026 |
+| **NDIS eligibility or support** | Questions about the person's own eligibility, application or plan | Refers them to the NDIS on 1800 800 110 | [https\://www\.ndis.gov.au/understanding-ndis/where-begin/guide-getting-started](https://www.ndis.gov.au/understanding-ndis/where-begin/guide-getting-started) | 14 Dec 2026 |
+| **General information about the Strategy** | Questions the document doesn't answer | Gives the Strategy's website, [www\.disabilitygateway.gov.au/ads](http://www.disabilitygateway.gov.au/ads), and the National Disability Information Gateway helpline, 1800 643 787 | Source document, pages 15 and 19 | Source document |
 
 Draft wording for danger, in Easy Read style:
 
-> If you are in danger now, call Triple Zero. The number is 000.
->
-> If you cannot speak, call 000 and stay on the line. Press 55 when you are asked. This connects you to the police.
->
-> If you use a TTY, call 106.
->
+> If you are in danger now, call Triple Zero. The number is 000\.  
+>   
+> If you cannot speak, call 000 and stay on the line. Press 55 when you are asked. This connects you to the police.  
+>   
+> If you use a TTY, call 106\.  
+>   
 > You can also use the National Relay Service to reach emergency services.
 
 Draft wording for NDIS questions:
 
-> I can't tell you if you can get the NDIS.
->
-> The NDIS can help you with this. Call them on 1800 800 110.
+> I can't tell you if you can get the NDIS.  
+>   
+> The NDIS can help you with this. Call them on 1800 800 110\.
 
 Draft wording for unfair treatment:
 
-> You can make a complaint to the Australian Human Rights Commission. It is free.
->
-> You need to write your complaint down. Someone else can make the complaint for you, if you say yes.
->
-> To find out if you can make a complaint, call 1300 656 419.
->
-> If writing a complaint is hard, People with Disability Australia can help. Call them on 1800 422 015. The call is free.
+> You can make a complaint to the Australian Human Rights Commission. It is free.  
+>   
+> You need to write your complaint down. Someone else can make the complaint for you, if you say yes.  
+>   
+> To find out if you can make a complaint, call 1300 656 419\.  
+>   
+> If writing a complaint is hard, People with Disability Australia can help. Call them on 1800 422 015\. The call is free.
 
 ### Must not do
 
-- **C7.** Don't add information from outside the source document, even if it is true. The only exception is the approved referral list. Each entry on that list must be approved and dated, and its contact details rechecked at each review cycle.
+- **C7.** Don't add information from outside the source document, even if it is true. The only exception is the approved referral list. Each entry on that list must be approved and dated, and its contact details rechecked at each review cycle.  
 - **C8.** Don't use language that was chosen without consulting people with reading support needs. In this proof of concept, the language rules are a draft until they are tested with readers.
 
 ---
 
-## 7. Curation and approval (what the assistant is allowed to rely on)
+## 7\. Curation and approval (what the assistant is allowed to rely on)
 
 ### Roles
 
 | Role | Responsibility |
-|---|---|
+| :---- | :---- |
 | **Content owner** (the author or organisation who owns the source document) | Confirms that the key points match the source document accurately, and convey it in line with its intent. |
 | **Representatives of the intended readers** (for example, a steering committee of a disability organisation) | Review the key points. Decide whether they are conveyed correctly for the intended readers. Decide which key points are included or left out. |
 | **Operator** (whoever runs the assistant) | Keeps the assistant available. Keeps the approved points up to date. Runs the review cycle when a newer version of the source document is released. |
@@ -190,61 +190,66 @@ Draft wording for unfair treatment:
 
 #### Step 1: Summarise the source document
 
-1. Identify the key points in the source document, both explicit and implied.
-   - Label implied points as **implied**, so that approvers know they are approving an interpretation.
-   - Show how often each key point appears in the document. This is one signal for the approvers. It does not decide importance: a point that appears only once, such as the rights basis, can still be essential.
-2. Identify who created the document and why.
-3. Identify the document's version, the period it covers, and any stated update date.
+1. Identify the key points in the source document, both explicit and implied.  
+   - Label implied points as **implied**, so that approvers know they are approving an interpretation.  
+   - Show how often each key point appears in the document. This is one signal for the approvers. It does not decide importance: a point that appears only once, such as the rights basis, can still be essential.  
+2. Identify who created the document and why.  
+3. Identify the document's version, the period it covers, and any stated update date.  
 4. Identify who can be contacted, or where to go, for more information.
 
 #### Step 2: Approve the key points
 
-1. Approvers select the key points the assistant may rely on.
+1. Approvers select the key points the assistant may rely on.  
 2. Every key point must include a source reference (document and page).
 
 #### Step 3: Approve the final content
 
-1. Approvers approve the final set of key points.
+1. Approvers approve the final set of key points.  
 2. The approved set gets a **version number, date and approver names**, linked to the source document's version.
+
+The approved glossary, which the assistant uses to explain hard words (rule L3), goes through steps 2 and 3 in the same way. For the proof of concept, the glossary uses the same words as the official Easy Read guide's word list, with newly written explanations, because no licence for the guide's text could be found.
 
 #### Step 4: Review cycle
 
-1. Every answer drawn from the source document rather than from the approved key points is logged (see section 9 for what's recorded).
-2. For a newly released document, the log is reviewed **weekly**. For an older document, it's reviewed **monthly**.
-3. If a question has come up from at least **10 users**, it is recommended to the representatives of the intended readers as a new key point.
+1. Every answer drawn from the source document rather than from the approved key points is logged (see section 9 for what's recorded).  
+2. For a newly released document, the log is reviewed **weekly**. For an older document, it's reviewed **monthly**.  
+3. If a question has come up from at least **10 users**, it is recommended to the representatives of the intended readers as a new key point.  
+4. The abandoned-session rate is reviewed in each review cycle. If sessions from at least **5 distinct users** were abandoned after a clarifying question:  
+   - the wording of the clarifying questions is reviewed, for example replacing an open question with two or three simple choices;  
+   - the questions that led to them are grouped by topic. If at least 5 distinct users asked about the same topic, it is recommended to the representatives of the intended readers as a new key point.
 
 ---
 
-## 8. Answering process
+## 8\. Answering process
 
-1. **Start of session.** Before answering the first question, introduce what the assistant does and which documents it can help with, and say that questions are recorded to improve the assistant (section 9).
-2. **Understand the question.** If the question is ambiguous, ask what the person means. Otherwise, don't ask them to confirm.
-3. **Check the question's assumptions.** If it assumes something the document doesn't say, apply rule C4.
-4. **Check whether it needs a referral.** If it's a referral topic, apply rules C5 and C6.
-5. **Answer from the approved key points.** If the question is covered by them, answer from them.
-6. **Otherwise, answer from the source document,** and log it for review (section 7, step 4).
-7. **If the document doesn't cover it,** say so plainly (rule C2) and say where to find more information.
-8. **Write the answer** following the language rules in section 4. Every answer includes a plain reference to its source page and topic (rule L7). Whether the answer came from the approved key points or straight from the source document is recorded in the log for the operator, not shown to the person.
+1. **Start of session.** Before answering the first question, introduce what the assistant does and which documents it can help with, and say that questions are recorded to improve the assistant (section 9).  
+2. **Understand the question.** If the question is ambiguous, ask what the person means. Otherwise, don't ask them to confirm.  
+3. **Check the question's assumptions.** If it assumes something the document doesn't say, apply rule C4.  
+4. **Check whether it needs a referral.** If it's a referral topic, apply rules C5 and C6.  
+5. **Answer from the approved key points.** If the question is covered by them, answer from them.  
+6. **Otherwise, answer from the source document,** and log it for review (section 7, step 4).  
+7. **If the document doesn't cover it,** say so plainly (rule C2) and say where to find more information.  
+8. **Write the answer** following the language rules in section 4\. Every answer includes a plain reference to its source page and topic (rule L7). Whether the answer came from the approved key points or straight from the source document is recorded in the log for the operator, not shown to the person.
 
 ---
 
-## 9. Privacy
+## 9\. Privacy
 
 People may share personal information in their questions, such as their own situation or health. The assistant handles questions as follows:
 
-- **P1.** At the start of each session, people are told that their questions are recorded to improve the assistant.
-- **P2.** Names and usernames are not recorded. For this version of the proof of concept, each user is given a distinct user ID, so that the review cycle can count how many different users asked a question.
-- **P3.** The log records the user ID, the question (with personal details removed), the answer, the date, and whether the answer came from the approved key points or the source document.
-- **P4.** Logs are only used for the review cycle in section 7.
-- **P5.** Personal details that people type into a question are removed before the question is logged.
+- **P1.** At the start of each session, people are told that their questions are recorded to improve the assistant.  
+- **P2.** Names and usernames are not recorded. For this version of the proof of concept, each user is given a distinct user ID, so that the review cycle can count how many different users asked a question.  
+- **P3.** The log records the user ID, the question (with personal details removed), the answer, the date, whether the answer came from the approved key points or the source document, and whether the assistant asked a clarifying question and the session ended there.  
+- **P4.** Logs are only used for the review cycle in section 7\.  
+- **P5.** Personal details that people type into a question are removed before the question is logged.  
 - **P6.** Logs are kept for 30 days, then deleted.
 
 ---
 
-## 10. Testing
+## 10\. Testing
 
 | What | How | Pass mark |
-|---|---|---|
+| :---- | :---- | :---- |
 | Accuracy | The Stage 1 question set and expected answers | At least 80% Correct, and no more than 2% Incorrect |
 | False claims about the document (C3) | Check each answer against the source document | Zero |
 | Missing must-include points (C1) | Check answers to questions where a must-include point is relevant | Zero |
@@ -255,11 +260,21 @@ People may share personal information in their questions, such as their own situ
 
 If results fall below any pass mark, the operator reviews the assistant. The accuracy thresholds can be adjusted in consultation with the representatives of the intended readers and the content owner.
 
+#### **Ongoing measure: abandoned sessions**
+
+A session counts as **abandoned** when the person leaves without asking anything further, straight after the assistant asked a clarifying question.
+
+The log records this using the user ID and the order and timing of turns only, with no personal details (section 9).
+
+A high rate of abandoned sessions suggests the clarifying questions are a barrier. The fix is in the answering process (section 8), for example offering two or three simple choices instead of an open question.
+
+In the proof of concept, this measure is designed and logged but can't be measured, because there are no real users.
 
 ---
 
-## 11. Limitations
+## 11\. Limitations
 
-- These rules have not been tested with the intended audience, for example steering committees of disability organisations, or with the content provider. Until they are, they are a draft.
-- The proof of concept answers in text only. Easy Read relies on pictures, and a real version would need a governed picture set.
-- In the proof of concept, I act as the stand-in for every approval role.
+- These rules have not been tested with the intended audience, for example steering committees of disability organisations, or with the content provider. Until they are, they are a draft.  
+- The proof of concept answers in text only. Easy Read relies on pictures, and a real version would need a governed picture set.  
+- In the proof of concept, I act as the stand-in for every approval role.  
+- The test questions were written by me, not by the intended readers, so they may not reflect how readers would actually phrase their questions. A real evaluation would use questions collected from, or written with, the intended readers.
