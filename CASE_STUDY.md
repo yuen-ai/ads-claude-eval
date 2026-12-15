@@ -2,7 +2,7 @@
 
 **Status: work in progress.** This is a live case study. I update this document as each stage is completed, and the progress log at the end records what changed and when.
 
-*Last updated: 14 December 2026*
+*Last updated: 15 December 2026*
 
 ---
 
@@ -77,6 +77,7 @@ I design the evaluations, write the questions and scoring rules, review the resu
 
 ## Progress log
 
+* **15 Dec 2026:** Approved version 1.0 of the glossary the assistant uses to explain hard words: 36 words, 20 from the official Easy Read word list and 16 from the source document. The explanations are newly written, because no licence for the official guide's text could be found. Drafted version 0.2 of the assistant's system prompt. Updated the governance framework: hard words now follow the approved glossary, abandoned sessions after a clarifying question are logged and reviewed, and a new limitation notes that the test questions weren't written by the intended readers.
 * **14 Dec 2026:** Wrote version 1.0 of the governance framework for the Easy Read assistant, and ran the first curation cycle: drafted 24 key points from the source document, approved 23, and marked five as must-include. Built an approved referral list with sources and dates.
 * **13 Dec 2026:** Completed Stage 2. Finalised the grading rules, tested whether sending whole sections would help (it wouldn't, at twice the cost), and concluded that a cached full document is the right choice at this size. Defined Stage 4 (grounded Easy Read assistant) and the governance approach. Started this case study.
 * **11–12 Dec 2026:** Ran the retrieval study: full-document against top-3 pages, cost and latency logging, a recall analysis against the correct pages, and a described-pages index with a control. Found the grader problem and began revising the grading rules.
