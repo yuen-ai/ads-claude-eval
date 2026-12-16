@@ -1,6 +1,6 @@
 # Glossary draft for the Easy Read assistant
 
-**Status: approved 15 December 2026, with "inquiry" added. The approved version is `Approved_Glossary_v1.0.md`. Version 1.1 (16 December 2026) adds "Government": see `Approved_Glossary_v1.1.md`.** The assistant uses this glossary to explain hard words (framework rule L3). It replaces the official Easy Read guide's word list, because no licence for the guide's text could be found. For each word, mark **Approve**, **Change** or **Cut**.
+**Status: approved 15 December 2026, with "inquiry" added. The approved version is `Approved_Glossary_v1.0.md`. Version 1.1 (16 December 2026) adds "Government": see `Approved_Glossary_v1.1.md`. Version 1.2 (17 December 2026) shortens five entries to 15 words or fewer and makes the UN Convention entry one sentence: see `Approved_Glossary_v1.2.md`.** The assistant uses this glossary to explain hard words (framework rule L3). It replaces the official Easy Read guide's word list, because no licence for the guide's text could be found. For each word, mark **Approve**, **Change** or **Cut**.
 
 **How it was made:**
 

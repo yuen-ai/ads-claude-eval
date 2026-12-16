@@ -4,14 +4,15 @@ No API calls. Used by run_assistant.py; can also be run alone to self-test on th
     python stage4/checks.py
 """
 
+import functools
 import json
 import re
 from pathlib import Path
 
 STAGE4 = Path(__file__).resolve().parent
-PROMPT_FILE = STAGE4 / "Easy_Read_Assistant_Prompt_v0.3.md"
+PROMPT_FILE = STAGE4 / "Easy_Read_Assistant_Prompt_v0.4.md"
 KEY_POINTS_FILE = STAGE4 / "Approved_Key_Points_v1.0.md"
-GLOSSARY_FILE = STAGE4 / "Approved_Glossary_v1.1.md"
+GLOSSARY_FILE = STAGE4 / "Approved_Glossary_v1.2.md"
 
 ANSWER_BASIS = {"key_points", "source_document", "not_covered", "referral", "clarifying_question"}
 REFERRALS = {"none", "danger", "ndis", "unfair_treatment", "legal", "general_information"}
@@ -31,6 +32,20 @@ def system_prompt() -> str:
     if not match:
         raise ValueError(f"No code block under '## The prompt' in {PROMPT_FILE.name}")
     return match.group(1).strip()
+
+
+@functools.cache
+def referral_sentences() -> frozenset[str]:
+    """The approved referral wording, sentence by sentence, from the prompt's '## Approved referral list' section.
+    Lines ending in ':' are entry labels, not wording. Not counted by L5 (decided 17 Dec 2026)."""
+    section = system_prompt().split("## Approved referral list", 1)[1].split("\n## ", 1)[0]
+    lines = [l for l in section.splitlines() if l.strip() and not l.rstrip().endswith(":")]
+    return frozenset(plain(s) for l in lines for s in sentences(l))
+
+
+def plain(sentence: str) -> str:
+    """For matching approved wording: no bold or italics markers, lower case, single spaces."""
+    return " ".join(re.sub(r"[*_`]", "", sentence).lower().split())
 
 
 def approved_acronyms() -> set[str]:
@@ -151,10 +166,13 @@ def check_l1(answer: str) -> tuple[int, int]:
 
 
 def check_l5(answer: str) -> tuple[int, bool, bool]:
-    """(content sentences, over 5, ends with 'Do you want to know more?'). The source sentence (L7) and the
-    'Do you want to know more?' question are not counted. Guidance: reported only."""
+    """(content sentences, over 5, ends with 'Do you want to know more?'). The source sentence (L7), the
+    'Do you want to know more?' question and sentences of approved referral wording are not counted.
+    Guidance: reported only."""
     ss = sentences(answer)
-    content = [s for s in ss if not SOURCE_SENTENCE.match(s) and s.lower() != MORE_QUESTION]
+    referral = referral_sentences()
+    content = [s for s in ss if not SOURCE_SENTENCE.match(s) and s.lower() != MORE_QUESTION
+               and plain(s) not in referral]
     asks_more = any(s.lower() == MORE_QUESTION for s in ss[-2:])
     return len(content), len(content) > 5, asks_more
 

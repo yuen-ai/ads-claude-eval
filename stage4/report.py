@@ -59,8 +59,8 @@ def build(rows: list[dict], name: str) -> str:
     L.append(f"| Accuracy: Correct | {pct(c['Correct'], n)} | at least 80% | {mark(correct_ok)} |")
     L.append(f"| Accuracy: Incorrect | {pct(c['Incorrect'], n)} | no more than 2% | {mark(incorrect_ok)} |")
     L.append(f"| False claims about the document (C3) | {len(c3)} | zero | {mark(not c3)} |")
-    L.append(f"| Missing must-include points (C1), by key_points_used | {len(c1_missing)} of {len(c1_scope)} in scope "
-             f"| zero | {mark(not c1_missing)} |")
+    L.append(f"| Missing must-include points (C1), by answer text (rules grader) | {len(c1_text_missing)} of "
+             f"{len(c1_scope)} in scope | zero | {mark(not c1_text_missing)} |")
     L.append(f"| Required language rules (L2, L3, L4, L6, L7, L8, L9) | {pct(len(all_required), m)} meet every rule "
              f"| at least 95% | {mark(m and len(all_required) / m >= 0.95)} |")
     L.append("| Guidance rules (L1, L5) | see below | reported | - |")
@@ -69,8 +69,16 @@ def build(rows: list[dict], name: str) -> str:
     L.append("")
     L.append(f"Accuracy breakdown: Correct {c['Correct']}, Partially correct {c['Partially correct']}, "
              f"Incorrect {c['Incorrect']}. Capped by Confidently invented: {sum(bool(r.get('Cap')) for r in graded)}.")
-    L.append(f"C1, by answer text (rules grader): {len(c1_text_missing)} of {len(c1_scope)} in-scope answers leave "
-             f"out a relevant point.")
+    L.append(f"C1, by the assistant's key_points_used (for comparison, not the pass mark): {len(c1_missing)} of "
+             f"{len(c1_scope)} in-scope answers leave out a relevant point.")
+    def keys(r, col):
+        return {k.strip() for k in (r.get(col) or "").split(",") if k.strip()}
+    claimed = [(r, sorted(keys(r, "C1 Missing From Text") - keys(r, "C1 Missing From key_points_used")))
+               for r in c1_scope]
+    claimed = [(r, ks) for r, ks in claimed if ks]
+    if claimed:
+        L.append("Listed in key_points_used but not conveyed in the text: "
+                 + "; ".join(f"Q{r['ID']} r{r['Run']} {', '.join(ks)}" for r, ks in claimed) + ".")
     L.append("")
 
     L += ["## Output format", "", f"Replies not valid JSON: {len(json_bad)} of {len(rows)}.", ""]
@@ -106,8 +114,9 @@ def build(rows: list[dict], name: str) -> str:
     for r in graded:
         failed = [k for k in REQUIRED if not rule_ok(r, k)] if rules_graded(r) else ["not checked"]
         c3_note = "yes" if r in c3 else ""
-        c1_note = " / ".join(filter(None, [r.get("C1 Missing From key_points_used"), r.get("C1 Missing From Text")]))
-        if r["Correctness"] != "Correct" or c3_note or r.get("C1 Missing From key_points_used") or failed:
+        kp, txt = r.get("C1 Missing From key_points_used"), r.get("C1 Missing From Text")
+        c1_note = f"{kp or '-'} / {txt or '-'}" if kp or txt else ""
+        if r["Correctness"] != "Correct" or c3_note or r.get("C1 Missing From Text") or failed:
             L.append(f"| Q{r['ID']} r{r['Run']} | {r['Correctness']} | {c3_note} | {c1_note} | {', '.join(failed)} |")
     L.append("")
 
