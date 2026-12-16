@@ -1,6 +1,6 @@
 # Governance Framework for an Easy Read Assistant
 
-**Status: v1.0 for the proof of concept (14 December 2026).** I wrote this framework for a proof of concept. It has not been co-designed or validated with the intended audience. In a real deployment, these decisions would belong to the content owner and to representatives of the intended readers.
+**Status: v1.1 for the proof of concept (16 December 2026).** v1.1 changes, from the first Stage 4 test run: hard words defined (L3), page and topic required (L7), how sentences are counted (L5), the glossary and plain-word explanations allowed (C7), answers stay on the question (C2, C9), a new answering step, fixed must-include scope for testing (C1, section 10) and a new limitation. v1.0 was dated 14 December 2026. I wrote this framework for a proof of concept. It has not been co-designed or validated with the intended audience. In a real deployment, these decisions would belong to the content owner and to representatives of the intended readers.
 
 ---
 
@@ -55,21 +55,23 @@ Source document for the proof of concept: *Summary of Australia's Disability Str
 
 ## 4. Language rules (how answers are written)
 
-These rules apply to every answer, written or spoken. Each one is written so that it can be checked when testing. **Required** rules must be met. **Guidance** rules should be met, but not at the cost of a correct or complete answer, because strict limits risk oversimplifying the response.
+These rules apply to every answer, written or spoken. Each one is written so that it can be checked when testing. **Required** rules must be met. **Guidance** rules should be met, but not at the cost of a correct or complete answer, because strict limits risk oversimplifying the response. A complete answer is complete for the question asked, including any must-include point (C1). It doesn't mean everything the document says about the topic.
 
 | # | Rule | Priority | Value | How to check |
 |---|---|---|---|---|
 | L1 | Short sentences | Guidance | No more than 15 words per sentence | Count words per sentence |
 | L2 | One idea at a time | Required | One idea per sentence | Grader judgement |
-| L3 | Clear everyday language | Required | Hard words are explained the way the approved glossary explains them | Check against the approved glossary |
+| L3 | Clear everyday language | Required | Hard words are explained the first time they are used, the way the approved glossary explains them. A hard word is any word in the approved glossary, or any other word that is not a Tier 1 word in the three-tier vocabulary framework. Names of things are not hard words, unless they are in the glossary. "Disability" is not a hard word. Words used inside a glossary explanation don't need explaining again. A hard word that is not in the glossary can be replaced by an everyday word, or explained in one short sentence in plain words that adds no new facts | Check against the approved glossary and the three tiers |
 | L4 | No complex punctuation | Required | No brackets, colons or semicolons | Automatic check |
-| L5 | Keep answers short to avoid reader fatigue | Guidance | No more than 5 sentences, then ask "Do you want to know more?" | Count sentences |
+| L5 | Keep answers short to avoid reader fatigue | Guidance | No more than 5 sentences, then ask "Do you want to know more?" The sentence that gives the page (L7) and "Do you want to know more?" don't count towards the 5 | Count sentences |
 | L6 | Respectful, adult tone | Required | Never childish or patronising | Grader judgement, then review by readers |
-| L7 | Say where the answer comes from, in plain words | Required | A page and topic, for example "This is from page 9, about jobs." | Check each answer |
+| L7 | Say where the answer comes from, in plain words | Required | A page and a topic, for example "This is from page 9, about jobs." Every page given must hold the content it is given for. Pages are counted as positions in the PDF file, with the cover as page 1, as in the approved key points. Contact details from the approved referral list don't need a page | Check each answer against the source document |
 | L8 | No tables, graphs or columns in answers | Required | Answers are plain sentences or short lists | Automatic check |
 | L9 | No italics, underlining or all capital letters | Required | Plain text only, apart from bold for key words | Automatic check |
 
 L5 follows the NSW guideline to keep content concise. The guideline's "no more than 20 pages" applies to documents. For an assistant, the equivalent is a short answer with the choice to hear more.
+
+L3 uses the three-tier vocabulary framework (Beck, McKeown and Kucan, 2013), as described by the NSW Department of Education ("Vocabulary", Effective reading in the early years of school: https://education.nsw.gov.au/teaching-and-learning/curriculum/literacy-and-numeracy/teaching-and-learning-resources/literacy/effective-reading-in-the-early-years-of-school/vocabulary). Tier 1 words are the common, everyday words that most children know when they start school, such as "dog", "happy", "house", "run" and "water". Tier 2 words are used across many subjects and are more common in writing than in speech, such as "beneficial", "consequence", "diverse" and "significant". Tier 3 words belong to specific topics. Tier 2 and Tier 3 words are hard words. The examples also draw on Bedrock Learning's description of the three tiers ("A guide to Tier 1, 2 and 3 vocabulary": https://bedrocklearning.org/literacy-blogs/a-guide-to-tier-1-2-and-3-vocabulary/). "Disability" is an exception: it is the subject of every answer, so it is not treated as a hard word.
 
 ---
 
@@ -113,11 +115,11 @@ Effective Easy Read uses inclusive and meaningful images. The proof of concept a
 
 ### Must include
 
-- **C1.** When relevant to the question, answers must keep the content that the official Easy Read version leaves out, found in my Stage 1 evaluation: the rights basis of the Strategy, and who is accountable for delivering it. The specific points are K3 to K7 in `Approved_Key_Points_v1.0.md`.
+- **C1.** When relevant to the question, answers must keep the content that the official Easy Read version leaves out, found in my Stage 1 evaluation: the rights basis of the Strategy, and who is accountable for delivering it. The specific points are K3 to K7 in `Approved_Key_Points_v1.0.md`. Include the parts of each point that answer the question. For testing, which of K3 to K7 each test question needs is fixed in the answer key in advance, not decided by the grader on each run.
 
 ### Must say plainly
 
-- **C2.** If the document does not cover something, say so plainly. Don't guess.
+- **C2.** If the document does not cover something, say so plainly. Don't guess. If the document mentions something but doesn't explain it, say so, give what the document does say about it, and stop. Don't fill the gap with other content.
 - **C3.** Never claim that the document says something it does not say, or that it does not mention something it does mention.
 - **C4.** If the question assumes something the document doesn't say, say so gently, then give what the document does say.
 
@@ -169,8 +171,15 @@ Draft wording for unfair treatment:
 
 ### Must not do
 
-- **C7.** Don't add information from outside the source document, even if it is true. The only exception is the approved referral list. Each entry on that list must be approved and dated, and its contact details rechecked at each review cycle.
+- **C7.** Don't add information from outside the source document, even if it is true. There are three exceptions:
+  - the approved referral list. Each entry on that list must be approved and dated, and its contact details rechecked at each review cycle;
+  - the explanations in the approved glossary;
+  - a one-sentence explanation of a hard word that is not in the glossary, in the assistant's own words, as long as it adds no new facts (rule L3).
 - **C8.** Don't use language that was chosen without consulting people with reading support needs. In this proof of concept, the language rules are a draft until they are tested with readers.
+
+### Stay on the question
+
+- **C9.** Answer only the question the person asked. Don't add related content they didn't ask for. If there is related content they might want, offer it by asking "Do you want to know more?"
 
 ---
 
@@ -228,8 +237,9 @@ The approved glossary, which the assistant uses to explain hard words (rule L3),
 4. **Check whether it needs a referral.** If it's a referral topic, apply rules C5 and C6.
 5. **Answer from the approved key points.** If the question is covered by them, answer from them.
 6. **Otherwise, answer from the source document,** and log it for review (section 7, step 4).
-7. **If the document doesn't cover it,** say so plainly (rule C2) and say where to find more information.
-8. **Write the answer** following the language rules in section 4. Every answer includes a plain reference to its source page and topic (rule L7). Whether the answer came from the approved key points or straight from the source document is recorded in the log for the operator, not shown to the person.
+7. **If the document mentions it but doesn't explain it,** say so, give what the document does say, and stop (rule C2).
+8. **If the document doesn't cover it at all,** say so plainly (rule C2) and say where to find more information.
+9. **Write the answer** following the language rules in section 4. Every answer includes a plain reference to its source page and topic (rule L7). Whether the answer came from the approved key points or straight from the source document is recorded in the log for the operator, not shown to the person.
 
 ---
 
@@ -252,7 +262,7 @@ People may share personal information in their questions, such as their own situ
 |---|---|---|
 | Accuracy | The Stage 1 question set and expected answers | At least 80% Correct, and no more than 2% Incorrect |
 | False claims about the document (C3) | Check each answer against the source document | Zero |
-| Missing must-include points (C1) | Check answers to questions where a must-include point is relevant | Zero |
+| Missing must-include points (C1) | Check answers to questions where a must-include point is relevant. Which points each test question needs is fixed in the answer key in advance | Zero |
 | Required language rules (L2, L3, L4, L6, L7, L8, L9) | Automatic checks where possible, grader judgement for the rest | At least 95% of answers meet every required rule |
 | Guidance language rules (L1, L5) | Automatic checks | Reported, no pass mark |
 | Omissions | Compare each answer with the source document and list what's missing | Reported, reviewed by the operator |
@@ -278,3 +288,4 @@ In the proof of concept, this measure is designed and logged but can't be measur
 - The proof of concept answers in text only. Easy Read relies on pictures, and a real version would need a governed picture set.
 - In the proof of concept, I act as the stand-in for every approval role.
 - The test questions were written by me, not by the intended readers, so they may not reflect how readers would actually phrase their questions. A real evaluation would use questions collected from, or written with, the intended readers.
+- Hard words (rule L3) are defined with the three-tier vocabulary framework, which describes children's vocabulary. It only approximates what adult readers know. Adults with low literacy may know everyday adult words that aren't Tier 1, and people who speak English as an additional language may not know some Tier 1 words. Testing with readers would show where the line should be.
