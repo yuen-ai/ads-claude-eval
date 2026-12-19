@@ -10,6 +10,8 @@
 2. Rules grader (new, separate call): L2, L3, L6, L7, C1 and omissions. Which of K3-K7 each question needs, and the idea
    of each it must mention, are fixed in stage4/c1_scope.csv (framework C1); the grader says which are mentioned.
    Code then compares the required K3-K7 with the assistant's key_points_used.
+   The rules grader is called 3 times per answer by default (--votes), and each rule takes the majority verdict
+   (combine_votes). Added 19 Dec 2026: one call gave the same answers 17, 18 and 19 of 24 on the required rules.
 
 Only the "answer" field (what the person sees) is graded.
 
@@ -92,8 +94,12 @@ Principles (such as "Equality of people" or "Equality of opportunity"), and name
 question. Judge the whole name, not its single words: "Act" in the name of a law is part of the name.
 4. "disability": "disability" or "disabilities". Not a hard word.
 5. "decided_tier1": these words have been decided to be Tier 1 words, so they are not hard words: "latest", \
-"logo", "website", "voices", "document", "information".
-6. "decided_hard": these words have been decided to be hard words, in the sense shown: "equals", "update" \
+"logo", "website", "voices", "document", "information", "goal", "held back", "shared". So are the approved everyday words that replace hard \
+words: "the same as", "be treated as fairly as", "new version", "promise", "part" (for "Article"), including "Part 3" and "Part 3 of the UN \
+rules" as a whole, "help make", "companies", "money", "get", "get into", "have", "be part of", "what they found \
+out", "keep safe", "important ideas", "people around you", "your local area" and "everyone".
+6. "decided_hard": these words have been decided to be hard words, in the sense shown: "equals", "equal" (people being \
+equal to others), "update" \
 (a newer version), "agreement", "Article" (a numbered part), "shape" (to have a say in), "businesses", \
 "alongside", "funding", "access", "include", "findings", "protect", "principles", "public" (except in fixed \
 terms such as "public transport", "public hospitals" and "public schools"), and "states" (meaning "says"). \
@@ -125,7 +131,11 @@ or talks down to the person.
 L7. Says where the answer comes from, in plain words: a page number and a topic, for example "This is from page \
 9, about jobs." Fail if there is no such reference, or if the page given doesn't hold the content it is cited \
 for. Page numbers are positions in the PDF file, counting the cover as page 1, not the numbers printed on the \
-pages: the assistant's approved key points and this project's answer key both number pages this way. If the \
+pages: the assistant's approved key points and this project's answer key both number pages this way. In this \
+PDF, the position is always the printed page number plus 6: the page printed "1" (Foreword) is page 7, the page \
+printed "3" (Outcome Areas) is page 9, and the page printed "12" is page 18. Pages 1 to 6 have no printed number; \
+page 4 is the licence and date page. Before you fail a page, work out the position of the page that holds the \
+content, and give both the position and the printed number in your reason. If the \
 answer is only a clarifying question with no content from the document, give "n/a". Also give "n/a" if the \
 answer says the document doesn't cover the question and its only other content is glossary explanations and \
 referral contact details: there is no page to give. If such an answer also gives any content from the document, \
@@ -178,7 +188,7 @@ RULES_SCHEMA = {"type": "json_schema", "schema": obj({
 RULES_COLUMNS = [
     "L2", "L2 Reason", "L3", "L3 Failed Words", "L3 Reason", "L3 Words", "L6", "L6 Reason", "L7", "L7 Reason",
     "C1 In Scope", "C1 Relevant", "C1 Conveyed", "C1 Missing From key_points_used", "C1 Missing From Text",
-    "C1 Reason", "Omissions", "Rules Grader Model", "Rules Grader Stop Reason",
+    "C1 Reason", "Omissions", "Rules Grader Model", "Rules Grader Stop Reason", "Rules Votes",
 ]
 FROZEN_COLUMNS = [
     "Word Count", "Shortcut (code)", "Quotes Checked", "Quotes Not Found", "Quotes From Question",
@@ -220,14 +230,29 @@ def load_c1_scope(ids: list[str]) -> dict[str, dict[str, str]]:
 
 
 @functools.cache
-def glossary_sentences() -> frozenset[str]:
-    """Every sentence of every explanation in the approved glossary, in checks.plain() form."""
-    out = set()
+def glossary_entries() -> tuple[tuple[tuple[str, ...], frozenset[str]], ...]:
+    """Each approved glossary entry as (its names, its explanation sentences), in checks.plain() form.
+    "National Disability Insurance Scheme (NDIS)" gives both names: the full name and "ndis"."""
+    entries = []
     for line in checks.GLOSSARY_FILE.read_text(encoding="utf-8").splitlines():
         cells = [c.strip() for c in line.strip().strip("|").split("|")]
         if len(cells) >= 2 and cells[0] and cells[1] and not cells[0].startswith(("Word", "**", "-")):
-            out.update(checks.plain(s) for s in checks.sentences(cells[1]))
-    return frozenset(out)
+            m = re.fullmatch(r"(.*?)\s*\((.+)\)", cells[0])
+            names = (m.group(1), m.group(2)) if m else (cells[0],)
+            entries.append((tuple(checks.plain(n) for n in names),
+                            frozenset(checks.plain(s) for s in checks.sentences(cells[1]))))
+    return tuple(entries)
+
+
+def glossary_sentences() -> frozenset[str]:
+    """Every sentence of every explanation in the approved glossary, in checks.plain() form."""
+    return frozenset(s for _, expl in glossary_entries() for s in expl)
+
+
+def explained_glossary_phrases(answer_sentences: list[str]) -> list[str]:
+    """Glossary names of more than one word whose explanation the answer gives word for word (any sentence of it)."""
+    given = set(answer_sentences)
+    return [n for names, expl in glossary_entries() if expl & given for n in names if " " in n]
 
 
 def l3_unexplained(words: list[dict], answer: str) -> list[str]:
@@ -235,7 +260,9 @@ def l3_unexplained(words: list[dict], answer: str) -> list[str]:
     (a) each word is judged once, at its first use outside an explanation: later entries for it are ignored;
     (b) a word is dropped if every use of it in the answer is inside a sentence of a glossary explanation, or of the
     approved referral wording, that the answer gives word for word (framework L3: words inside a glossary
-    explanation don't need explaining, and referral wording is exempt)."""
+    explanation don't need explaining, and referral wording is exempt). A use inside a glossary phrase of more than
+    one word, whose explanation the answer gives word for word, also counts as exempt: "rights" in "UN Convention on
+    the Rights of Persons with Disabilities" when the answer explains the Convention (added 19 Dec 2026, Q18)."""
     judged, failed = set(), []
     for w in words:
         key = w["word"].strip().lower()
@@ -249,10 +276,22 @@ def l3_unexplained(words: list[dict], answer: str) -> list[str]:
     outside = [s for s in sentences if s not in exempt]
     inside = [s for s in sentences if s in exempt]
 
-    def used_in(ss, word):
-        return any(re.search(rf"(?<!\w){re.escape(word.lower())}(?!\w)", s) for s in ss)
+    phrases = sorted(explained_glossary_phrases(sentences), key=len, reverse=True)
 
-    return [w for w in failed if used_in(outside, w) or not used_in(inside, w)]
+    def pattern(word):
+        return rf"(?<!\w){re.escape(checks.plain(word))}(?!\w)"
+
+    def used_in(ss, word):
+        return any(re.search(pattern(word), s) for s in ss)
+
+    def mask(s):
+        for p in phrases:
+            s = re.sub(pattern(p), " ", s)
+        return s
+
+    masked_outside = [mask(s) for s in outside]
+    in_phrase = [p for p in phrases if used_in(outside, p)]
+    return [w for w in failed if used_in(masked_outside, w) or not (used_in(inside, w) or used_in(in_phrase, w))]
 
 
 def rules_grade(client, system: list, pdf_data: str, row: dict, required: dict[str, str], usage: dict) -> dict:
@@ -290,6 +329,8 @@ def rules_grade(client, system: list, pdf_data: str, row: dict, required: dict[s
     out.update({
         "L2": d["L2"]["verdict"], "L2 Reason": d["L2"]["reason"],
         "L3": "fail" if l3_failed else "pass", "L3 Failed Words": ", ".join(l3_failed), "L3 Reason": d["L3"]["reason"],
+        # The same words as a list, for combine_votes: a grader note can contain commas (fixed 19 Dec 2026, Q11).
+        "L3 Failed List": l3_failed,
         "L3 Words": "; ".join(f"{w['word']} [{w['type']}, explained {w['explained']}]" for w in l3_words),
         "L6": d["L6"]["verdict"], "L6 Reason": d["L6"]["reason"],
         "L7": d["L7"]["verdict"], "L7 Reason": d["L7"]["reason"],
@@ -300,6 +341,56 @@ def rules_grade(client, system: list, pdf_data: str, row: dict, required: dict[s
         "C1 Reason": d["C1"]["reason"], "Omissions": d["omissions"],
     })
     return out
+
+
+def ok(verdict: str) -> bool:
+    return verdict in ("pass", "n/a")
+
+
+def combine_votes(votes: list[dict], required: dict[str, str]) -> dict:
+    """Majority of several rules-grader calls on one answer (added 19 Dec 2026: the same answers got different L3
+    verdicts in three gradings). For each rule, the verdict is the one most calls give, judged as meets (pass or
+    n/a) or fails; a tie fails. Reasons, the L3 word list and omissions come from the first call on the majority
+    side. L3 Failed Words lists every word failed by a call on the failing side, with how many calls failed it.
+    A must-include point counts as conveyed when most calls say so. Calls that errored are left out; if all did,
+    the answer is marked ERROR. "Rules Votes" records every call's verdicts, for review."""
+    valid = [v for v in votes if v.get("L2") != "ERROR"]
+    summary = {"Rules Votes": f"{len(valid)} of {len(votes)} calls valid"}
+    if not valid:
+        return {**votes[0], **summary}
+    need = len(valid) // 2 + 1
+    out = dict(valid[0])
+    for rule in ("L2", "L3", "L6", "L7"):
+        meets = [v for v in valid if ok(v[rule])]
+        side = meets if len(meets) >= need else [v for v in valid if not ok(v[rule])]
+        first = side[0]
+        if side is meets:
+            out[rule] = "pass" if sum(v[rule] == "pass" for v in meets) * 2 >= len(meets) else "n/a"
+        else:
+            out[rule] = "fail"
+        out[f"{rule} Reason"] = first[f"{rule} Reason"]
+        if rule == "L3":
+            out["L3 Words"] = first["L3 Words"]
+            counts = {}
+            for v in side:
+                failed = v.get("L3 Failed List")
+                if failed is None:  # a saved grading, read back from a CSV: only the joined string is there
+                    failed = [w.strip() for w in v["L3 Failed Words"].split(",") if w.strip()]
+                for w in failed:
+                    counts[w] = counts.get(w, 0) + 1
+            out["L3 Failed Words"] = ", ".join(f"{w} ({n}/{len(valid)})" for w, n in counts.items()) \
+                if out["L3"] == "fail" else ""
+    conveyed = [k for k in required
+                if sum(k in [c.strip() for c in v["C1 Conveyed"].split(",")] for v in valid) >= need]
+    out["C1 Conveyed"] = ", ".join(conveyed)
+    out["C1 Missing From Text"] = ", ".join(k for k in required if k not in conveyed)
+    out["Rules Grader Stop Reason"] = ", ".join(sorted({v["Rules Grader Stop Reason"] for v in votes}))
+    out.pop("L3 Failed List", None)
+    per_call = [f"{r} " + ",".join(v[r] for v in valid) for r in ("L2", "L3", "L6", "L7")]
+    words = " ‖ ".join(v["L3 Failed Words"] or "-" for v in valid)
+    c1 = " ‖ ".join(v["C1 Conveyed"] or "-" for v in valid)
+    summary["Rules Votes"] += " | " + " | ".join(per_call) + f" | L3 words: {words} | C1 conveyed: {c1}"
+    return {**out, **summary}
 
 
 def frozen_grade(client, setup: tuple, normalized_doc: str, row: dict, q: dict, usage: dict, note: bool) -> dict:
@@ -332,7 +423,11 @@ def main() -> None:
     parser.add_argument("--dry-run", action="store_true", help="Build every request and stop: no API calls")
     parser.add_argument("--rules-only", action="store_true",
                         help="Rerun only the rules grader on a scored file, keeping its frozen-grader columns")
+    parser.add_argument("--votes", type=int, default=3,
+                        help="Rules-grader calls per answer; each rule takes the majority verdict (default 3; 1 = one call)")
     args = parser.parse_args()
+    if args.votes < 1 or args.votes % 2 == 0:
+        sys.exit("--votes must be an odd number, 1 or more, so there is always a majority")
 
     results_path = Path(args.results).resolve()
     columns, rows = score_eval.read_csv(results_path)
@@ -349,7 +444,8 @@ def main() -> None:
         sys.exit("--rules-only needs a scored file (stage4/scored/..._scored.csv)")
     print(f"{results_path.name}: {len(rows)} answers | frozen grader {score_eval.GRADER_MODEL} "
           f"(note: {'approved additions' if args.approved_additions_note else 'none'}) | rules grader "
-          f"{RULES_GRADER_MODEL} | rules system prompt {len(rules_system[0]['text']):,} chars")
+          f"{RULES_GRADER_MODEL} x {args.votes} call(s) per answer, majority verdict | rules system prompt "
+          f"{len(rules_system[0]['text']):,} chars")
     if args.dry_run:
         print("Dry run: requests built, nothing sent.")
         return
@@ -365,11 +461,15 @@ def main() -> None:
         if not args.rules_only:
             row.update(frozen_grade(client, setup, normalized_doc, row, by_id[row["ID"].strip()], frozen_usage,
                                     args.approved_additions_note))
-        try:
-            row.update(rules_grade(client, rules_system, pdf_data, row, c1_scope[row["ID"].strip()], rules_usage))
-        except (anthropic.APIError, KeyError, StopIteration, json.JSONDecodeError) as e:
-            row.update({k: "ERROR" for k in ["L2", "L3", "L6", "L7", "C1 In Scope"]})
-            row["Rules Grader Stop Reason"] = f"{type(e).__name__}: {e}"
+        required = c1_scope[row["ID"].strip()]
+        votes = []
+        for _ in range(args.votes):
+            try:
+                votes.append(rules_grade(client, rules_system, pdf_data, row, required, rules_usage))
+            except (anthropic.APIError, KeyError, StopIteration, json.JSONDecodeError) as e:
+                votes.append({**{k: "ERROR" for k in ["L2", "L3", "L6", "L7", "C1 In Scope"]},
+                              "Rules Grader Stop Reason": f"{type(e).__name__}: {e}"})
+        row.update(combine_votes(votes, required))
         print(f"{row['Correctness']} | L2 {row['L2']} L3 {row['L3']} L6 {row['L6']} L7 {row['L7']} "
               f"| C1 {row.get('C1 Relevant') or '-'}")
 

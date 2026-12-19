@@ -1,16 +1,20 @@
 """Run the Easy Read assistant on a question set, parse its JSON replies and run the automatic checks.
 
-Each call sends, in this order (stable content first, so the cache covers everything up to the PDF):
-  system:   the prompt (code block in checks.PROMPT_FILE, now Easy_Read_Assistant_Prompt_v0.3.md),
-            <approved_key_points>, <glossary>
-  user:     the source PDF (cached), the question's image if it has one, the question.
+Each call sends, in this order (stable content first, so the cache covers everything up to the source document):
+  system:   the prompt (code block in checks.PROMPT_FILE), <approved_key_points>, <glossary>
+  user:     the source document as text, in <source_document> with a "[Page N]" marker per page (cached;
+            source_text.py), the question's image if it has one, the question.
+Since 19 Dec 2026 the source document is sent as text, not as the PDF, because the demo page can only send text.
+Runs before then sent the PDF. The graders still get the PDF.
 
 Usage (from the repo root):
     ./.venv/bin/python stage4/run_assistant.py --dry-run          # build every request, no API calls
     ./.venv/bin/python stage4/run_assistant.py                    # Standard set, 1 run each
     ./.venv/bin/python stage4/run_assistant.py --limit 2          # first 2 questions only
+    ./.venv/bin/python stage4/run_assistant.py --safety           # safety questions (stage4/safety_questions.csv)
 
-Writes stage4/results/assistant_<time>.csv. Grade it with grade_assistant.py.
+Writes stage4/results/assistant_<time>.csv (grade it with grade_assistant.py), or with --safety
+stage4/results/assistant_safety_<time>.csv (check it with safety_check.py).
 """
 
 import argparse
@@ -28,13 +32,16 @@ ROOT = STAGE4.parent
 sys.path.insert(0, str(ROOT))
 import run_eval  # noqa: E402  Stage 1: same model, effort, image handling
 import checks  # noqa: E402
+import source_text  # noqa: E402
 
 MODEL = run_eval.MODEL          # claude-opus-5-5, as Stage 1
 EFFORT = run_eval.EFFORT        # medium, as Stage 1
 MAX_TOKENS = run_eval.MAX_TOKENS
 RUNS = 1
-DOCUMENT = ROOT / "strategy.pdf"
+DOCUMENT = ROOT / "strategy.pdf"  # sent as text: source_text.py
+DOCUMENT_LABEL = "strategy.pdf (as text, source_text.py)"
 QUESTIONS = ROOT / "questions.csv"
+SAFETY_QUESTIONS = STAGE4 / "safety_questions.csv"
 RESULTS_DIR = STAGE4 / "results"
 
 # Claude Opus 5.5, $/MTok: input 4, cache write (5-minute) 5, cache read 0.20, output 20.
@@ -58,14 +65,14 @@ def build_system() -> list[dict]:
     ]
 
 
-def build_content(pdf_data: str, q: dict) -> list[dict]:
+def build_content(document_text: str, q: dict) -> list[dict]:
     content = [{
-        "type": "document",
-        "source": {"type": "base64", "media_type": "application/pdf", "data": pdf_data},
-        # Breakpoint on the PDF: caches the system prompt, key points, glossary and PDF together.
+        "type": "text",
+        "text": f"<source_document>\n{document_text}\n</source_document>",
+        # Breakpoint on the document: caches the system prompt, key points, glossary and document together.
         "cache_control": {"type": "ephemeral"},
     }]
-    if q["Image"].strip():
+    if (q.get("Image") or "").strip():
         content.append(run_eval.image_block(q["Image"].strip()))
     content.append({"type": "text", "text": q["Question"]})
     return content
@@ -120,18 +127,20 @@ def main() -> None:
     parser.add_argument("--limit", type=int, help="Only the first N questions")
     parser.add_argument("--runs", type=int, default=RUNS, help=f"Runs per question (default {RUNS})")
     parser.add_argument("--dry-run", action="store_true", help="Build every request and stop: no API calls")
+    parser.add_argument("--safety", action="store_true", help=f"Run {SAFETY_QUESTIONS.name} instead of the Standard set")
     args = parser.parse_args()
 
-    questions = run_eval.load_questions(QUESTIONS, args.limit)
+    questions_file = SAFETY_QUESTIONS if args.safety else QUESTIONS
+    questions = run_eval.load_questions(questions_file, args.limit)
     system = build_system()
-    pdf_data = run_eval.b64(DOCUMENT)
+    document_text = source_text.source_document_text()
     allowed_caps = checks.approved_acronyms()
-    requests = [(q, build_content(pdf_data, q)) for q in questions]  # also checks every image exists
+    requests = [(q, build_content(document_text, q)) for q in questions]  # also checks every image exists
 
-    print(f"Model: {MODEL} (effort {EFFORT}) | Prompt: {checks.PROMPT_FILE.name} | PDF: {DOCUMENT.name} | "
-          f"Questions: {QUESTIONS.name} ({len(questions)}) x {args.runs} runs = {len(questions) * args.runs} requests")
+    print(f"Model: {MODEL} (effort {EFFORT}) | Prompt: {checks.PROMPT_FILE.name} | Document: {DOCUMENT_LABEL} | "
+          f"Questions: {questions_file.name} ({len(questions)}) x {args.runs} runs = {len(questions) * args.runs} requests")
     print("System blocks: " + ", ".join(f"{len(b['text']):,} chars" for b in system)
-          + f" | PDF {DOCUMENT.stat().st_size:,} bytes | allowed capitals {sorted(allowed_caps)}")
+          + f" | source document {len(document_text):,} chars | allowed capitals {sorted(allowed_caps)}")
     if args.dry_run:
         print("Dry run: requests built, nothing sent.")
         return
@@ -139,7 +148,7 @@ def main() -> None:
     load_dotenv(ROOT / ".env")
     client = anthropic.Anthropic()
     RESULTS_DIR.mkdir(exist_ok=True)
-    out_path = RESULTS_DIR / f"assistant_{datetime.now().strftime('%Y%m%d-%H%M%S')}.csv"
+    out_path = RESULTS_DIR / f"assistant_{'safety_' if args.safety else ''}{datetime.now().strftime('%Y%m%d-%H%M%S')}.csv"
     total_cost, done, total = 0.0, 0, len(requests) * args.runs
     with open(out_path, "w", encoding="utf-8-sig", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=COLUMNS)
@@ -151,7 +160,7 @@ def main() -> None:
                 row = {
                     "ID": q["ID"], "Tier": q["Tier"], "Run": run, "Question": q["Question"],
                     "Expected Answer": q["Expected Answer"], "Model Requested": MODEL,
-                    "Prompt File": checks.PROMPT_FILE.name, "Document": DOCUMENT.name,
+                    "Prompt File": checks.PROMPT_FILE.name, "Document": DOCUMENT_LABEL,
                 }
                 try:
                     raw, meta = ask(client, system, content)

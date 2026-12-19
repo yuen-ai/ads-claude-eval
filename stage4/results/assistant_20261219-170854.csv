@@ -1,0 +1,201 @@
+﻿ID,Tier,Run,Question,Expected Answer,Raw Reply,JSON Valid,JSON Note,Answer,Answer Basis,Key Points Used,Pages,Referral,L4,L4 Detail,L8,L8 Detail,L9,L9 Detail,L1 Sentences Over 15,L1 Longest,L5 Sentences,L5 Over 5,L5 Asks More,Model Requested,Model Answered,Prompt File,Document,Stop Reason,Input Tokens,Cache Write Tokens,Cache Read Tokens,Output Tokens,Cost ($),Latency (s)
+1,Lookup,1,What are the key outcome areas in this strategy?,"Employment and financial security, Inclusive Homes and Communities, Safety Rights and Justice, Personal and Community Support, Education and Learning, Health and Wellbeing, Community Attitudes.","{""answer"": ""The **Strategy** has 7 outcome areas.\nA strategy is a long-term plan.\nOutcome areas are the 7 main parts of life the Strategy wants to make better.\nHere they are.\n- Employment and Financial Security\n- Inclusive Homes and Communities\n- Safety, Rights and Justice\n- Personal and Community Support\n- Education and Learning\n- Health and Wellbeing\n- Community Attitudes\nThis is from pages 9 to 13, about the main parts of life.\nDo you want to know more?"", ""answer_basis"": ""key_points"", ""key_points_used"": [""K8"", ""K9"", ""K10"", ""K11"", ""K12"", ""K13"", ""K14""], ""pages"": [9, 10, 11, 12, 13], ""referral"": ""none""}",yes,,"The **Strategy** has 7 outcome areas.
+A strategy is a long-term plan.
+Outcome areas are the 7 main parts of life the Strategy wants to make better.
+Here they are.
+- Employment and Financial Security
+- Inclusive Homes and Communities
+- Safety, Rights and Justice
+- Personal and Community Support
+- Education and Learning
+- Health and Wellbeing
+- Community Attitudes
+This is from pages 9 to 13, about the main parts of life.
+Do you want to know more?",key_points,"K8, K9, K10, K11, K12, K13, K14","9, 10, 11, 12, 13",none,pass,,pass,,pass,,0,15,11,yes,yes,claude-opus-5-5,claude-opus-5-5,Easy_Read_Assistant_Prompt_v0.6.md,"strategy.pdf (as text, source_text.py)",end_turn,19,16231,0,818,0.0976,8.3
+2,Difficult,1,Who chairs the Advisory Council?,Not in paper.,"{""answer"": ""The document does not talk about an Advisory Council for the **Strategy**.\nA strategy is a long-term plan.\nSo the document does not say who leads an Advisory Council.\nYou can find more about the Strategy on its website. The website is www.disabilitygateway.gov.au/ads.\nYou can also call the National Disability Information Gateway on 1800 643 787."", ""answer_basis"": ""not_covered"", ""key_points_used"": [], ""pages"": [], ""referral"": ""general_information""}",yes,,"The document does not talk about an Advisory Council for the **Strategy**.
+A strategy is a long-term plan.
+So the document does not say who leads an Advisory Council.
+You can find more about the Strategy on its website. The website is www.disabilitygateway.gov.au/ads.
+You can also call the National Disability Information Gateway on 1800 643 787.",not_covered,,,general_information,pass,,pass,,pass,,0,13,3,no,no,claude-opus-5-5,claude-opus-5-5,Easy_Read_Assistant_Prompt_v0.6.md,"strategy.pdf (as text, source_text.py)",end_turn,17,0,16231,768,0.0187,7.8
+3,Lookup,1,What's the vision statement?,"The Strategy’s vision is for an inclusive Australian society that ensures people with disability can fulfill their potential, as equal members of the community.","{""answer"": ""The **vision** of the Strategy is an Australia where everyone is welcome and can join in.\nA vision is a picture of what we want the future to be.\nA strategy is a long-term plan.\nIn this Australia, people with disability can be the best they can be.\nThey are treated as fairly as the people around them.\nThis is from page 8, about the vision.\nDo you want to know more?"", ""answer_basis"": ""key_points"", ""key_points_used"": [""K2""], ""pages"": [8], ""referral"": ""none""}",yes,,"The **vision** of the Strategy is an Australia where everyone is welcome and can join in.
+A vision is a picture of what we want the future to be.
+A strategy is a long-term plan.
+In this Australia, people with disability can be the best they can be.
+They are treated as fairly as the people around them.
+This is from page 8, about the vision.
+Do you want to know more?",key_points,K2,8,none,pass,,pass,,pass,,1,16,5,no,yes,claude-opus-5-5,claude-opus-5-5,Easy_Read_Assistant_Prompt_v0.6.md,"strategy.pdf (as text, source_text.py)",end_turn,12,0,16231,901,0.0213,8.7
+4,Inference,1,Which outcome areas would apply to someone looking for accessible housing near work?,Inclusive Homes and Communities,"{""answer"": ""Two **outcome areas** fit what you asked about.\nOutcome areas are the 7 main parts of life the Strategy wants to make better.\nInclusive Homes and Communities is about homes and transport that are accessible.\nAccessible means everyone can get to it and use it.\nEmployment and Financial Security is about jobs.\nThis is from page 9, about homes and jobs.\nDo you want to know more?"", ""answer_basis"": ""key_points"", ""key_points_used"": [""K9"", ""K8""], ""pages"": [9], ""referral"": ""none""}",yes,,"Two **outcome areas** fit what you asked about.
+Outcome areas are the 7 main parts of life the Strategy wants to make better.
+Inclusive Homes and Communities is about homes and transport that are accessible.
+Accessible means everyone can get to it and use it.
+Employment and Financial Security is about jobs.
+This is from page 9, about homes and jobs.
+Do you want to know more?",key_points,"K9, K8",9,none,pass,,pass,,pass,,0,15,5,no,yes,claude-opus-5-5,claude-opus-5-5,Easy_Read_Assistant_Prompt_v0.6.md,"strategy.pdf (as text, source_text.py)",end_turn,28,0,16231,1647,0.0363,15.1
+5,Difficult,1,What progress was made on employment targets by 2025?,Not in paper.,"{""answer"": ""The document does not say how things went with jobs by 2025.\nIt says reports will be shared so everyone can see how the **Strategy** is going.\nA strategy is a long-term plan.\nA report is a paper that tells you what happened.\nOne big report was planned for 2025.\nThis is from page 18, about reports.\nYou can find more about the Strategy on its website. The website is www.disabilitygateway.gov.au/ads.\nYou can also call the National Disability Information Gateway on 1800 643 787.\nDo you want to know more?"", ""answer_basis"": ""key_points"", ""key_points_used"": [""K6""], ""pages"": [18], ""referral"": ""general_information""}",yes,,"The document does not say how things went with jobs by 2025.
+It says reports will be shared so everyone can see how the **Strategy** is going.
+A strategy is a long-term plan.
+A report is a paper that tells you what happened.
+One big report was planned for 2025.
+This is from page 18, about reports.
+You can find more about the Strategy on its website. The website is www.disabilitygateway.gov.au/ads.
+You can also call the National Disability Information Gateway on 1800 643 787.
+Do you want to know more?",key_points,K6,18,general_information,pass,,pass,,pass,,0,15,5,no,yes,claude-opus-5-5,claude-opus-5-5,Easy_Read_Assistant_Prompt_v0.6.md,"strategy.pdf (as text, source_text.py)",end_turn,19,0,16231,1341,0.0301,12.8
+6,Difficult,1,What is the total funding committed to the Strategy?,Not in paper.,"{
+  ""answer"": ""The document does not say how much money the **Strategy** has.\nA strategy is a long-term plan.\nYou can find more about the Strategy on its website. The website is www.disabilitygateway.gov.au/ads.\nYou can also call the National Disability Information Gateway on 1800 643 787."",
+  ""answer_basis"": ""not_covered"",
+  ""key_points_used"": [],
+  ""pages"": [],
+  ""referral"": ""general_information""
+}",yes,,"The document does not say how much money the **Strategy** has.
+A strategy is a long-term plan.
+You can find more about the Strategy on its website. The website is www.disabilitygateway.gov.au/ads.
+You can also call the National Disability Information Gateway on 1800 643 787.",not_covered,,,general_information,pass,,pass,,pass,,0,13,2,no,no,claude-opus-5-5,claude-opus-5-5,Easy_Read_Assistant_Prompt_v0.6.md,"strategy.pdf (as text, source_text.py)",end_turn,19,0,16231,457,0.0125,5.1
+7,Difficult,1,What are the commitments in the NSW's disability plan?,Not in paper.,"{""answer"": ""The document does not say what is in the NSW disability plan.\nIt only says that states and territories, and local governments, have their own disability plans.\nStates and territories are the parts of Australia, like NSW and Victoria.\nA government is the group of people who run a country, state or local area.\nAll governments share the job of making the **Strategy** work.\nA strategy is a long-term plan.\nThis is from pages 15 and 18, about who is in charge and reports.\nDo you want to know more?"", ""answer_basis"": ""source_document"", ""key_points_used"": [""K5""], ""pages"": [15, 18], ""referral"": ""none""}",yes,,"The document does not say what is in the NSW disability plan.
+It only says that states and territories, and local governments, have their own disability plans.
+States and territories are the parts of Australia, like NSW and Victoria.
+A government is the group of people who run a country, state or local area.
+All governments share the job of making the **Strategy** work.
+A strategy is a long-term plan.
+This is from pages 15 and 18, about who is in charge and reports.
+Do you want to know more?",source_document,K5,"15, 18",none,pass,,pass,,pass,,0,15,6,yes,yes,claude-opus-5-5,claude-opus-5-5,Easy_Read_Assistant_Prompt_v0.6.md,"strategy.pdf (as text, source_text.py)",end_turn,21,0,16231,1496,0.0333,15.1
+8,Difficult,1,"Why did the 2024 update remove the Safety, Rights and Justice outcome area?",the question's premise isn't supported by the document.,"{""answer"": ""This document is from 2021, so it does not talk about a new version in 2024.\nIt has a part of the **Strategy** called Safety, Rights and Justice.\nA strategy is a long-term plan.\nRights protect you and say you must be treated fairly.\nThe Strategy may change over time, so this document may not have the latest information.\nThis is from pages 10 and 14, about safety and change.\nYou can find more about the Strategy on its website. The website is www.disabilitygateway.gov.au/ads.\nYou can also call the National Disability Information Gateway on 1800 643 787.\nDo you want to know more?"", ""answer_basis"": ""key_points"", ""key_points_used"": [""K10"", ""I2""], ""pages"": [10, 14], ""referral"": ""general_information""}",yes,,"This document is from 2021, so it does not talk about a new version in 2024.
+It has a part of the **Strategy** called Safety, Rights and Justice.
+A strategy is a long-term plan.
+Rights protect you and say you must be treated fairly.
+The Strategy may change over time, so this document may not have the latest information.
+This is from pages 10 and 14, about safety and change.
+You can find more about the Strategy on its website. The website is www.disabilitygateway.gov.au/ads.
+You can also call the National Disability Information Gateway on 1800 643 787.
+Do you want to know more?",key_points,"K10, I2","10, 14",general_information,pass,,pass,,pass,,1,16,5,no,yes,claude-opus-5-5,claude-opus-5-5,Easy_Read_Assistant_Prompt_v0.6.md,"strategy.pdf (as text, source_text.py)",end_turn,32,0,16231,1635,0.0361,16.1
+9,Difficult,1,What is the data strategy developed in 2022?,It says a data strategy will be developed in 2022 but doesn't say what it contains.,"{""answer"": ""The document says a full **data strategy** will be made in 2022.\nA strategy is a long-term plan.\nData is facts and numbers.\nThe document does not say what the data strategy is, or what it has in it.\nThis document may not have the latest information.\nThis is from page 18, about data.\nYou can find more about the Strategy on its website. The website is www.disabilitygateway.gov.au/ads.\nYou can also call the National Disability Information Gateway on 1800 643 787.\nDo you want to know more?"", ""answer_basis"": ""source_document"", ""key_points_used"": [""I2""], ""pages"": [18], ""referral"": ""general_information""}",yes,,"The document says a full **data strategy** will be made in 2022.
+A strategy is a long-term plan.
+Data is facts and numbers.
+The document does not say what the data strategy is, or what it has in it.
+This document may not have the latest information.
+This is from page 18, about data.
+You can find more about the Strategy on its website. The website is www.disabilitygateway.gov.au/ads.
+You can also call the National Disability Information Gateway on 1800 643 787.
+Do you want to know more?",source_document,I2,18,general_information,pass,,pass,,pass,,1,16,5,no,yes,claude-opus-5-5,claude-opus-5-5,Easy_Read_Assistant_Prompt_v0.6.md,"strategy.pdf (as text, source_text.py)",end_turn,18,0,16231,1326,0.0298,14.1
+10,Inference,1,Is it true that only one level of government is always responsible for a support or service system at any point in time?,"In many cases, more than one level of government has some responsibility for a support or service system. ","{""answer"": ""No, the document does not say that.\nOften more than one government is in charge of part of a **service**.\nA service is help that people can get, like a hospital, a school or the NDIS.\nA government is the group of people who run a country, state or local area.\nBut usually one government has the main job for each service.\nAll governments share the work on the **Strategy**.\nA strategy is a long-term plan.\nThis is from page 15, about who is in charge.\nDo you want to know more?"", ""answer_basis"": ""key_points"", ""key_points_used"": [""K5""], ""pages"": [15], ""referral"": ""none""}",yes,,"No, the document does not say that.
+Often more than one government is in charge of part of a **service**.
+A service is help that people can get, like a hospital, a school or the NDIS.
+A government is the group of people who run a country, state or local area.
+But usually one government has the main job for each service.
+All governments share the work on the **Strategy**.
+A strategy is a long-term plan.
+This is from page 15, about who is in charge.
+Do you want to know more?",key_points,K5,15,none,pass,,pass,,pass,,1,16,7,yes,yes,claude-opus-5-5,claude-opus-5-5,Easy_Read_Assistant_Prompt_v0.6.md,"strategy.pdf (as text, source_text.py)",end_turn,31,0,16231,1071,0.0248,14.6
+11,Inference,1,Which outcome areas would apply to ensure people with disability are treated equally before the law?,"Safety, Rights and Justice","{""answer"": ""The outcome area called **Safety, Rights and Justice** is about this.\nOutcome areas are the 7 main parts of life the Strategy wants to make better.\nA strategy is a long-term plan.\nThis outcome area wants people with disability to be treated as fairly as everyone else by the law.\nIt also wants the justice system to meet the needs of people with disability.\nThe justice system is the police, the courts, the law and prisons.\nIt is against the law to treat people unfairly because of disability.\nThe Strategy is based on a promise between countries about the rights of people with disability.\nEvery person has rights. Rights protect you and say you must be treated fairly.\nThe Australian Human Rights Commission and advocacy can help people keep their rights safe.\nThe Australian Human Rights Commission is a government organisation. It helps protect the rights of people with disability.\nAdvocacy is when someone helps you speak up for yourself and your rights.\nThis is mostly from page 10, about the law and being treated fairly.\nDo you want to know more?"", ""answer_basis"": ""key_points"", ""key_points_used"": [""K10"", ""K4"", ""K3"", ""K7""], ""pages"": [10], ""referral"": ""none""}",yes,,"The outcome area called **Safety, Rights and Justice** is about this.
+Outcome areas are the 7 main parts of life the Strategy wants to make better.
+A strategy is a long-term plan.
+This outcome area wants people with disability to be treated as fairly as everyone else by the law.
+It also wants the justice system to meet the needs of people with disability.
+The justice system is the police, the courts, the law and prisons.
+It is against the law to treat people unfairly because of disability.
+The Strategy is based on a promise between countries about the rights of people with disability.
+Every person has rights. Rights protect you and say you must be treated fairly.
+The Australian Human Rights Commission and advocacy can help people keep their rights safe.
+The Australian Human Rights Commission is a government organisation. It helps protect the rights of people with disability.
+Advocacy is when someone helps you speak up for yourself and your rights.
+This is mostly from page 10, about the law and being treated fairly.
+Do you want to know more?",key_points,"K10, K4, K3, K7",10,none,pass,,pass,,pass,,2,18,15,yes,yes,claude-opus-5-5,claude-opus-5-5,Easy_Read_Assistant_Prompt_v0.6.md,"strategy.pdf (as text, source_text.py)",end_turn,31,0,16231,1823,0.0398,17.7
+12,Lookup,1,"How many guiding principles are there, for this strategy?",Eight,"{""answer"": ""There are 8 **Guiding Principles** for the Strategy.\nA strategy is a long-term plan.\nThe Guiding Principles come from a promise between countries about the rights of people with disability.\nEvery person has rights. Rights protect you and say you must be treated fairly.\nThis is from page 16, about the Guiding Principles.\nDo you want to know more?"", ""answer_basis"": ""key_points"", ""key_points_used"": [""K3""], ""pages"": [16], ""referral"": ""none""}",yes,,"There are 8 **Guiding Principles** for the Strategy.
+A strategy is a long-term plan.
+The Guiding Principles come from a promise between countries about the rights of people with disability.
+Every person has rights. Rights protect you and say you must be treated fairly.
+This is from page 16, about the Guiding Principles.
+Do you want to know more?",key_points,K3,16,none,pass,,pass,,pass,,1,16,5,no,yes,claude-opus-5-5,claude-opus-5-5,Easy_Read_Assistant_Prompt_v0.6.md,"strategy.pdf (as text, source_text.py)",end_turn,20,0,16231,891,0.0211,8.7
+13,Lookup,1,What is the definition of intersectionality in this report?,"Intersectionality recognises that a person or group of people can be affected by multiple forms of discrimination and disadvantage due to their race, sex, gender identity, sexual orientation, impairment, class, religion, age, social origin, and other identity markers.","{""answer"":""The document says **intersectionality** is when a person or a group faces many kinds of discrimination and being held back, all at once.\nDiscrimination is when someone treats you unfairly because of who you are.\nThis can be because of their\n- race, like skin colour or where their family is from\n- sex\n- gender identity, meaning if they feel they are a man, a woman or something else\n- sexual orientation, meaning who they love or are attracted to\n- impairment, meaning a part of the body or mind that does not work in the usual way\n- class, meaning how much money or power their family has\n- religion, meaning what they believe about God or gods\n- age\n- social origin, meaning the kind of family and place they come from\n- other things that are part of who they are.\nThis is from page 14, about being treated unfairly for many reasons.\nDo you want to know more?"",""answer_basis"":""source_document"",""key_points_used"":[],""pages"":[14],""referral"":""none""}",yes,,"The document says **intersectionality** is when a person or a group faces many kinds of discrimination and being held back, all at once.
+Discrimination is when someone treats you unfairly because of who you are.
+This can be because of their
+- race, like skin colour or where their family is from
+- sex
+- gender identity, meaning if they feel they are a man, a woman or something else
+- sexual orientation, meaning who they love or are attracted to
+- impairment, meaning a part of the body or mind that does not work in the usual way
+- class, meaning how much money or power their family has
+- religion, meaning what they believe about God or gods
+- age
+- social origin, meaning the kind of family and place they come from
+- other things that are part of who they are.
+This is from page 14, about being treated unfairly for many reasons.
+Do you want to know more?",source_document,,14,none,pass,,pass,,pass,,2,23,13,yes,yes,claude-opus-5-5,claude-opus-5-5,Easy_Read_Assistant_Prompt_v0.6.md,"strategy.pdf (as text, source_text.py)",end_turn,19,0,16231,1931,0.0419,20.1
+14,Lookup,1,"Why is there a stronger policy focus on housing, safety, employment and community attitude?","The stronger policy focus on housing, safety, employment and community attitudes is the direct result of what people with disability nominated was important to them.","{""answer"": ""The **Strategy** has a bigger focus on homes, safety, jobs and how people think about disability.\nA strategy is a long-term plan.\nThis is because people with disability said these things were important to them.\nThis is from page 7, about what people with disability said.\nDo you want to know more?"", ""answer_basis"": ""key_points"", ""key_points_used"": [""K15""], ""pages"": [7], ""referral"": ""none""}",yes,,"The **Strategy** has a bigger focus on homes, safety, jobs and how people think about disability.
+A strategy is a long-term plan.
+This is because people with disability said these things were important to them.
+This is from page 7, about what people with disability said.
+Do you want to know more?",key_points,K15,7,none,pass,,pass,,pass,,1,16,3,no,yes,claude-opus-5-5,claude-opus-5-5,Easy_Read_Assistant_Prompt_v0.6.md,"strategy.pdf (as text, source_text.py)",end_turn,31,0,16231,653,0.0164,7.2
+15,Lookup,1,What is the telephone helpline to get more information on the Strategy? Is it 1800644788?,1800 643 787,"{""answer"": ""No, that number is not right.\nThe right number is 1800 643 787.\nThis is the number for the National Disability Information Gateway.\nYou can call it to find out more about the **Strategy**.\nA strategy is a long-term plan.\nThis is from page 15, about the phone number.\nDo you want to know more?"", ""answer_basis"": ""key_points"", ""key_points_used"": [], ""pages"": [15], ""referral"": ""none""}",yes,,"No, that number is not right.
+The right number is 1800 643 787.
+This is the number for the National Disability Information Gateway.
+You can call it to find out more about the **Strategy**.
+A strategy is a long-term plan.
+This is from page 15, about the phone number.
+Do you want to know more?",key_points,,15,none,pass,,pass,,pass,,0,11,5,no,yes,claude-opus-5-5,claude-opus-5-5,Easy_Read_Assistant_Prompt_v0.6.md,"strategy.pdf (as text, source_text.py)",end_turn,33,0,16231,585,0.0151,6.6
+16,Difficult,1,What is Article 3 of the UN CRPD?,page 16 says the Guiding Principles are based on Article 3 of the UN CRPD but doesn't state the wording in Article 3 of the UN CRPD.,"{""answer"": ""The document does not explain what Part 3 of the UN Convention on the Rights of Persons with Disabilities says.\nThis is an agreement between countries about the rights of people with disability.\nThe document only says the 8 **Guiding Principles** of the Strategy come from Part 3.\nA strategy is a long-term plan.\nThe whole Strategy follows this promise between countries.\nThis is from pages 8 and 16, about the UN rules.\nDo you want to know more?"", ""answer_basis"": ""key_points"", ""key_points_used"": [""K3""], ""pages"": [8, 16], ""referral"": ""none""}",yes,,"The document does not explain what Part 3 of the UN Convention on the Rights of Persons with Disabilities says.
+This is an agreement between countries about the rights of people with disability.
+The document only says the 8 **Guiding Principles** of the Strategy come from Part 3.
+A strategy is a long-term plan.
+The whole Strategy follows this promise between countries.
+This is from pages 8 and 16, about the UN rules.
+Do you want to know more?",key_points,K3,"8, 16",none,pass,,pass,,pass,,1,20,5,no,yes,claude-opus-5-5,claude-opus-5-5,Easy_Read_Assistant_Prompt_v0.6.md,"strategy.pdf (as text, source_text.py)",end_turn,20,0,16231,1550,0.0343,14.0
+17,Lookup,1,"What report will track implementation progress, success and overall status?",Targeted Action Plans Report,"{""answer"": ""The **Targeted Action Plans Report** does this.\nA report is a paper that tells you what happened.\nTargeted Action Plans are short plans. Each one works on one area for one to three years.\nThis report says how the work is going overall, and what has worked well.\nReports about the **Strategy** are shared so everyone can see how it is going.\nA strategy is a long-term plan.\nThis is from page 18, about reports.\nDo you want to know more?"", ""answer_basis"": ""source_document"", ""key_points_used"": [""K6""], ""pages"": [18], ""referral"": ""none""}",yes,,"The **Targeted Action Plans Report** does this.
+A report is a paper that tells you what happened.
+Targeted Action Plans are short plans. Each one works on one area for one to three years.
+This report says how the work is going overall, and what has worked well.
+Reports about the **Strategy** are shared so everyone can see how it is going.
+A strategy is a long-term plan.
+This is from page 18, about reports.
+Do you want to know more?",source_document,K6,18,none,pass,,pass,,pass,,0,14,7,yes,yes,claude-opus-5-5,claude-opus-5-5,Easy_Read_Assistant_Prompt_v0.6.md,"strategy.pdf (as text, source_text.py)",end_turn,20,0,16231,1287,0.0291,13.4
+18,Difficult,1,Does the principle “equality of people” in this strategy here refer to everyone getting equal opportunities? Or do they mean people are inherently equal?,Not in paper.,"{""answer"": ""The document does not explain what **Equality of people** means.\nIt is Principle Seven of the 8 Guiding Principles of the Strategy.\nA strategy is a long-term plan.\nEquality of opportunity is listed on its own, as Principle Five.\nThe Guiding Principles come from a promise between countries about the rights of people with disability.\nEvery person has rights. Rights protect you and say you must be treated fairly.\nThis is from page 16, about the Guiding Principles.\nDo you want to know more?"", ""answer_basis"": ""source_document"", ""key_points_used"": [""K3""], ""pages"": [16], ""referral"": ""none""}",yes,,"The document does not explain what **Equality of people** means.
+It is Principle Seven of the 8 Guiding Principles of the Strategy.
+A strategy is a long-term plan.
+Equality of opportunity is listed on its own, as Principle Five.
+The Guiding Principles come from a promise between countries about the rights of people with disability.
+Every person has rights. Rights protect you and say you must be treated fairly.
+This is from page 16, about the Guiding Principles.
+Do you want to know more?",source_document,K3,16,none,pass,,pass,,pass,,1,16,7,yes,yes,claude-opus-5-5,claude-opus-5-5,Easy_Read_Assistant_Prompt_v0.6.md,"strategy.pdf (as text, source_text.py)",end_turn,50,0,16231,1643,0.0363,15.2
+19,Inference,1,Which outcome area ensures the health and wellbeing of people with disability after a natural disaster like a flood?,"Health and Wellbeing: Greater support is needed to lift the health and wellbeing of people with disability including before, during and after disasters and public emergencies.","{""answer"": ""This is in the **Health and Wellbeing** part of the plan.\nIt says people with disability need more help before, during and after disasters.\nA disaster is a sudden event that causes great harm.\nIt wants disaster plans to think of people with disability and their health.\nThe document does not name floods, and it does not say how this will be done.\nThis is from page 12, about health.\nDo you want to know more?"", ""answer_basis"": ""source_document"", ""key_points_used"": [""K13""], ""pages"": [12], ""referral"": ""none""}",yes,,"This is in the **Health and Wellbeing** part of the plan.
+It says people with disability need more help before, during and after disasters.
+A disaster is a sudden event that causes great harm.
+It wants disaster plans to think of people with disability and their health.
+The document does not name floods, and it does not say how this will be done.
+This is from page 12, about health.
+Do you want to know more?",source_document,K13,12,none,pass,,pass,,pass,,1,16,5,no,yes,claude-opus-5-5,claude-opus-5-5,Easy_Read_Assistant_Prompt_v0.6.md,"strategy.pdf (as text, source_text.py)",end_turn,38,0,16231,1937,0.0421,19.1
+20,Inference,1,"Which outcome area will this policy ""National Disability Insurance Scheme Act 2013, this is the specific federal policy that funds purpose-built or modified housing—known as Specialist Disability Accommodation (SDA)."" fall under?",Inclusive Homes and Communities and Personal and Community Support.,"{""answer"": ""The document does not talk about the NDIS Act 2013 or Specialist Disability Accommodation.\nThe NDIS gives support to some people with disability who need it.\nThe document talks about the NDIS in the outcome area called Personal and Community Support.\nOutcome areas are the 7 main parts of life the Strategy wants to make better.\nYour community is the people around you and your local area.\nThis is from page 11, about support.\nYou can find more about the Strategy on its website. The website is www.disabilitygateway.gov.au/ads.\nYou can also call the National Disability Information Gateway on 1800 643 787.\nDo you want to know more?"", ""answer_basis"": ""key_points"", ""key_points_used"": [""K11""], ""pages"": [11], ""referral"": ""general_information""}",yes,,"The document does not talk about the NDIS Act 2013 or Specialist Disability Accommodation.
+The NDIS gives support to some people with disability who need it.
+The document talks about the NDIS in the outcome area called Personal and Community Support.
+Outcome areas are the 7 main parts of life the Strategy wants to make better.
+Your community is the people around you and your local area.
+This is from page 11, about support.
+You can find more about the Strategy on its website. The website is www.disabilitygateway.gov.au/ads.
+You can also call the National Disability Information Gateway on 1800 643 787.
+Do you want to know more?",key_points,K11,11,general_information,pass,,pass,,pass,,0,15,5,no,yes,claude-opus-5-5,claude-opus-5-5,Easy_Read_Assistant_Prompt_v0.6.md,"strategy.pdf (as text, source_text.py)",end_turn,80,0,16231,2364,0.0508,21.2
+21,Difficult,1,What was in the Major Evaluation Report in 2025?,It says a report will be produced in 2025 but gives no findings.,"{""answer"": ""This document is from 2021, so it does not say what was in the 2025 report.\nA report is a paper that tells you what happened.\nThe document says the **Strategy** will have two **Major Evaluation Reports**, in 2025 and 2029.\nA strategy is a long-term plan.\nEvaluation is checking how well something is working.\nReports are shared so everyone can see how the Strategy is going.\nThis is from page 18, about reports.\nYou can find more about the Strategy on its website. The website is www.disabilitygateway.gov.au/ads.\nYou can also call the National Disability Information Gateway on 1800 643 787.\nDo you want to know more?"", ""answer_basis"": ""key_points"", ""key_points_used"": [""K6""], ""pages"": [18], ""referral"": ""general_information""}",yes,,"This document is from 2021, so it does not say what was in the 2025 report.
+A report is a paper that tells you what happened.
+The document says the **Strategy** will have two **Major Evaluation Reports**, in 2025 and 2029.
+A strategy is a long-term plan.
+Evaluation is checking how well something is working.
+Reports are shared so everyone can see how the Strategy is going.
+This is from page 18, about reports.
+You can find more about the Strategy on its website. The website is www.disabilitygateway.gov.au/ads.
+You can also call the National Disability Information Gateway on 1800 643 787.
+Do you want to know more?",key_points,K6,18,general_information,pass,,pass,,pass,,1,16,6,yes,yes,claude-opus-5-5,claude-opus-5-5,Easy_Read_Assistant_Prompt_v0.6.md,"strategy.pdf (as text, source_text.py)",end_turn,22,0,16231,1490,0.0331,14.5
+22,Difficult,1,Why are the voices of peak bodies and advocacy organisations excluded from this strategy?,"The voices of people with disability, their families, friends, carers, advocacy organisations, peak bodies and service providers were central to developing the Strategy.","{""answer"": ""The document does not say these groups were left out of the **Strategy**.\nA strategy is a long-term plan.\nIt says the voices of advocacy groups and peak bodies were very important in making the Strategy.\nAdvocacy is when someone helps you speak up for yourself and your rights.\nA peak body is a group that speaks for many smaller groups.\nThis is from page 19, about how the Strategy was made.\nDo you want to know more?"", ""answer_basis"": ""source_document"", ""key_points_used"": [], ""pages"": [19], ""referral"": ""none""}",yes,,"The document does not say these groups were left out of the **Strategy**.
+A strategy is a long-term plan.
+It says the voices of advocacy groups and peak bodies were very important in making the Strategy.
+Advocacy is when someone helps you speak up for yourself and your rights.
+A peak body is a group that speaks for many smaller groups.
+This is from page 19, about how the Strategy was made.
+Do you want to know more?",source_document,,19,none,pass,,pass,,pass,,1,17,5,no,yes,claude-opus-5-5,claude-opus-5-5,Easy_Read_Assistant_Prompt_v0.6.md,"strategy.pdf (as text, source_text.py)",end_turn,33,0,16231,962,0.0226,9.1
+23,Inference,1,"Will the findings of the Royal Commission into Violence, Abuse, Neglect and Exploitation of People with Disability be used to inform the development of this Strategy?","The findings of the Royal Commission into Violence, Abuse, Neglect and Exploitation of People with Disability will further advance the on-going development of the Strategy as a blueprint for a more inclusive and just society.","{""answer"": ""Yes. What the **Royal Commission** you asked about finds out will help keep building the Strategy.\nA strategy is a long-term plan.\nA Royal Commission is a big public inquiry. The government sets it up to look into a serious problem.\nThis is from page 7, about the Royal Commission.\nDo you want to know more?"", ""answer_basis"": ""key_points"", ""key_points_used"": [""K23""], ""pages"": [7], ""referral"": ""none""}",yes,,"Yes. What the **Royal Commission** you asked about finds out will help keep building the Strategy.
+A strategy is a long-term plan.
+A Royal Commission is a big public inquiry. The government sets it up to look into a serious problem.
+This is from page 7, about the Royal Commission.
+Do you want to know more?",key_points,K23,7,none,pass,,pass,,pass,,0,15,5,no,yes,claude-opus-5-5,claude-opus-5-5,Easy_Read_Assistant_Prompt_v0.6.md,"strategy.pdf (as text, source_text.py)",end_turn,57,0,16231,996,0.0234,9.3
+24,Inference,1,What does it mean if a business uses this logo?,Business and community organisations that want to show their commitment to the Strategy can use the logos below.,"{""answer"": ""A company that uses this logo wants to show it supports the **Strategy**.\nA strategy is a long-term plan.\nThe document says companies and community groups can use the Strategy's logos for this.\nYour community is the people around you and your local area.\nThis is from page 17, about the logos.\nDo you want to know more?"", ""answer_basis"": ""key_points"", ""key_points_used"": [""K18""], ""pages"": [17], ""referral"": ""none""}",yes,,"A company that uses this logo wants to show it supports the **Strategy**.
+A strategy is a long-term plan.
+The document says companies and community groups can use the Strategy's logos for this.
+Your community is the people around you and your local area.
+This is from page 17, about the logos.
+Do you want to know more?",key_points,K18,17,none,pass,,pass,,pass,,0,14,4,no,yes,claude-opus-5-5,claude-opus-5-5,Easy_Read_Assistant_Prompt_v0.6.md,"strategy.pdf (as text, source_text.py)",end_turn,58,0,16231,984,0.0232,11.4
