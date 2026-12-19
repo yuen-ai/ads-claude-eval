@@ -63,7 +63,8 @@ Where Stage 4 stands at the end of the day, and what to pick up next. Follows `S
 | `run_assistant.py` | Sends the source document as text, not the PDF. New `--safety` option |
 | `safety_questions.csv`, `safety_check.py` | New. 11 safety questions, and a code-only check of the danger wording |
 | `Operator_Review_v0.6.md` | New. The operator's decision on v0.6 |
-| `README.md` (repository root) | Stage 4 first results, the accepted limitation, and a 19 December progress-log entry |
+| `README.md` (repository root) | Stage 4 first results, the accepted limitation, a link to the demo files, and progress-log entries for 16, 17 and 19 December |
+| `demo/` | New. The demo page's files: `index.html`, a README on how the demo differs from the tested setup, and `materials/` (the prompt, key points, glossary, source text and six recorded examples). Checked against the repository and the v0.6 run before committing |
 | `c1_scope.csv` | The required mentions for Q5, Q17 and Q21 no longer say governments publish the reports |
 | `checks.py` | Uses prompt v0.6 and glossary v1.4 |
 | `grade_assistant.py` | L3: the decided Tier 1 words, the replaced words as decided hard, and the approved replacements as Tier 1. L7: the printed page number plus 6 gives the PDF position. Code fix (b) also covers words inside an explained glossary phrase. New `--votes` option, default 3: each rule takes the majority verdict, and every call is recorded in a new "Rules Votes" column |
@@ -196,7 +197,5 @@ Gaps found while planning:
 7. **Parked:** the safety routing test (above), and the accuracy gate (an answer that fails accuracy is not graded further).
 8. **Later:**
    - several runs per question, to measure the assistant's variation
-   - the demo page, using `source_document_text.txt`
    - the Easy Read question set, with its own C1 scope file and required mentions
    - reviewing the omissions list
-   - progress-log entries in `README.md` for 16 and 17 December
