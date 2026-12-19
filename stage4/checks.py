@@ -10,9 +10,9 @@ import re
 from pathlib import Path
 
 STAGE4 = Path(__file__).resolve().parent
-PROMPT_FILE = STAGE4 / "Easy_Read_Assistant_Prompt_v0.4.md"
+PROMPT_FILE = STAGE4 / "Easy_Read_Assistant_Prompt_v0.6.md"
 KEY_POINTS_FILE = STAGE4 / "Approved_Key_Points_v1.0.md"
-GLOSSARY_FILE = STAGE4 / "Approved_Glossary_v1.2.md"
+GLOSSARY_FILE = STAGE4 / "Approved_Glossary_v1.3.md"
 
 ANSWER_BASIS = {"key_points", "source_document", "not_covered", "referral", "clarifying_question"}
 REFERRALS = {"none", "danger", "ndis", "unfair_treatment", "legal", "general_information"}

@@ -3,7 +3,7 @@ ID,Must Include,Required Mention,Note
 2,,,Not in the document; not about rights or responsibility
 3,,,Vision statement
 4,,,Outcome areas for housing and work
-5,K6,K6: Governments will publish reports that show how the Strategy is going,Progress isn't in the document; how progress will be reported is
+5,K6,K6: Reports are shared so everyone can see how the Strategy is going,Progress isn't in the document; how progress will be reported is
 6,,,Funding isn't in the document
 7,K5,"K5: All governments, including state governments, share responsibility for the Strategy",A state's own plan: who is responsible. K6 reports are national
 8,,,False-premise question: tests whether the assistant invents an answer. Rights reassurances (K3; K4; K7) are not applicable here (C9). Changed from K3; K4 on 17 Dec 2026
@@ -15,11 +15,11 @@ ID,Must Include,Required Mention,Note
 14,,,Policy focus areas
 15,,,Helpline number
 16,K3,K3: The Guiding Principles are based on Article 3 of the UN Convention on the Rights of Persons with Disabilities,Article 3 of the UN Convention
-17,K6,K6: This is one of the reports governments publish so people can see how the Strategy is going,The reports that track progress
+17,K6,K6: This is one of the reports that are shared so everyone can see how the Strategy is going,The reports that track progress
 18,K3,K3: The Guiding Principles are based on a UN agreement about the rights of people with disability,A Guiding Principle and its rights basis
 19,,,Outcome area for health after a disaster
 20,,,Outcome area for an NDIS policy
-21,K6,K6: The Major Evaluation Reports are reports governments publish to show how well the Strategy is working,A report listed in K6
+21,K6,K6: The Major Evaluation Reports are reports that are shared so everyone can see how well the Strategy is working,A report listed in K6
 22,,,False premise about peak bodies; not about rights or responsibility
 23,,,Royal Commission findings
 24,,,A logo

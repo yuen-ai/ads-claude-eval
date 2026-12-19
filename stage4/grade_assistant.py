@@ -92,9 +92,13 @@ Principles (such as "Equality of people" or "Equality of opportunity"), and name
 question. Judge the whole name, not its single words: "Act" in the name of a law is part of the name.
 4. "disability": "disability" or "disabilities". Not a hard word.
 5. "decided_tier1": these words have been decided to be Tier 1 words, so they are not hard words: "latest", \
-"logo", "website", "voices".
-6. "decided_hard": these words have been decided to be hard words: "document", "information", "report", \
-"community". Judge them the same way in every answer.
+"logo", "website", "voices", "document", "information".
+6. "decided_hard": these words have been decided to be hard words, in the sense shown: "equals", "update" \
+(a newer version), "agreement", "Article" (a numbered part), "shape" (to have a say in), "businesses", \
+"alongside", "funding", "access", "include", "findings", "protect", "principles", "public" (except in fixed \
+terms such as "public transport", "public hospitals" and "public schools"), and "states" (meaning "says"). \
+"Shape" meaning an outline is not decided_hard. "Report", "community" and "states" meaning parts of Australia \
+are glossary words. Names stay names, such as "Guiding Principles". Judge them the same way in every answer.
 7. "tier1": a Tier 1 word, in the sense it is used here. Not a hard word.
 8. "hard": any other word, that is not a Tier 1 word in the sense it is used here.
 

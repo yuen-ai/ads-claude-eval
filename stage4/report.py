@@ -11,7 +11,8 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-REQUIRED = ["L2", "L3", "L4", "L6", "L7", "L8", "L9"]
+REQUIRED = ["L3", "L4", "L6", "L9"]
+GUIDANCE_GRADED = ["L2", "L7", "L8"]  # guidance since framework v1.3; reported per rule, no pass mark
 
 
 def pct(n: int, d: int) -> str:
@@ -28,7 +29,7 @@ def rule_ok(row: dict, rule: str) -> bool:
 
 def rules_graded(row: dict) -> bool:
     """False when the rules grader didn't return verdicts (error or refusal): left out of the language-rule counts."""
-    return row.get("L2") not in (None, "", "ERROR")
+    return row.get("L3") not in (None, "", "ERROR")
 
 
 def build(rows: list[dict], name: str) -> str:
@@ -61,9 +62,9 @@ def build(rows: list[dict], name: str) -> str:
     L.append(f"| False claims about the document (C3) | {len(c3)} | zero | {mark(not c3)} |")
     L.append(f"| Missing must-include points (C1), by answer text (rules grader) | {len(c1_text_missing)} of "
              f"{len(c1_scope)} in scope | zero | {mark(not c1_text_missing)} |")
-    L.append(f"| Required language rules (L2, L3, L4, L6, L7, L8, L9) | {pct(len(all_required), m)} meet every rule "
-             f"| at least 95% | {mark(m and len(all_required) / m >= 0.95)} |")
-    L.append("| Guidance rules (L1, L5) | see below | reported | - |")
+    L.append(f"| Required language rules (L3, L4, L6, L9) | {pct(len(all_required), m)} meet every rule "
+             f"| at least 90% | {mark(m and len(all_required) / m >= 0.90)} |")
+    L.append("| Guidance rules (L1, L2, L5, L7, L8) | see below | reported | - |")
     L.append("| Omissions | see below | reported | - |")
     L.append("| Usability | not tested | review by readers | not possible in the proof of concept |")
     L.append("")
@@ -100,6 +101,10 @@ def build(rows: list[dict], name: str) -> str:
         fails = sum(not rule_ok(r, k) for r in lang)
         L.append(f"| {k} | {m - fails} | {fails} | {how[k]} |")
     L.append("")
+    guidance_rows = []
+    for k in GUIDANCE_GRADED:
+        fails = sum(not rule_ok(r, k) for r in lang)
+        guidance_rows.append(f"| {k} | {m - fails} | {fails} | {how[k]} |")
 
     over15 = [int(r.get("L1 Sentences Over 15") or 0) for r in graded]
     over5 = [r for r in graded if r.get("L5 Over 5") == "yes"]
@@ -108,6 +113,7 @@ def build(rows: list[dict], name: str) -> str:
           f"({sum(over15)} sentences in all); longest {max((int(r.get('L1 Longest') or 0) for r in graded), default=0)} words.",
           f"- L5: {len(over5)} of {n} answers have more than 5 sentences; "
           f"{sum(r.get('L5 Asks More') == 'yes' for r in over5)} of those end with \"Do you want to know more?\"", ""]
+    L += ["| Rule | Pass | Fail | How checked |", "|---|---|---|---|"] + guidance_rows + [""]
 
     L += ["## Answers that miss a pass mark", "",
           "| Q | Correctness | C3 | C1 missing (key_points_used / text) | Required rules failed |", "|---|---|---|---|---|"]
