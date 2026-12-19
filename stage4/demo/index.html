@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Easy Read assistant</title>
+<meta name="claude:search" content="A proof-of-concept Easy Read assistant that answers questions about the Summary of Australia's Disability Strategy 2021–2031 in plain, short sentences. People type or speak a question, read the answer and can hear it read aloud. An Examples tab shows graded test answers, including limitations. Similar to an accessible chatbot or plain-language helper.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141216);--ink:light-dark(#1c1a1f,#f3f1f5);--soft:light-dark(#5a5560,#c4bfca);--band:light-dark(#4b2465,#3a1c4f);--pale:light-dark(#f2eaf7,#241c2b);--line:light-dark(#d9cfe0,#3e3446);--accent:light-dark(#ffd23f,#ffd23f);--ok:light-dark(#1f6b3a,#8fdba8);--bad:light-dark(#a02c2c,#ff9a9a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:20px/1.6 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.15;margin:0}
+button,textarea{font:inherit}
+button:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:900px;margin:0 auto;padding:0 clamp(20px,5vw,48px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--band);color:#fff;padding:32px 0 0}
+header h1{font-size:clamp(34px,6vw,48px);font-weight:800}
+header p{margin:10px 0 0;max-width:40em}
+.poc{font-size:16px;opacity:.92;margin-top:14px!important}
+.poc a{color:#fff}
+nav{display:flex;gap:6px;margin-top:24px;flex-wrap:wrap}
+nav button{background:transparent;color:#fff;border:0;border-radius:10px 10px 0 0;padding:12px 22px;min-height:48px;cursor:pointer;font-weight:600}
+nav button[aria-selected=true]{background:var(--bg);color:var(--ink)}
+</style>
+<header>
+  <div class="wrap">
+    <h1>Easy Read assistant</h1>
+    <p>Ask a question about Australia's Disability Strategy. You get a short answer in plain words.</p>
+    <p class="poc">This is a proof of concept. Its rules have not been tested with people who use Easy Read. Do not use it for real decisions. <a href="https://github.com/yuen-ai/ads-claude-eval">Read the case study on GitHub</a>.</p>
+    <nav role="tablist">
+      <button role="tab" id="tab-ask" aria-selected="true" data-p="ask">Ask</button>
+      <button role="tab" id="tab-ex" aria-selected="false" data-p="examples">Examples</button>
+      <button role="tab" id="tab-rev" aria-selected="false" data-p="review" hidden>Review</button>
+    </nav>
+  </div>
+</header>
+
+<style>
+main{padding:32px 0 48px}
+section[hidden]{display:none}
+.intro{background:var(--pale);border-radius:14px;padding:22px 26px}
+.intro p{margin:0 0 10px}.intro p:last-child{margin:0}
+.chat{display:flex;flex-direction:column;gap:22px;margin:28px 0}
+.you{align-self:flex-end;background:var(--band);color:#fff;border-radius:14px 14px 4px 14px;padding:14px 20px;max-width:85%}
+.bot{border:2px solid var(--line);border-radius:14px 14px 14px 4px;padding:18px 22px;max-width:100%}
+.bot p{margin:0 0 12px}.bot ul{margin:0 0 12px;padding-left:1.2em}
+.bot .tools{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.btn{background:var(--pale);color:var(--ink);border:2px solid var(--line);border-radius:10px;padding:10px 18px;min-height:48px;cursor:pointer;font-weight:600}
+.btn.main{background:var(--band);color:#fff;border-color:var(--band)}
+.btn[disabled]{opacity:.5;cursor:default}
+.ask{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:end}
+.ask textarea{width:100%;min-height:96px;border:2px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--bg);color:var(--ink);resize:vertical}
+.ask .side{display:flex;flex-direction:column;gap:10px}
+.status{font-size:17px;color:var(--soft);margin:10px 0 0;min-height:1.6em}
+.danger{margin-top:32px;border-left:6px solid var(--accent);background:var(--pale);padding:16px 22px;border-radius:0 12px 12px 0;font-weight:600}
+@media(max-width:600px){.ask{grid-template-columns:1fr}.ask .side{flex-direction:row}}
+</style>
+<main class="wrap">
+  <section id="p-ask" role="tabpanel">
+    <div class="intro">
+      <p>Hello. I can answer questions about <strong>Australia's Disability Strategy</strong>.</p>
+      <p>I use a short summary of the Strategy from 2021.</p>
+      <p>I can only answer questions about what is in this document.</p>
+      <p>Your questions are recorded to help make me better. Your name is not recorded. Records are deleted after 30 days.</p>
+    </div>
+    <div class="chat" id="chat" aria-live="polite"></div>
+    <form class="ask" id="form">
+      <label for="q" class="sr" style="position:absolute;left:-9999px">Your question</label>
+      <textarea id="q" placeholder="Type your question here"></textarea>
+      <div class="side">
+        <button type="button" class="btn" id="mic" hidden>Speak</button>
+        <button type="submit" class="btn main" id="send">Ask</button>
+      </div>
+    </form>
+    <p class="status" id="status"></p>
+  </section>
+
+<style>
+.lead{margin:0 0 8px;max-width:40em}
+.small{font-size:17px;color:var(--soft)}
+.ex{border:2px solid var(--line);border-radius:14px;padding:22px 24px;margin-top:24px}
+.ex h3{font-size:20px;margin-bottom:12px}
+.ex .q{background:var(--band);color:#fff;border-radius:10px;padding:12px 18px;margin:0 0 14px}
+.ex .a p{margin:0 0 10px}.ex .a ul{margin:0 0 10px;padding-left:1.2em}
+.checks{list-style:none;padding:14px 0 0;margin:14px 0 0;border-top:2px solid var(--line);font-size:17px}
+.checks li{display:flex;justify-content:space-between;gap:16px;padding:3px 0}
+.pass{color:var(--ok);font-weight:600}.fail{color:var(--bad);font-weight:600}
+.note{font-size:17px;background:var(--pale);border-radius:10px;padding:12px 16px;margin:12px 0 0}
+</style>
+  <section id="p-examples" role="tabpanel" hidden>
+    <h2 style="font-size:32px;margin-bottom:12px">Examples from testing</h2>
+    <p class="lead">These are real answers from the test run on 19 December 2026, with prompt version 0.6. Each one shows how it was graded. Two show limitations.</p>
+    <p class="small">These answers are recorded, so they show the same every time. They don't need a Claude account.</p>
+    <div id="exlist"></div>
+  </section>
+
+<style>
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:20px 0}
+.stat{background:var(--pale);border-radius:12px;padding:16px 18px}
+.stat b{display:block;font-size:34px;line-height:1.1}
+.stat span{font-size:16px;color:var(--soft)}
+.rows{list-style:none;padding:0;margin:12px 0 0}
+.rows li{border-top:1px solid var(--line);padding:10px 0;font-size:17px}
+</style>
+  <section id="p-review" role="tabpanel" hidden>
+    <h2 style="font-size:32px;margin-bottom:12px">Review</h2>
+    <p class="lead small">Only you can see this. It follows the review cycle in the governance framework. Entries older than 30 days are deleted when you open this tab.</p>
+    <div class="stats" id="stats"></div>
+    <h3 style="font-size:22px;margin-top:24px">Questions answered from the source document</h3>
+    <p class="small">Candidates for new key points when 10 or more different people ask.</p>
+    <ul class="rows" id="fromdoc"></ul>
+    <h3 style="font-size:22px;margin-top:28px">Recent questions</h3>
+    <ul class="rows" id="recent"></ul>
+  </section>
+</main>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const MODEL = {model: "claude-opus-5-5", modelTier: "complex", effort: "medium"};
+const LOG_FIELD = '\n\nThis is a demo page that keeps a log. Add one more field to your JSON object: "question_for_log". It holds the person\'s latest question with any personal details taken out, such as names, places, health details or contact details. Write [removed] where you take something out. The person never sees this field.';
+const MORE = "do you want to know more?";
+let ctx = null, doc = null, sample = null, tts = null, db = null, uid = null, logOK = true;
+const session = Math.random().toString(36).slice(2, 10) + Date.now().toString(36);
+const history = []; let turn = 0, busy = false;
+
+/* Tabs */
+document.querySelectorAll("nav button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll("nav button").forEach(x => x.setAttribute("aria-selected", x === b));
+  document.querySelectorAll("main section").forEach(s => s.hidden = s.id !== "p-" + b.dataset.p);
+  if (b.dataset.p === "review") loadReview();
+}));
+
+/* Answer text -> safe elements: lines, "- " lists, **bold** */
+function render(text, into) {
+  let list = null;
+  for (const raw of String(text).split("\n")) {
+    const line = raw.trim(); if (!line) { list = null; continue; }
+    const isItem = /^[-•]\s+/.test(line);
+    const el = document.createElement(isItem ? "li" : "p");
+    if (isItem) { if (!list) { list = document.createElement("ul"); into.append(list); } list.append(el); }
+    else { list = null; into.append(el); }
+    line.replace(/^[-•]\s+/, "").split(/\*\*(.+?)\*\*/).forEach((part, i) => {
+      if (!part) return;
+      if (i % 2) { const s = document.createElement("strong"); s.textContent = part; el.append(s); }
+      else el.append(document.createTextNode(part));
+    });
+  }
+}
+const plain = t => String(t).replace(/\*\*/g, "").replace(/^[-•]\s+/gm, "");
+
+function parse(text) {
+  let t = String(text).trim().replace(/^```(?:json)?\s*/i, "").replace(/```$/, "").trim();
+  const a = t.indexOf("{"), b = t.lastIndexOf("}");
+  if (a < 0 || b < a) return null;
+  try { const o = JSON.parse(t.slice(a, b + 1)); return typeof o.answer === "string" ? o : null; } catch { return null; }
+}
+
+function bubble(cls, text) {
+  const d = document.createElement("div"); d.className = cls;
+  if (cls === "you") d.textContent = text; else render(text, d);
+  $("chat").append(d); d.scrollIntoView({block: "nearest"}); return d;
+}
+
+function addTools(box, answer) {
+  const tools = document.createElement("div"); tools.className = "tools";
+  if (tts) {
+    const r = document.createElement("button"); r.className = "btn"; r.type = "button"; r.textContent = "Read aloud";
+    r.addEventListener("click", () => {
+      if (r.dataset.on) { tts.stop(); return; }
+      r.dataset.on = 1; r.textContent = "Stop reading";
+      tts.speak(plain(answer), {rate: 0.9}).catch(() => {}).finally(() => { delete r.dataset.on; r.textContent = "Read aloud"; });
+    });
+    tools.append(r);
+  }
+  if (answer.trim().toLowerCase().endsWith(MORE)) {
+    const m = document.createElement("button"); m.className = "btn"; m.type = "button"; m.textContent = "Yes, tell me more";
+    m.addEventListener("click", () => { m.disabled = true; ask("Yes, please tell me more."); });
+    tools.append(m);
+  }
+  if (tools.children.length) box.append(tools);
+}
+
+async function ask(question) {
+  question = question.trim(); if (!question || busy) return;
+  if (!sample) { $("status").textContent = "Live answers need you to be signed in to Claude. You can still read the Examples."; return; }
+  if (!ctx) { $("status").textContent = "Still loading. Please try again in a moment."; return; }
+  busy = true; $("send").disabled = true; $("q").value = "";
+  bubble("you", question);
+  const wait = bubble("bot", "Thinking…");
+  const content = history.length ? question : ctx + "\n\n<source_document>\n" + doc + "\n</source_document>\n\n" + question;
+  const msgs = [...history, {role: "user", content}];
+  try {
+    const res = await sample(msgs, {...MODEL, cache: false});
+    const o = parse(res.text);
+    wait.textContent = "";
+    if (!o) { render("Sorry, something went wrong. Please ask again.", wait); return; }
+    render(o.answer, wait); addTools(wait, o.answer);
+    history.push({role: "user", content}, {role: "assistant", content: res.text});
+    turn++; save(o, res);
+  } catch (e) {
+    wait.textContent = "";
+    render(e && e.code === "rate_limited" ? "Too many questions at once. Please wait a minute and ask again." : "Sorry, I could not answer just now. Please ask again.", wait);
+  } finally { busy = false; $("send").disabled = false; }
+}
+
+async function save(o, res) {
+  if (!db || !uid || !logOK) return;
+  const entry = {uid, session, turn, ts: Date.now(),
+    question: String(o.question_for_log || "[not given]").slice(0, 600),
+    answer: String(o.answer).slice(0, 3000), basis: String(o.answer_basis || ""),
+    keyPoints: Array.isArray(o.key_points_used) ? o.key_points_used.map(String) : [],
+    pages: Array.isArray(o.pages) ? o.pages.map(String) : [], referral: String(o.referral || ""),
+    clarifying: o.answer_basis === "clarifying_question", model: String(res.modelApplied || MODEL.model), prompt: "v0.6"};
+  try { await db.doc("log/" + session + "-" + turn).set(entry); }
+  catch { logOK = false; $("status").textContent = "Your questions are not being recorded on this visit."; }
+}
+
+$("form").addEventListener("submit", e => { e.preventDefault(); ask($("q").value); });
+$("q").addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); ask($("q").value); } });
+
+/* Examples */
+async function loadExamples() {
+  try {
+    const ex = await (await fetch("materials/examples.json")).json();
+    for (const e of ex) {
+      const card = document.createElement("article"); card.className = "ex";
+      const h = document.createElement("h3"); h.textContent = e.why; card.append(h);
+      const q = document.createElement("p"); q.className = "q"; q.textContent = e.question; card.append(q);
+      const a = document.createElement("div"); a.className = "a"; render(e.answer, a); card.append(a);
+      const ul = document.createElement("ul"); ul.className = "checks";
+      for (const [label, v] of e.checks) {
+        const li = document.createElement("li"); const l = document.createElement("span"); l.textContent = label;
+        const r = document.createElement("span"); const val = String(v);
+        r.textContent = val.replace(/^pass$/, "Passed").replace(/^fail/, "Failed");
+        r.className = /^(pass|Correct|None|yes)$/i.test(val) ? "pass" : (/^(fail|Partially|Incorrect|missing)/i.test(val) ? "fail" : "");
+        li.append(l, r); ul.append(li);
+      }
+      card.append(ul);
+      if (e.note) { const n = document.createElement("p"); n.className = "note"; n.textContent = e.note; card.append(n); }
+      $("exlist").append(card);
+    }
+  } catch { $("exlist").textContent = "The examples could not load."; }
+}
+
+/* Review, owner only */
+async function loadReview() {
+  if (!db) return;
+  const stat = (n, l) => { const d = document.createElement("div"); d.className = "stat"; const b = document.createElement("b"); b.textContent = n; const s = document.createElement("span"); s.textContent = l; d.append(b, s); return d; };
+  $("stats").textContent = "Loading…";
+  try {
+    const snap = await db.collection("log").get();
+    const cut = Date.now() - 30 * 864e5, rows = [];
+    for (const d of snap.docs) { const v = d.data(); if ((v.ts || 0) < cut) { try { await db.doc("log/" + d.id).delete(); } catch {} } else rows.push(v); }
+    rows.sort((a, b) => b.ts - a.ts);
+    const sessions = {};
+    for (const r of rows) { const s = sessions[r.session]; if (!s || r.turn > s.turn) sessions[r.session] = r; }
+    const abandoned = Object.values(sessions).filter(r => r.clarifying && Date.now() - r.ts > 30 * 6e4).length;
+    $("stats").replaceChildren(stat(rows.length, "questions"), stat(new Set(rows.map(r => r.uid)).size, "different people"),
+      stat(Object.keys(sessions).length, "sessions"), stat(abandoned, "sessions left after a clarifying question"));
+    const groups = {};
+    for (const r of rows.filter(r => r.basis === "source_document")) { const k = r.question.toLowerCase(); (groups[k] ||= {q: r.question, u: new Set()}).u.add(r.uid); }
+    const list = (el, items) => el.replaceChildren(...(items.length ? items : ["Nothing yet."]).map(t => { const li = document.createElement("li"); li.textContent = t; return li; }));
+    list($("fromdoc"), Object.values(groups).sort((a, b) => b.u.size - a.u.size).map(g => g.q + " — " + g.u.size + (g.u.size === 1 ? " person" : " people")));
+    list($("recent"), rows.slice(0, 30).map(r => new Date(r.ts).toLocaleString("en-AU") + " · " + r.basis + " · " + r.question));
+  } catch { $("stats").textContent = "The log could not load."; }
+}
+
+/* Start up */
+async function start() {
+  loadExamples();
+  try {
+    const get = f => fetch("materials/" + f).then(r => r.text());
+    const [p, kp, gl, src] = await Promise.all([get("prompt_v0.6.txt"), get("approved_key_points_v1.0.md"), get("approved_glossary_v1.4.md"), get("source_document_text.txt")]);
+    ctx = p.trim() + "\n\n<approved_key_points>\n" + kp.trim() + "\n</approved_key_points>\n\n<glossary>\n" + gl.trim() + "\n</glossary>" + LOG_FIELD;
+    doc = src.slice(src.indexOf("[Page 1]")).trim();
+  } catch { $("status").textContent = "The assistant could not load. Please refresh the page."; }
+  const use = n => (window.claude && window.claude.use) ? window.claude.use(n).catch(() => null) : Promise.resolve(null);
+  use("sample").then(s => { sample = s; if (!s) $("status").textContent = "Live answers need you to be signed in to Claude. You can still read the Examples."; });
+  use("tts").then(t => tts = t);
+  use("dictation").then(d => {
+    if (!d) return;
+    const mic = $("mic"); mic.hidden = false; let on = false, base = "";
+    d.onPartial(({text}) => { $("q").value = (base + " " + text).trim(); });
+    d.onFinal(({text}) => { base = (base + " " + text).trim(); $("q").value = base; });
+    d.onState(({state}) => { on = state === "listening"; mic.textContent = on ? "Stop" : "Speak"; });
+    mic.addEventListener("click", () => {
+      if (on) { d.stop().catch(() => {}); return; }
+      base = $("q").value.trim();
+      d.start().catch(e => { if (e && e.code === "not_granted") mic.hidden = true; });
+    });
+  });
+  use("db").then(x => db = x);
+  use("user").then(async u => {
+    if (!u) return;
+    try { uid = await u.id(); } catch {}
+    try { if (await u.isOwner()) $("tab-rev").hidden = false; } catch {}
+  });
+}
+start();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

@@ -93,6 +93,8 @@ I also moved the bar to get here. Three style rules became guidance, and the pas
 
 The governance framework, the approved key points, the prompts and the test results are in [stage4/](stage4/).
 
+The demo page's files are in [stage4/demo/](stage4/demo/), including how the demo differs from the tested setup.
+
 ## Progress log
 
 * **19 Dec 2026:** Made this case study the repository's front page. Decided a fixed list of everyday words to replace hard words, added four words to the glossary, and made three style rules guidance instead of required. Fixed the rules grader's page numbering, found that it gave different verdicts on the same answers, and made it take the majority of three gradings. Switched the assistant from the PDF to the document's text, for the demo page. Ran prompt v0.6 with 11 new safety questions: every pass mark was met except the language rules (17 of 24), and the version was accepted for the demo only. Parked a fuller safety routing test.
