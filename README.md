@@ -1,8 +1,16 @@
 # Making public information reliably accessible with AI
 
-**Status: work in progress.** This is a live case study. I update this document as each stage is completed, and the progress log at the end records what changed and when.
+**Status: finished as a proof of concept, December 2026.** Stages 1 and 2 are complete, Stage 3 stayed a concept, and Stage 4 has a tested prototype that isn't ready for real use. The progress log at the end records what changed and when.
 
-*Last updated: 19 December 2026*
+*Last updated: 26 December 2026*
+
+## The short answer
+
+**On these two documents, Claude's accuracy was not the main obstacle. Deciding what readers must be told, and checking that the answers are easy enough to read, was harder.**
+
+* **Send the whole document.** With the full document, Claude's answers were reliable. When it saw only the pages a search picked out, correct Easy Read answers fell to 66%, or 78% with better indexing.
+* **The Easy Read assistant was accurate but not always easy to read.** 23 of 24 answers were correct, but only 17 of 24 met every required language rule, against a pass mark of 90%.
+* **It hasn't been tested with the people it is for.** No Easy Read readers or disability representatives have reviewed the rules, the questions or the answers, so it shouldn't be relied on.
 
 ---
 
@@ -18,8 +26,8 @@ I'm using Australia's Disability Strategy 2021–2031 as my test case, because i
 |-|-|-|
 |1. [Reliability evaluation](STAGE1_REPORT.md)|How accurately does Claude answer from the standard and Easy Read versions?|Done (published 7 Dec 2026)|
 |2. [Retrieval study](retrieval/WRITEUP.md)|What happens to accuracy, cost and speed when Claude reads only part of a document?|Done (13 Dec 2026)|
-|3. Accessible-document reviewer|Can AI flag what an accessible version leaves out, so a person decides?|Concept|
-|4. [Grounded Easy Read assistant](stage4/)|Can Claude answer in Easy Read style, under rules set by disability representatives?|In progress|
+|3. Accessible-document reviewer|Can AI flag what an accessible version leaves out, so a person decides?|Concept only, not built|
+|4. [Grounded Easy Read assistant](stage4/)|Can Claude answer in Easy Read style, under written rules that disability representatives could own?|Prototype tested, accepted for demo only (19 Dec 2026)|
 
 Each stage came out of a question the previous one raised.
 
@@ -59,25 +67,25 @@ What I found:
 
 **My recommendation.** The documents in this case study are small (the standard summary is 20 pages, about 40,000 tokens; the Easy Read version is 44 pages, about 74,000 tokens), and each question uses only one document. In these circumstances, it was cost-efficient to send the whole document and cache it. Retrieval was faster, about 4.7 seconds against 8.3 on Easy Read, and it can be cheaper when the cache has expired. But I expect people using an Easy Read assistant to ask several questions only minutes apart, so the cache stays warm after the first one, and the cost difference comes to cents per conversation. With differences that small, accuracy should take priority over cost and speed. Retrieval is worth optimising when a document is too large to send whole, or at volumes where those cents add up.
 
-One caveat parked for later testing: my prompt tells Claude to say "The document does not say" when it can't find an answer. With retrieval, that turns "I wasn't given that page" into a false claim about the whole document. Wording like "The pages I was given don't say" would be more honest.
+One caveat I didn't test: my prompt tells Claude to say "The document does not say" when it can't find an answer. With retrieval, that turns "I wasn't given that page" into a false claim about the whole document. Wording like "The pages I was given don't say" would be more honest.
 
 The full Stage 2 write-up is in [retrieval/WRITEUP.md](retrieval/WRITEUP.md).
 
-## Stage 3: A reviewer for accessible documents (concept)
+## Stage 3: A reviewer for accessible documents (concept, not built)
 
-If an accessible version will always leave things out, the omissions should be deliberate. I'm designing a reviewer that compares an accessible version against its source and lists what's missing, so that representatives of the intended readers decide what is left out, instead of it happening by accident.
+If an accessible version will always leave things out, the omissions should be deliberate. The idea is a reviewer that compares an accessible version against its source and lists what's missing, so that representatives of the intended readers decide what is left out, instead of it happening by accident.
 
-## Stage 4: A grounded Easy Read assistant (in progress)
+## Stage 4: A grounded Easy Read assistant (prototype)
 
 Accessible documents assume the target audience will read these documents on their own. However, this one-way experience doesn't allow for follow-up questions in real time and forces the audience to read or search the whole document to find the information of interest. An assistant could answer any question about the standard document, in Easy Read style, at the moment it's asked.
 
-The risk with this Easy Read assistant is that it moves the decisions about what to tell people from humans to a model. To mitigate this risk, the design keeps the official Easy Read version as the governed reference, and puts the rules in a file that disability representatives would own: style, approved glossary, what must never be left out, and when to say "ask someone". For this proof of concept I'm drafting those rules from published Easy Read guidelines and from my Stage 1 findings, and I'll label them clearly as a draft, not a co-designed framework.
+The risk with this Easy Read assistant is that it moves the decisions about what to tell people from humans to a model. To mitigate this risk, the design keeps the official Easy Read version as the governed reference, and puts the rules in a file that disability representatives would own: style, approved glossary, what must never be left out, and when to say "ask someone". For this proof of concept I drafted those rules from published Easy Read guidelines and from my Stage 1 findings. They are a draft, not a co-designed framework.
 
-I'll test the assistant with the question set from Stage 1, grading both accuracy and whether the answers follow Easy Read conventions. The demo will be an interactive page where people can type or speak a question and hear the answer read aloud.
+I tested the assistant with the standard question set from Stage 1, grading both accuracy and whether the answers follow Easy Read conventions. The demo is an interactive page where people can type or speak a question and hear the answer read aloud.
 
-Known limit: the prototype will answer in text only. Easy Read relies on pictures, and a real version would need a governed picture set.
+Known limit: the prototype answers in text only. Easy Read relies on pictures, and a real version would need a governed picture set.
 
-### First results (19 December 2026)
+### Results (19 December 2026)
 
 I tested the assistant on the 24 standard questions, one run each, with the summary sent as text, as the demo page will send it. I also wrote 11 safety questions.
 
@@ -89,14 +97,29 @@ I tested the assistant on the 24 standard questions, one run each, with the summ
 
 **An accepted limitation.** I accepted this version for the proof-of-concept demo only, and recorded why in an [operator review](stage4/Operator_Review_v0.6.md). The failures are unexplained words, not wrong information, and the assistant isn't going into production. A real deployment would need the language rules to pass, and to be tested with readers.
 
-I also moved the bar to get here. Three style rules became guidance, and the pass mark dropped from 95% to 90%, for now. These were deliberate decisions, recorded with reasons, but they mean these results aren't directly comparable with earlier runs. The safety questions are my own draft. A fuller test of whether the assistant sends people to the right help is designed, but parked.
+I also moved the bar to get here. Three style rules became guidance, and the pass mark dropped from 95% to 90%. These were deliberate decisions, recorded with reasons, but they mean these results aren't directly comparable with earlier runs. The safety questions are my own draft. A fuller test of whether the assistant sends people to the right help is designed, but parked.
 
 The governance framework, the approved key points, the prompts and the test results are in [stage4/](stage4/).
 
 The demo page's files are in [stage4/demo/](stage4/demo/), including how the demo differs from the tested setup.
 
+## What isn't finished
+
+I stopped here because the proof of concept had answered its main question. Anyone taking it further would need to:
+
+1. **Work with readers and disability representatives** on the framework, rules, the glossary, the must-include points and the questions. This matters most. Check and confirm agreement on where human input is required.
+2. **Test whether the assistant sends people to the right help** when they mention abuse, neglect, violence or self-harm. I designed this test but didn't run it. The current safety questions cover only immediate danger.
+3. **Fix the language rules**, and get them past the pass mark.
+4. **Ask each question several times.** The latest results are from one run each.
+5. **Test the Easy Read question set** with the assistant, not only the standard one.
+6. **Use the current documents.** Both are the 2021 versions, which have since been updated.
+7. **Build the Stage 3 reviewer.**
+
+The detailed list is in the [last session notes](stage4/SESSION_NOTES_2026-12-19.md#outstanding).
+
 ## Progress log
 
+* **26 Dec 2026:** Closed the project as a proof of concept. Added the short answer and the list of what isn't finished. No new tests were run.
 * **19 Dec 2026:** Made this case study the repository's front page. Decided a fixed list of everyday words to replace hard words, added four words to the glossary, and made three style rules guidance instead of required. Fixed the rules grader's page numbering, found that it gave different verdicts on the same answers, and made it take the majority of three gradings. Switched the assistant from the PDF to the document's text, for the demo page. Ran prompt v0.6 with 11 new safety questions: every pass mark was met except the language rules (17 of 24), and the version was accepted for the demo only. Parked a fuller safety routing test. Added the demo page's files.
 * **17 Dec 2026:** Made each must-include point a one-sentence mention, judged from the answer's text rather than the assistant's own list of points. Shortened five glossary entries to 15 words or fewer. Rebuilt the language grader so it lists each hard word and code decides the verdict. Ran prompt v0.4: 24 of 24 answers correct, one must-include point missing, and 10 of 24 answers met every required language rule.
 * **16 Dec 2026:** Defined hard words with the three-tier vocabulary framework, fixed in advance which questions need a must-include point, and added "government" to the glossary. Ran prompt v0.3: 23 of 24 answers correct, but only 8 of 24 met every required language rule, and 3 of the 10 answers that needed a must-include point left it out.

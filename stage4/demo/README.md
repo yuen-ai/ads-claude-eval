@@ -1,6 +1,6 @@
 # Easy Read assistant demo page
 
-The files behind the demo page hosted on claude.ai (private until shared), as of 19 December 2026.
+The files behind the demo page hosted on claude.ai, as of 19 December 2026. The page is a proof of concept and is not maintained.
 
 - `index.html`: the page. Ask, Examples and Review (owner only) tabs.
 - `materials/`: what the page sends to Claude, copied unchanged from `stage4/`:
